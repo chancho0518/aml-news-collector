@@ -1311,5 +1311,906 @@
       "titleKo": "영국, 러시아의 스타링크 대항마 라스베트의 배후 기업들에 제재 부과 - 더 디펜스 포스트",
       "snippetKo": ""
     }
+  },
+  {
+    "id": "d4161ddcf8c85e1b68e60580a6c0fef1fdb85607",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "부정축재·자금세탁 혐의…파라과이 전 영부인 체포돼 - 연합뉴스",
+    "snippet": "",
+    "keywords": [
+      "자금세탁"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pS1VEQTc3N2V1MUJwTEdzQlB4akZmSlN3dW5mMTNMOEhCZ25IWldBUWlWbVBpd29HZy14NHBYbVlaMmg2M3c5azdOWnpmNzVfd0FXczBvRzcwS2_SAWBBVV95cUxNLVVrSEdRSkc4eTBNTVhmRWdaMVhwamNkMjRjN2kyYXNmQnVnVFVIbmFkbk1PY3VTX1BodU5FdDZQOXhIUzc2SGpQV1B5UUl4TzdCLVhTTkZMcDdGcFMxQlI?oc=5",
+    "publishedAt": "2026-12-02T01:32:28.000Z",
+    "collectedAt": "2026-12-04T20:13:20.803Z"
+  },
+  {
+    "id": "80d7467e5bafff86b18bd90304115864f224f3ca",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Monthly cross border AML update - Global Regulation Tomorrow",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM3BqRVJ3WXM2ZnJmT29SV05HSldjOXh0MXQzeG1MN1V6NmtTZGN0dkl1bnkwT3lRY1ZRTkZTandJUGpJMUoyN1hrS1ZmVlMyTXVkdVFDSW9tYWVxOG5kSmRldWZfOXhhaVU3VkYydlVtMWkxWnhBMVhoM0ExcEt6bDcxUQ?oc=5",
+    "publishedAt": "2026-12-04T14:22:40.000Z",
+    "collectedAt": "2026-12-04T20:13:20.923Z",
+    "translation": {
+      "titleKo": "월간 국경 간 AML 업데이트 - Global Regulation Tomorrow",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "57936b262dd095c6cee2631a5ec6098e5a5a3845",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "UK aligns anti-fraud, anti-corruption and AML efforts in Economic Crime Plan 2026-29 - Global Government Finance",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RNEdubkVVaTlFcUc2SmU3c0pTSDItN3FZcm82OUluWkhEMENBN1hUMVp6YnFDU2ItRnJ3akJaNWh3b2czTkp4MDhXUUtlU084LUJnZG9lOWZPcFZXRXRPUTVLcTZDTENlWVEwU1Q2VDJUQUxCTDBOSnA0SQ?oc=5",
+    "publishedAt": "2026-12-04T14:04:30.000Z",
+    "collectedAt": "2026-12-04T20:13:20.923Z",
+    "translation": {
+      "titleKo": "영국, 경제 범죄 계획 2026-29에서 사기 방지, 부패 방지 및 AML 노력을 조율하다 - Global Government Finance",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "328885754618d015b8f051856814606668b9bf05",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "AiPrise partners with TaskUs on AI-assisted KYC and AML compliance - The Paypers",
+    "snippet": "",
+    "keywords": [
+      "AML",
+      "KYC"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0EzQUVRMDNJUWQxNUtza2otN3RGc1VrS01iOEdsai1OQUJ0NlZlMkw3SDEyTTRjTjBmenM4UER4cXZXMmdaNHM5RTNKd2RIZjlQUFJBUktpOXdFOExyR04ySkgwcE5tY2hqdF9GRXkwd0xmdkxZZS1jejljdHh2SUc0Vzd2ZXJwa2dqbUt1LWlFZkNGR2p2MENWTUVKR3I1Ql9rTGJleFpPZFZEaGlOSXQ3VQ?oc=5",
+    "publishedAt": "2026-12-04T12:35:13.000Z",
+    "collectedAt": "2026-12-04T20:13:20.923Z",
+    "translation": {
+      "titleKo": "AiPrise, AI 지원 KYC 및 AML 컴플라이언스를 위해 TaskUs와 파트너십 체결 - The Paypers",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "a1833bfcd831d62606be6c134d439e437339e7a4",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "First Compliance Conducts AML/CFT Compliance Workshop at Bank of Zambia’s 4th AML/CFTP Annual Compliance Forum - EIN News",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRWx3VzlpcThLVWk2em54QkFrQjZPZ3lXSFFUVngwQ0F1UFF4VUI3YzNHay1CLUVDaWhGMTRWY1dfWEowb1JVSENiNEhQSUtRbmh1eXZwc0hLUWFKMmdUMUdXaGlCTk1LV0ZMTzF4WENfQXVNSGFiVEFFaFJlTk53Y2s5UTk0ejEzQlV6Rm15UWdKaTR3bWpsQVFvc0NVZkpBSTJha01PZG9COWJ6SnlsX096b1diZjByWW4xVVJwUFZHWG5zdldISzh2V3VNQlVKalVLenhGX1JERGNlLVhtaWNlalYwNFU?oc=5",
+    "publishedAt": "2026-12-04T13:07:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.923Z",
+    "translation": {
+      "titleKo": "First Compliance, 잠비아 중앙은행의 제4회 AML/CFTP 연례 컴플라이언스 포럼에서 AML/CFT 컴플라이언스 워크숍 실시 - EIN News",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6b8bb09ce77f9882e5d46801a5ca305a1167b20f",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Canada’s AML Report Card: Better Marks, But More Work Ahead - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOREhpQlA2VTN1RmNYTUhTeW9DTm51MkR2NzN5ekxiNEwta3R3NngyT0ZONWoyWnM0eHlJUmZfMjNsU05rWjVfVnZGZ1daemxTTDlxcWhnTGl1OFViZ2g2MWdRNjlFcC1vTENLSkRtc1pDYTlHTS1TZklyc2k2SUdzRmJWSGlxSVJjbzRVZzJYUUt3TERhVEJ1SXRaUHlPaUNrRGxiX1FoaEIwY1ZGT0JXRFc3SHRfS2wwbmM4OGdB?oc=5",
+    "publishedAt": "2026-12-04T10:24:22.000Z",
+    "collectedAt": "2026-12-04T20:13:20.923Z",
+    "translation": {
+      "titleKo": "캐나다의 AML 성적표: 더 좋아진 점수, 그러나 남아있는 더 많은 과제 - Legal 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "0284189543d3442ba3978d3d51caff6a5b784088",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Nevada Moves to Require Casino AML Information Sharing - World Casino News",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVUJYUGJfSmRUSFB1cjN2aXhZQUUwSUxuRWNfMUs0MWFsV2FJaHpjcmFhVUE2WmRzQTE0eGlOaC13NV9yVmdxQ19pMFFJZFRpbWJoODc1ODBWb2t6clE4WUNCX2ZDSGlkZV9iLTV1c1JvMHN0RVlGOXRjczhtTTNBZEJkWUIwLXZfTWFQWjdhSldjVVlHYllaSG1XVnlYTzY4dnV3SmFjMA?oc=5",
+    "publishedAt": "2026-12-04T12:52:28.000Z",
+    "collectedAt": "2026-12-04T20:13:20.923Z",
+    "translation": {
+      "titleKo": "네바다주, 카지노 AML 정보 공유 의무화 추진 - World Casino News",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f1ffb06f7b21748546734ddd923f8f82e10c9d13",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "OSFI To Assume Anti-Money Laundering Supervision Of Federal Financial Institutions - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "money laundering",
+      "anti-money laundering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVDd3SE84T242dXJaWlFfQUdhQlFfeGdyRmZNWjBua3JNNG1Oam1FTTlHX3VUTlB3aXJBSldzYVhjMEhSNEtRNExBcjBERTczekZJYkJqWnBnVHIwUG5Td1BfWU5PVElIemZMcEJweDQ1TDhEWXRYdndERTFuU09ESUZlX29EVHFiZEtnN1RSMFlZTVJZQkdpTm1wREYwOE1WaktyZlFOcFBHUVFKNEVWRUtZLVJYUGc0MW9JTXRKUV9PUjdvTzY5NGpXbFllUjlDOVFQNUs2S3ZLODhjd2pXSVh6M05DdkU?oc=5",
+    "publishedAt": "2026-12-04T00:35:30.000Z",
+    "collectedAt": "2026-12-04T20:13:20.923Z",
+    "translation": {
+      "titleKo": "OSFI, 연방 금융 기관의 자금세탁방지 감독을 맡을 예정 - Legal 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "2bf5e875ca68eea01601b1a62915c46453aaa19d",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Nevada Regulators Back Mandatory AML Sharing for Casinos - Casino.com",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkFnQWgwTXNPNW4ta0dKZU05d2VUdzYyUUV2OERxOXg3YVB2R0xhM1drdmVrRm9faldxQ0NkYUhYOGgzdW4zRndUWk1HaE5OLW9OT09RNUxFT1hMQkQyYWJXZWlzZmhsU0hRVmF6QXlxc1FlbExkRlJ5cHN5cnJRdXN2VFNYQjdWUy1jdjZZTmwxcmtQazNjZklYRQ?oc=5",
+    "publishedAt": "2026-12-04T18:18:59.000Z",
+    "collectedAt": "2026-12-04T20:13:20.924Z",
+    "translation": {
+      "titleKo": "네바다 규제 당국, 카지노 대상 의무적 AML 정보 공유 지지 - Casino.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "51cf0e80ebaf700f0f3db4353bf2d892c97609b3",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "UAE banking regulator may punish Pakistani bank branch targeted by FinCEN - Global Investigations Review",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYnpCM3MwX0RCcVV6WkY1bEZueENEd081OTJEN2VHaHhFaEtsS1lVclpNUkI4c1ptMWhUdmEzMFNIb3FDMElGQnd4RTlmUGNMdU5FU0VoS0tKdXRLZXVGb1VReDJYU29xSWJNSnN0VXV5WmlHZHNsc2JzRjdhWkR3blZaOGhTSmhZeFlORWJoc2d3TTRZa2I5REFtYXFpcmR6bUJiLTFvVVdZYWZ5SmVoMS1fQ0syZnBDZUozTlFSWmpaNXhHMjByZ2t4N1Y?oc=5",
+    "publishedAt": "2026-12-04T16:27:43.000Z",
+    "collectedAt": "2026-12-04T20:13:20.880Z",
+    "translation": {
+      "titleKo": "UAE 금융 규제 당국, FinCEN의 표적이 된 파키스탄 은행 지점 처벌 가능성 - Global Investigations Review",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e5a407a1827d447a62f3d760ccc3881d0299b919",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Targets UBL UAE Branches : Pakistan Bank Launches Probe Over $775M Iran-Linked Claims - Crowdfund Insider",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUzJjaWVJblptMmFZbVZ5N0JKVmU0Q2UxYUYwb1J4SVBwOGxUelhqNHZrQVN0TWdJZGszYmlHQ002NkFvbmRUUm5aREV6a0RYUVRRSnRiU2dtdFJ1NmRlX2JFdzU4OGpsRmtYZjdJR1ItRFR5SGdQQ0pRTkdvWktzOFc4blFnYU5YWnlOMWtITkJwNXRrLXQtUjBWMnlJZ0NRREZrZFhIM3ROU2Z5Qy0tWWhaS1dlZTRyeEpEQTVITm9YQ25zRkJIT1k2WGdTR2pEUVlCTw?oc=5",
+    "publishedAt": "2026-12-04T05:53:34.000Z",
+    "collectedAt": "2026-12-04T20:13:20.880Z",
+    "translation": {
+      "titleKo": "FinCEN, UBL UAE 지점 표적 지정 : 파키스탄 은행, 7억 7천5백만 달러 규모의 이란 관련 주장에 대해 조사 착수 - Crowdfund Insider",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "22da523bf3850fa7f73d4197a9cd342acc9e190c",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Delays MEXC Global Fund Transfer Ban Until Jan. 9 - www.tokenpost.com",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnWkt4Z2RYSkVOVGt4ZWlNLVlWTGJnbmtkYmpzY0pZaU5mY2VjOG1panpXVlV5OXQzbkxwMlZNTnU0X0N1Z3ZVTXM3NHVvYkZESUJQazhhdVBubGM?oc=5",
+    "publishedAt": "2026-12-04T19:46:51.000Z",
+    "collectedAt": "2026-12-04T20:13:20.880Z",
+    "translation": {
+      "titleKo": "FinCEN, MEXC 글로벌 자금 이전 금지 조치를 1월 9일까지 연기 - www.tokenpost.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "17a62405056e1d807c8f11e2796b777c10d41bfd",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "UBL seeks Head of Operational Risk following FinCEN concerns over UAE operations - Business Recorder",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82elR6VkllU3gyTWl2TW43bG05ellzR2VOdjJ0YlE1OERlRlBCVGp6QVJ4RE1mYUlnb3F5MEU1bk9CSzdVekV2N0xVcVN3V05Q0gFWQVVfeXFMTklSZzNLY1loNmhSWElzWHYzcjhHQ2hvZ1NHTmZuNnlDV1JKQ1hLNWIyS1oybjE3VF9lOTlLRUQ2MzBMSWZOaF8zQklPYVJMZGRlWEw1a3c?oc=5",
+    "publishedAt": "2026-12-04T11:41:16.000Z",
+    "collectedAt": "2026-12-04T20:13:20.880Z",
+    "translation": {
+      "titleKo": "UBL, UAE 영업에 대한 FinCEN의 우려에 따라 운영 리스크 책임자 구인 - Business Recorder",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "c062928281e72ea8ac6a5b0f582c83d2561c2990",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkx4eEZWVG5rNThNSEpqeTdwWEw2YWNVdkl5RTJ6a1RvZzM4bkhkaVk0NV9CV0ZoSUF5czA1Zk9ack81UzdMVnpFZTRvRDR3WWVNMzJuX3kydDltY1M2aEUtc0FJNnpIOV8wblhsZWxTajVobFZFb0lFOFFnazhRY0JBX2dlZDl3WG5WNzdQSTdYczVkbklfTDA2SQ?oc=5",
+    "publishedAt": "2026-12-04T14:23:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "이란, 미 봉쇄 및 제재 구제를 모색하며 이웃 국가들에 손을 내밀다 - AP News",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "399d0ce1f4ad099213f6ef5852ea96e63fb61bd3",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
+    "publishedAt": "2026-12-04T14:40:07.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "우크라이나의 동맹국들, 러시아로의 연료 수송을 방해하기 위한 제재 검토 - Reuters",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "00053d974cffd1035c4cede9140b34fb059612da",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "‘Most Likely Outcome’ to Man City Appeal, Sanctions Already Decided in U.K. Government - Sports Illustrated",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1NDQlNPb0wzRzZGNGN3Z3lkaVRtdTJNN0NRdnlGOEVyeklYUEtfNU5qOW5oMkdpT3lOT3V5aEpQTWMyVXlkUW9Lck5xUWt0UkNVc3l0SjdqUUFyWi1RQ2s3RGJyZjBuSTVIRVV0QVA5OFpUVndscFJZMUZjVDl0STUtSTljeE1Tem9NaGYzRnFxUDcwZkY3WQ?oc=5",
+    "publishedAt": "2026-12-04T12:40:29.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "맨시티 항소의 '가장 유력한 결과', 영국 정부에서 이미 결정된 제재 - Sports Illustrated",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "884be66409f1e30d8754b37a66dd309392548e0a",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Victims wait as Europe looks for a way to shield ICC from US sanctions - Courthouse News",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYk82b0dUOHdBWnJPRVRuYmZ6S3pOcmNJOEhST1g4WkJISWxBb0NrNjZuQ2hTRXhZZTNVSW84aXZtc3hKWkF1TFdrUG9qc3VnT1VMajZPak9iUmZHaFJudzRLTXA0Z1NBOHVrUE15c3lScmE1akRFRjNFNGt4X3RvQjZLc3hyRUNVSkRiN1ZvSGU4eTRKMUxLeWVjUFh5SkpQQzhlMA?oc=5",
+    "publishedAt": "2026-12-04T17:40:43.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "유럽이 미 제재로부터 ICC를 보호할 방법을 찾는 동안 피해자들은 기다린다 - Courthouse News",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "888f564cf36a819c8cfd7cf73bc4d71d4457f31b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Ukrainian allies push new sanctions on Russia's shadow fleet - DW.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlBHbWh3YlN4amhfV0dhbDZrUFgzQl9mUVdtaHZXc251S19SN1FWdVB5alhHaFJyX0Y1THFKU25nRlJHQjJhRUFGT2trcnYzbHctRjF4YzZSUnJnMVFrd25tdm0tSDI3cW82RnNqcGFJd1JSd0hqcnNzbUwyckNWSEFQa25ENGZJdk9XTS11bHRXWW9UR0NXeGRIZGw?oc=5",
+    "publishedAt": "2026-12-04T16:38:30.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "우크라이나 동맹국들, 러시아의 그림자 함대에 대한 새로운 제재 추진 - DW.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "3fab3190b2f0a0f02e603494353093cf26fe6a23",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Paris talks back wider sanctions on Russia’s shadow fleet network - EU Perspectives",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQTJhU2xpYnRkUmFLdHV3b2ZlZXN6TDc5R0lMd0pMXzNxRkQwcS1Tc01RUFFHclB2Y3RZckRqUjNDVzZMcUJTbnZOYkRwUXdLMUZ5MDZMODFFcmdWNFRra2VDUGIzX2tuNVNtbXg5Zzd4NzBsamRZSmpLbzRMbklfdnhqaE1Pdk1pMnc?oc=5",
+    "publishedAt": "2026-12-04T18:01:41.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "파리 회담, 러시아의 그림자 함대 네트워크에 대한 더 광범위한 제재 지지 - EU Perspectives",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "04d783d91cdb626cf9ad7bde25f36d36c119404b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Sanctions and ransomware attacks: What should you do about ransomware payments? - TLT LLP",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONm5yR0NTMjV5TUpMRDlfbExQNUhvSGROcjBIaW1PMkVrRjNOcVA2V3Y1MGM2SzhsczdUUTAwZFRyNXlGN2tNWTNKNGNQSUhIX0s3V2lxYjdLdTNGeExRSTRUT3NqT2dwS1FLUi1QZWR4NlNBZ1lZakwzLWRxcHU2TG8tVElhZ0NOTjJhbWZqUktrNlNTbmJiNVBpSHMxSVctb0VudUhGaDlRTFRGaDdRZDFiaFFmQS1SZzFoRElldVZsYU0?oc=5",
+    "publishedAt": "2026-12-04T10:16:32.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "제재와 랜섬웨어 공격: 랜섬웨어 지불에 대해 어떻게 해야 하는가? - TLT LLP",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "06e24c17352c63b13601f2692d2b1aa037491f61",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Lukashenka's granddaughter joins business that helps circumvent sanctions - Belsat",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHA3VkZuT0FTalNaZHoyaUhRNFNOTzdkd21EaU9tdDdBLUlvVHpkeUpBQ1BjdHBiU2ZiNjNXRnUzc3ZIN09EeVUwTnFBZHhLQTBRWDZTUmxtTWw2c2tHQjBfUUdHQzU2Z2M2S2JzUmd5dDJtNUhrVngyN25zRE5BckF6MkE0UUV4dWozbzhSMU04UU9WY3ktVzBZOXFUMmM5SURIMQ?oc=5",
+    "publishedAt": "2026-12-04T19:57:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "루카셴코의 손녀, 제재 회피를 돕는 사업에 합류 - Belsat",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "31e2cb118e87d6440ac07f5efb7ce23a87912609",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Majority of Brits in favor of tougher sanctions over Gaza healthcare attacks: Poll - Anadolu Ajansı",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVFPRmlyYmxyblZ2M0FMcmhfN3RlbE5NNG1yNmktWUdGcW5RLVdUVXAzeWVJUGVjV2hvV21jWUw3X094Q2Z5NnVtTHhTRXhzS2N4SGNCQ1pNM1FhQlZsS01uam52WWFfZ21XMXhwbEtuYTNUMTJiMVNYNGZlZjI4VURKMjRjaWZzWFZSZWNVR04zazItb0trSUxIdGdTSXRwd19LbDZ0dGxDcXVoc0N2eFNUcE56Zk1N?oc=5",
+    "publishedAt": "2026-12-04T18:52:23.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "영국인 과반수, 가자지구 의료 공격에 대한 더 강력한 제재에 찬성: 여론조사 - Anadolu Ajansı",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "26c881f87093bec7ae8ac5e7959070ca1e028dbe",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "ASC sanctions commodity trading scheme - Investment Executive",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0Rvby1XZDN4TnV0OTRXQlFMS1pGb2l3VmJwVHNBQk94R3BDclFXN1dzOU14N2JUQ0U2QmxvQmlnaFdJYUt0UWhubFdNSGlrbUFuVlN3OHdLQkhYUFFUNFNva3YwMnAzemhxQnFremZGVUJuQkJmRHg4UWxWclZCMndzZ0c1TUhaOVQ4eGcwMlNaNmpmQnc?oc=5",
+    "publishedAt": "2026-12-04T18:04:13.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "ASC, 원자재 거래 스킴에 제재 부과 - Investment Executive",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "220ce0e0ee84f57a7c77e9626d1bf3280175e94d",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "France seeks sanctions on ships bringing fuel into Russia - EU Perspectives",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2QtWEFkTC15VlpRN2FvSC00OUg0czhyWFVCNDVRMUw0SzJWbXlKYXNnVmR3ZVVhVldSVTNURkV6eGtzUk0wbWc4cWE0dVNWeUZac0p2YUFCMTBhMWtmaXlubXhTZTdiVGVEa1ZrRjE2UFdYZWVIRkM2TnJWWFFYc08wSDRtRG9VMXQ1bkN3?oc=5",
+    "publishedAt": "2026-12-04T14:11:38.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "프랑스, 러시아로 연료를 들여오는 선박에 대한 제재 추진 - EU Perspectives",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "a22f532a11d50a1ef92dfda9ba48026dba110558",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Paris conference adopts statement on tougher sanctions against Russia, inspections of shadow fleet vessels - Ukrinform",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZktHbXBac19DZllRMkJoQW5PM1hNZ2ZhdmNHM25FOW94MmVOdDBlOV9VNmxiWkkxbW8tNHZTVzlKOWVHM2s4aHhyeTJ2SGh2UFpCbHBVQ1pGR2xuN3ZZQ2tMNms2TjdINUF3cnZmOXlGNlJxcnRWTElNbXdGT1NnRGN2VjZBVWxNNUNmTk9LUWpKbkdXLXNhZVA3bFhUT3JzVHVSMEFMOEI2RFhPUjc4ZDdoaERMbXp0Y2lfY19WSS1KX1UxYmZDX3VoOEllcHdEYWZKdm5iSG5qLWpwdFJlLTZUZHRLZUwxV2VpdWFIWExFd9IB9wFBVV95cUxOOVdWOXE5X3JqVjhiM3pnU2haMWh0YXNPVF9yM3FmTjMxTkdSbE8wODB0djVvN19QOTk4MThjZjYxUmxURXBEaWZKb0RtUWJqNkJEN183elZSejc1Rm1qRmhtc3VpVF9GbDRTRFFUSl9ITUN4S2kzZHdVcVRFeHp4VXppc0plTU1UOHptaV8ya0Zad01ncTlmVHNDaktRTkVHOXRScXVhUzFyZ1lpNEw4R0h0N3ktRGdPNmtqeWRQR0dlVkZjcnNkbzc3V1RtLUhJeHFKZUMxUUxlY2ZHRTJxeGR1cHo0WXlzeXl5Sng2NHFjWGx2YVZV?oc=5",
+    "publishedAt": "2026-12-04T15:30:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "파리 회의, 대러시아 제재 강화 및 그림자 함대 선박 검사에 관한 성명 채택 - Ukrinform",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e4ec347737e4b884299d251e9ce91773d912ca83",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Ukraine to push for expanded sanctions on Russia’s shadow fleet and full enforcement, FM Sybiha says - Ukrinform",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR3B5VWRlblRKU0dURHVjbDZJckdteFNKZWxicHhsVnc1dExQbTMyLWdoeDhYdVRweE5GMHozdVFGN0w3dTFjdXV3aERKdnU4SnVfRXB2ejFLT0RwTGtmX190UEphVFd6RjN5TTNJdFZtVExrOGNndFBtYkczV2pleUNmWkJ0b1F2ZmljNXlLM0h1TUxzS0NOMzNRazVuRmdoVGhzN0NQeC14RWNwTWJMbWppYUJKYlpkcktReHhmT2hBdjl2RTdVeDQ0ZWkzU3NERkJ6YnBWQUdZVXRRQmp1ci1FYXZRNnNt0gHuAUFVX3lxTE9JSjBoTW13dzVOZWh1TzNaLXU1ZDZqZWNiMmczRnhUWHRPVkRDM0VpZkZmeFNnamhEMzBJMnhBZThoMXVlZUxpWTdaNzVPNGFjV2xOMXJTRWxXeTlvbG9GaVFZTFFpc0djQVB4dTd4Z0Q5bHltYzlMQ3ZKZ2dYT0xFTG44RXMtTDVUN2UzOWU3VE5xUzU4WDZFSzR6VWg5T1FDQ1pzQTJuSHdvLXYyWUZtOFF5QlVkdEhHUTIzNHBvOEUxVjVuRjlhWjQ5QkJsZ1lXYkh3cWNfVUhrNk9sTEpVclVtQkluV2xCNE1YNmc?oc=5",
+    "publishedAt": "2026-12-04T11:58:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "우크라이나, 러시아의 그림자 함대에 대한 제재 확대 및 완전한 이행을 추진할 것이라고 시비하 외무장관 발표 - Ukrinform",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "793425be28b03445d449f8fc299e1dcb9cc4853d",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Calls US Sanctions and Blockade ‘Economic Terrorism,’ Demands Accountability - WANA News Agency",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0Q4a1RlZXdKNDQtanZVQlYzNnNlQVl4ZHhSR3BVYWQ0NkxpTGFFVnhwX2FURnlwOFoxVHpONy1Uc0o0Mm5EUlppdFpaYTZ6R0ZfRERmaHl4aFBJdEczSDN0dFJXOXdlV09LYmUxREZGeXg0SEVzVnlqMWR4dmJzSzVBR1gyN2pQTkNleG1FUm9BUlNlQlZ0NDFzN01SR2s?oc=5",
+    "publishedAt": "2026-12-04T17:44:35.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "이란, 미국의 제재와 봉쇄를 '경제적 테러리즘'이라 부르며 책임 규명 요구 - WANA News Agency",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "20fa6d3c5a73935852c50743726787b278d0f17c",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Lebanese parliament speaker Berri threatened with US sanctions over Hezbollah disarmament: Reuters - Middle East Eye",
+    "snippet": "",
+    "keywords": [
+      "sanctions",
+      "SAR"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDFTUGt0WEQ3T0c0a1ctaFlkVjMtWW5lMTNBY1plTmxMTHlULXZvQkRxbjNodTJiQzBaN1hDdjJqcTJ5UklzV25nVmtwUVNvSlBqMm13RW4tdFVYQU4wTW5hU3FTS0tsYWFYM0NXVUgwam1pejBpS0tpSlBqempQa3pvQ1pZLTdUdVYtV3hjWm8tYmVWbllKN2tYY0RiV3hsWFpOZGZiQXpRbTZSMFFSMmlrZmtmaWYtOWV1aXA1eE5VSFJjcHhmYg?oc=5",
+    "publishedAt": "2026-12-04T12:21:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "레바논 의회의장 베리, 헤즈볼라 무장 해제 관련 미 제재 위협받아: 로이터 - Middle East Eye",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "cf59eff464cdcdb74022a5dc3dd40017b80a62bd",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Najafi: US Sanctions Disrupted Iranian Patients’ Access to Medicine - WANA News Agency",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmVWX3pJRXZ1VkFaaDF1eDFrQkdhLVdpSldlVU5NSnp2QXY5dWFPUzdtT0FQaVZGWVNIazdfTllWWHlpUmJZaFRHQXRwVVU5QXpEVXF3TUR6QXpXakp1SUxKYkduSHAxR2Z6bkxEZWl0TlotYVRicklRamtad3NPb24xb1BsYmx4dnRnZWlR?oc=5",
+    "publishedAt": "2026-12-04T17:29:56.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "나자피: 미국의 제재가 이란 환자들의 의약품 접근을 방해했다 - WANA News Agency",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "5e3bb64224e019e238db4c105c9d171a98044f6d",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions - GOV.UK",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUmtEcTQ3TTB0UWgtTnpnWmxfdllmVnVIVzFfUXU3VlY0SVI0OXVXSk90bWlCRGdWRkxvbng1WWVzcFVGV0tpTG5kcTNJUTRwNnluVWRGeUVhWi1ZT1pTVVl1TVVzSmlwQVppaTY0MktOdUdBLVBaYk53QVc5ZjREeW83Tkg0UGVydXgyMzZNVk9UeWhlN1hydWZBQzdoc2lhaGVaNnRJZTdfck9zOThUZmVoaVo4WU5ieklsanBWTWs?oc=5",
+    "publishedAt": "2026-12-04T15:31:16.000Z",
+    "collectedAt": "2026-12-04T20:13:20.973Z",
+    "translation": {
+      "titleKo": "그림자 함대 및 제재 회피 대응에 관한 장관급 회의 - GOV.UK",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "cc0f3fee2c6f3e0a817dd7a186b2bd9cdbad9df8",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russian-owned Serbian refiner seeks extension on US sanctions waiver - https://www.engine.online/",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNV9JYXFGUEhQWmZPWUVtNjhIdDhmSHhvWGRkbjQ0S3dGZERuQVdIcUZSUmJ6QTg1VF9uY1RIbF92dGt1WHZEOERacDRjN2pjc00zQVd6Q0ROSEpIMUJJWWptYjdQS3RyeG1HY0ZEck92REU1NTMzWVJUQ1NKOENMcXN3NUJXVVQ5Z29jd2x0LVZTdV9IUUQxOXAtQU1qMkN3Y0I0UG5nYw?oc=5",
+    "publishedAt": "2026-12-04T13:51:07.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "러시아 소유의 세르비아 정유사, 미국 제재 면제 연장 요청 - https://www.engine.online/",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "d0e5ecf85766aa25bbebd3c0c9237968d87e2f32",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Majority of Britons back sanctions on those attacking Gaza’s hospitals and blocking aid, poll finds - Middle East Monitor",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYmxGWDJWLUhZQ0VvTDQ4WFBOeXNZSVFpdjZ0N0luYzluckNXNWlWeDZhSktidll6ZFdtYWxWM3NRTjJzYUg3QXVyRzBNTG9ud2hiNjBBVTZ3aV9fdHU0Zkt4QThWNEJNX0tWZVpvX2NIelNCeWwxaVNVcnphcXFKMHVQWGNRcWRrekI3XzB1TjRjamFtMVEzd0VfcVR4ZmxqREU0TkJrcXVfaExDNGlvb0JndGdlVG9ySUZ5ZEUwLS1MVjVWYW5LOVhVeTFueDhiV2NJOXJWR3fSAd4BQVVfeXFMT28xemZiXzUxME9CZTRCbUE0cjBFT3ZuaTBta2F3c3MtcFhpV3Z6TzhfUXFPMnFHZlBqT2pseXd6NHZDNHBCSy0tNnVQZENfaXhQZ1lMYXY4UXVHeFNPTVNUMmJZWENwZkZTd3pWZkFxWFJZUGdkeUlPRjlpYnp3QjRIUlVTTFctOVZXUzhKUEx5Z0VQWTZCckZWenhOaHdXWHNSS0tfSFZibTFVRXZKQkNwSkdVZ0RGcjcyaW9sOVBacGpmNGdOa3BYaHp2NUkyLTB0SDJyRHY0Z2NhZW9n?oc=5",
+    "publishedAt": "2026-12-04T15:45:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "영국인 과반수가 가자지구의 병원을 공격하고 구호를 막는 이들에 대한 제재를 지지한다는 여론조사 결과 발표 - Middle East Monitor",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "23462d99e55da63d7edebb3050ca2d3553309fba",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "France Vows to Propose Sanctions Targeting Fuel Supplies to Russia - REFORM.news",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTms5MmdKRkJWcGh2X0tYRjlMWGZhRVd3Sk9WcnlXUjNvc2NtWjVlWkdvbFowNlZxaGlBc1VSaEhReVZuMlRqNTRJWW1nWEZkQWxtUkRhZ2Q5c2V4ZWVrdllxUTZkd3QwUUtWbmtWYndkYWRYVl85WEV1c2tYckFVVlk2Sm5GY1RMRVpMLXcxMnRxTlRq0gGaAUFVX3lxTE1EWkhrZXY5VzNzTTNyejAxS0c0elV4LTlJazdBTU1oaGJ3d3I4czdLZFBXQ0J1dGJMdTlNcnR6THVqXzg4VTZpM3owOVdMaVJlRnV3aFd2R29rbVNjVEhCNkFPczNWazhrRXFFTnp2ZWttVVRvNGo5WTlRcW9GSnBDQU1XMkJzTmw2MVFrQ1lmYzk1X05WM0tULWc?oc=5",
+    "publishedAt": "2026-12-04T09:52:15.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "프랑스, 러시아로의 연료 공급을 목표로 하는 제재 제안 약속 - REFORM.news",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "0019a8729ba4498a8f37ff20ec3b2342c4327510",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "New sanctions push takes aim at ships supplying fuel to Russia - Baird Maritime",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeUplcmZwZG1jODZORGtsUThMcmtpdV8xelFvbVJpaXhWMVlCUGZHeGJNREZFdlNaWXhMVlBZSmdROG1RWllxdGQ5QWc2REs4elRsMk5SSV9DYXU0bmc4UEpOMUgxSVRiQ0lUdUNDeW41M2RlaEY3ZjBzRlh1aWdHMGVPUUJLRWg2VWZLTFBralNwcUdiMzdfc2dlcEdjOEVlWjZqLTZBR203YmkzSlHSAbsBQVVfeXFMTV90V1VMZnFMV2ItbUdtOVMtRFMxVEl3Ni1CZFI4QjBnVEVUVlRoMG5La2p5WmtGN2g2UGJzam1oTy15WE5MN2NIUWNBQ2VjZ0h3OS0yMzRGNTdzQ3FSWkFMbVJjc1lTbUpkOFB6SXU2ZmtObFcxemZkeTc2X0FYUkhmQXZWdnB4YVlWaEJFSnBjMWhDM2NjMUc4SWx2S2hDdVYxaE9SMkMyVDd1Mk1wU2c4SkNXZEpWQ1RLRQ?oc=5",
+    "publishedAt": "2026-12-04T10:49:27.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "새로운 제재 추진, 러시아에 연료를 공급하는 선박을 겨냥 - Baird Maritime",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "441aa6a9e43ca6d5d313c7915f9acd07403ff671",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "France, Britain and allies plan to step up inspections and sanctions against Russia's \"shadow fleet\" - Українські Національні Новини (УНН)",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2Noakhwb2hWVmlld1kxNW5YbmhTYUFLVkR5SVpTaklJMFFQVC1EeG05V1B1amRaTUJFa0lOaEs5bjRYS09CNGVZSzA5eGtodEpJOWlEUWNKRzNUY3VKTlRMN1NSejJHRkl0V1ZMY1FEcXhHSlVkX1ZoZ2pGNEIwbEx6elhSUV9Gd0V2dGZ3TkJIRTY0YTAyd3FzSzVlRWJ1Tkl3SFAwQkJXbk52M1c4R0oxS3kxNUx2MDZr0gG6AUFVX3lxTFByUGFzcnBBYmE1NnhUbjhEemtXV0lXcEZRaFA5YjRVTFNWSEhvU2xfZzZVYVVoYXZmbHVZYmtrNTNuU1ZMV0dfTDBkRk5UQ3ZUMDExcUVUelBERnk0Ui1GNTh5NUtwa1Nyb3dGckVxNnZGLTkyemZQR0VnVHNkNk9kV2VnblNOSWJ1cjcxc0Nia3hrdUV2OGZ0dndCV2dEb3NSTHpuRDR5S2g4cXZvTmg3cmtoZTJBYVU4Zw?oc=5",
+    "publishedAt": "2026-12-04T14:26:09.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "프랑스, 영국 및 동맹국들, 러시아의 \"그림자 함대\"에 대한 검사 및 제재 강화 계획 - Українські Національні Новини (УНН)",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "2585c2bba6fcd8ce05dd4070abce804cfef25948",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "MEP Nikolas Farantouris urges EU sanctions over attacks on Christians in Middle East - SyriacPress",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQnVEcUNSTFFuMGZYYnFFMEtLVmg5QmhnbDRnSWI5eEdJQTUzMUFZdFV0X1hfWE5FeWI2TlJsZW1CZFRUUFFjTzBkakVXdklQYnRsWExuN2pJUWQzZmF0Uk5yMmE2a3dwUUN6YWZqanR6cERTVGhnZ3htRXdjTnZZR1l0c2Q0bTNsa2VybFMxMS1MRkM0OFRBVHFBa2xDSmFLc3c3S0pXVzNWRU9OM1JQNVpwVVRySzlLTnhEb1Vic05idTA?oc=5",
+    "publishedAt": "2026-12-04T15:12:11.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "니콜라스 파란투리스 유럽의회 의원, 중동 내 기독교인 공격에 대한 EU 제재 촉구 - SyriacPress",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "51cf0e80ebaf700f0f3db4353bf2d892c97609b3",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "UAE banking regulator may punish Pakistani bank branch targeted by FinCEN - Global Investigations Review",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYnpCM3MwX0RCcVV6WkY1bEZueENEd081OTJEN2VHaHhFaEtsS1lVclpNUkI4c1ptMWhUdmEzMFNIb3FDMElGQnd4RTlmUGNMdU5FU0VoS0tKdXRLZXVGb1VReDJYU29xSWJNSnN0VXV5WmlHZHNsc2JzRjdhWkR3blZaOGhTSmhZeFlORWJoc2d3TTRZa2I5REFtYXFpcmR6bUJiLTFvVVdZYWZ5SmVoMS1fQ0syZnBDZUozTlFSWmpaNXhHMjByZ2t4N1Y?oc=5",
+    "publishedAt": "2026-12-04T16:27:43.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "UAE 금융 규제 당국, FinCEN의 표적이 된 파키스탄 은행 지점 처벌 가능성 - Global Investigations Review",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "0c6e374eb6f1db0838ca8af9608906f19955c920",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "PDKI Representative Participates in Congressional Seminar on Iran’s Evasion of Economic Sanctions - Democratic Party of Iranian Kurdistan – PDKI",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHNIT0xZaTdXNzZXMl82bXZMOGVEUXVBMGZVaVNNcnBaU2t4c3JqNC1WaTg3djdLN3NTWFhaOFRGN0RCLXJsLTNreVZTNUIwbW1ONkdseld5aTY1bERmQy1HdURGaFlUdU9TZURUQWsxd2VUNTJTcW5sTDBPWHVtckQ4TmIzSGdsdUttVHNRVTNHS1RUaDRLSlo3X05uREx2RjY5cjBZNDJHZWpzMTltYzBZSlplZ3pOZTgzOXR4QQ?oc=5",
+    "publishedAt": "2026-12-04T19:29:08.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "PDKI 대표, 이란의 경제 제재 회피에 관한 의회 세미나 참가 - Democratic Party of Iranian Kurdistan – PDKI",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "0dd21dab765c9fed06b2371aa97ba5a1a5387a25",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - The Wenatchee World",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQN0I0MVcyczFFSS1qNE13ZWVHa0lKZ3R0ZElyOHhtWXFvQ3RVemtqSTZDV1ZMVnBHNVJrdG1UbkJJUk9VTDZTRkREOXNYYk1SZXV2b0pTNURTVS1CZ1lRZTdKbG9PenJXYWhwNUo4MlA2TTQyeExCeEZFY2FBd2JOTlcwd2xPOUc1engzYndBVUt2OWpZUU9DZG5aaXlWV18yRXpERU1YTm1kZGlqVERERDBfU2lqajhxb0s1RGlnVEJvVUUwRTBPMkFWc1k1Z0l3bW9BcWtCRmp0Tjd5aEZMc1otazNzLTZ5U1dGeGtYNVk2ZGdTbVZuZXJ6QmhucjlH?oc=5",
+    "publishedAt": "2026-12-04T19:19:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "이란, 미 봉쇄 및 제재 구제를 모색하며 이웃 국가들에 손을 내밀다 - The Wenatchee World",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4fce15057cf1a22154d7dfb3bdfa4872f8226457",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "France and its allies will discuss sanctions against vessels supplying fuel to Russia - Reuters - Українські Національні Новини (УНН)",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHpZR0UtX0NvODJFdDJDRkd0SzB4RDFqQVE0ZmZULWFjbEp6NHJaOXUyNEZSdk40Rm90OGdqTE8zc19WYUlQakhkYUVkTVBPSHFHWi0wdmZETWpQQmozc2dlUENVSzlSMjBhMWRSQTZ2WkFZZDZCMGhHa1NhMkFNUDVvVThXV0FldWNTWnNKMldqOGZFTzBPNFh4NHlCdHNLcFoyLXBkZ1JHX29lbV9CUkpSdWZFaFXSAbYBQVVfeXFMUGhWTi1EekExc0RUZ25Fd1EzQ1BoWjhTT2gxelRvZEhHREtxUER0MW53ZkxrN01WQXlEY3lncVRqcVlCN05nVUVtdGRLUTV4Z3pSaVRyMDMzUWhMV1FJTEFfZmptTndvSEdOaDlSaGtkdm5oYWpYT2hTeVJZdjlLdElCRnJyVFVRYXpFTDg3VjV1ZmhqUVY0N1h6c0NyM0R3MXllRWFPVGhqOEx2eWl0cF9kdVFtTFE?oc=5",
+    "publishedAt": "2026-12-04T13:27:46.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "프랑스와 동맹국들, 러시아에 연료를 공급하는 선박에 대한 제재 논의 예정 - Reuters - Українські Національні Новини (УНН)",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "97a493ff7ee95448df891649d3ebb11b6defb227",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "France Announces Sanctions on Ships Supplying Oil and Fuel to Russia — Barrot - uatv.ua",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUVIdm1xTE83WFhsVm5xNHYyeWNCZFJHRmwyVDFiRUxvUE1EcF9GbEdPbHpGdXZEdFNWd1BfMGhzYlhCQkg5aWdlYlBOTk0yMnZEb0FCSEo0Y3pHNUQyWHZiQ2RZUWRxdW5LbGRVakxISXJEbFhMR183QVFXeHg1ZU5pVFl5bmp3U3VYcW92ZkgtZHQ3Um5WVG1DWQ?oc=5",
+    "publishedAt": "2026-12-04T16:04:00.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "프랑스, 러시아에 석유 및 연료를 공급하는 선박에 대한 제재 발표 — 바로 - uatv.ua",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4a4cef4657305af9fa3a35b82f11823dac188388",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Donald Trump's Supreme Court Fight With Hillary Clinton Escalates Over Sanctions Totaling Nearly $1 Million, Docs Say - Yahoo Lifestyle Canada",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGlwQkF5SEtzblp2eTZySjlkNTlfa3RXZkxOSWxCMGY3MFNxWUFfZm1FZEsyakhrN1VoQnQ2YnJ3TERzb3VZSnlmMUVxbndkcWFvMGZwV3pSdDM2VEdmT0JCQTNHdDNpc3pPMjk0aWcxM1paN2d5eGwxR2RwQ0hGWg?oc=5",
+    "publishedAt": "2026-12-04T15:36:28.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "도널드 트럼프의 힐러리 클린턴과의 대법원 싸움이 총 100만 달러에 가까운 제재금을 둘러싸고 격화되고 있다고 문서에서 밝혀졌다 - 야후 라이프스타일 캐나다",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "0ab0538701ace62fe504784c71deb79f49b9ec3e",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "The European Union wants to impose sanctions on gasoline and diesel fuel supplies to Russia - Наша Ніва",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1MNEhYbk9MVmdTSEVWRzl6MkwycWJ1OTdOSkswWmdWY0dwLTRKRGZlSGpLbGdGX1FWaHRSU2U3bU9tV0FKUGfSAUtBVV95cUxPM1dLV0FzVlM4bk5WN1lDZ0lRU21WNDBwX2I3d0JCd0FGeHBvX29UdzlCbmJUZTJrRzFtQzlzZ1BjVk9URnVQYjBBX28?oc=5",
+    "publishedAt": "2026-12-04T11:05:11.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "유럽연합은 러시아에 대한 가솔린 및 디젤 연료 공급에 제재를 가하기를 원한다 - 나샤 니바",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "48437726df5a9459c3290a31f7c5c0aa99092162",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Washington threatens sanctions against countries backing a maritime carbon tax - marketscreener.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSDBOU1F6SjVJQjl6M0dQLXJaM015Wk1kSGxfUnozS0VXNnRCYWRKNmIwc2hzaFBTTXkwQlpRb2h1YlpfcU04SnlncGt0VkFzUkdoRWxSVTBCbzhveS1SUkpsSmVUTmJEQ0lFZFoxRUJNX29NZkluMFdkWDgzS193QklKZXA5eUtna0VMWU5yb2Y2M0thWGdaZzNrSkJGOXdSVWtpa1NUZDJxRVh3WWNTT3E4a2lQeXlXSnoybU9ULVJvLWpUMFdWcG5IMA?oc=5",
+    "publishedAt": "2026-12-04T15:12:17.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "워싱턴, 해양 탄소세를 지지하는 국가들에 대한 제재 위협 - 마켓스크리너닷컴",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b846be0ed05eadeef515b5e32f10834062ec7161",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran’s Pezeshkian Urges Islamic Unity to Counter Sanctions, Boost Regional Cooperation - اسلام تايمز",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSW1UVThnM2dIRVFGamQtM0ZKMVUzaTNNZHZUWllDOVVtV0NDVXFGa3dHWjF2UFpYS0NmNGFqZlFaYzhKN1hPMEF0UVlfNko3eEVBendXeUU2dENrZ1JjWWJEcGRBczI2QUVzV3ByczBjSTdfb296Vnlwd2NveWJYVXVkOEQxTThIQkFRNmRCTkEwTUlnbnhYMmhGLTFsOFJKeE9OX2p2eV9Wd3NsVDh5WDQyb1pDWWd3aTBLVDk1V1JXWlMwT01Z?oc=5",
+    "publishedAt": "2026-12-04T09:55:11.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "이란의 페제시키안, 제재에 대응하고 지역 협력을 증진하기 위해 이슬람 단결 촉구 - 이슬람 타임즈",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "2a7f2f174a37eee0cd39834110b230c1dd18c003",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Post Register",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNXJCaHM4U2p4R3NtWGNPX2hSRkJCSGg5cU1PRk94djhnbGZXMWtrZFp3LTdoaHNSNkJfb1NuR2xqYWJKaklUbUZlZDM0Q0ctZVBKNTFyQWM2UkoxMlVwb21JeUpIbTRDSkFTaFVuZThBVU9VZC1XTHJUakJWcWlZbXhpU1R6SDAtdXUzbHlsdi1RQ3pySUFEOWtBQ1F5VmRUQmRnQi1GLURLVVRmV000VGV4V0pQeUJRN0hPTWhsNFdfakhFT3NGczBIUzBrMW40Yk9DdF9DNUg4ZHdfVExUdjJuRWh5NFc0dVFEVUZyQzMzUF9CVWc?oc=5",
+    "publishedAt": "2026-12-04T05:08:33.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "이란, 미국의 봉쇄와 제재로부터의 완화를 모색하며 이웃 국가들에 구애 - 포스트 레지스터",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4c4d5e1418abe50e6f57c051d7f30cad0cfea5df",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "The 22nd Sanctions Package: How to Cut Off Russia’s Financial Infrastructure for War - Ukranews",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWW1NaWJEbFF1VnM2d2hjc0RFTGNGbmpjSE1FaUlKNVR1MzBBdkljamwzVV9ReUlYcTNLYW1DXzMzNE9TMU1nR2xwVGhuMkowekRUTEZtaWllT19oYmtDc1AwR3FNZHFUcDVlYnNKNjhRV3EwRFpEd0pYSlAzR1JPYTU3QkZUY3l6ZVZoanhpNHhSd2llWTZRcWd2ck84TVE0UWplOVpDcGJBb0I5OGlLWDI0MzhpSGVYa3VrX2k3bjk3d9IBxwFBVV95cUxOMERtVV9LSzhXNmxmSlN1Q1MzQjk1WGk0R1dsRm1kN0xQcWNFTkV2YVRvSkhWTlU2Y09UWnRkTEVVNmJ0T0NONzY4dGFEdk5uTGdPeHFwTW9xS1FDUWx4LWZ4b0xnaGJrQzVOYThsTGpRLVFLNXBuR0lvSHZzck1razAxQVFyVVZoYjhQVHd5OElPQVBHNTV6RnI2NmZQeEZRaHlXUkMyVzNRTkpnSjFJdUFfc2pmTWhNS0doTlhhMUdoV1NMR2I0?oc=5",
+    "publishedAt": "2026-12-04T12:28:20.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "제22차 제재 패키지: 전쟁을 위한 러시아의 금융 인프라를 차단하는 방법 - 우크라뉴스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "69c3447c3abd60502c7194d461b6184d72a278ea",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russia threatens reciprocal measures after US detains Channel One correspondent Mikhail Akinchenko over sanctions-related immigration allegations - Plataforma Media",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTTYyT09QczRUb2VmZTJ6WGs0M2ZKNnhySGpwd2F6YnVwcDdETU1qRkRfaGNseUtJajF2X1E3ZlM0dXNnem5mdmtNaktXZlc0eUVIUjloQzNadjRady11TlhXU0Z6d3lsYmxmX0Zwc0JpcEdsMVdjQXRGZjhtZTNkdlZEcFQ2ajlPUFN1d1p3VnBSLTRBOG4tWDdvRHNpM200dWh5c1VqbkowUDJRWXdNX2RTVTlxYUFRMnNySUpUc0JDQ1haOWFSOEU5VUhhc3BvbTFDZA?oc=5",
+    "publishedAt": "2026-12-04T11:15:08.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "미국이 제재 관련 이민 혐의로 채널 원 특파원 미하일 아킨첸코를 구금한 후 러시아가 상응하는 조치를 위협하다 - 플라타포르마 미디어",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "34187a1520181a5495f1275f401dc32c777f08fb",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "KLM to end flights to Belgrade over sanctions-related fuel problems - IntelliNews",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkVwSGlhUlg3WnFxY2tJbFNPeG41bktXQThDVzBMZlJPZWtkWVZCYmZaYmpsdXpHZHBSQ2VTVWhGdFZiYTJBbHBtbV9MeWgtNTNrNVIzSFNjdFFIRkhuYnk4TmM1c1hpZGhDVld5QW5vS29ndk5fZVYxdndpUTBKeW05Z2VYcUdtM0JBSk5wal9DT1Zfenp2TkNiN1FVY1ZVcGg0ek13UFNHSGY4MldGNlVTWUZoUW93?oc=5",
+    "publishedAt": "2026-12-04T10:37:20.000Z",
+    "collectedAt": "2026-12-04T20:13:20.974Z",
+    "translation": {
+      "titleKo": "KLM, 제재 관련 연료 문제로 베오그라드 노선 운항 중단 - 인텔리뉴스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "628de8e1eaf27e20650ffa3cd53adab541d05b76",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "France, UK spearhead intl initiative to tighten sanctions on Russia's 'shadow fleet' - Interfax-Ukraine",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90WXJxVjJibU1TcElDekkwdkZ3Y0IyNFRtdjZiS3NJNW9FRmRRUzBjTlhjTVZpdDlJaUJMaV93aHl4Mk0zckp1SVM3MWNodU9yUWdFUlBJLUNsX1VzU0J0elB30gFnQVVfeXFMTTRfMmMzbTJDS05EY0RjbC1WYkMxSW9YUGdYV1hKMkJoX1d6VFJiUGtSdmw0VklKNHhRa3dGdWp6cWU0ODVTd3ZBTHFuekJlZ1FFWHNVWFYta1ZmajJkQXBiUWRCLXg1NA?oc=5",
+    "publishedAt": "2026-12-04T18:21:02.000Z",
+    "collectedAt": "2026-12-04T20:13:20.975Z",
+    "translation": {
+      "titleKo": "프랑스, 영국, 러시아의 ' 그림자 선단'에 대한 제재를 강화하기 위한 국제 이니셔티브 주도 - 인터팩스-우크라이나",
+      "snippetKo": ""
+    }
   }
 ]
