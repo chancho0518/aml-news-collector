@@ -1204,5 +1204,1234 @@
       "titleKo": "카가메, EU 제재에도 불구하고 르완다 광업 수장을 내각으로 승진시키다 - Idaho State Journal",
       "snippetKo": ""
     }
+  },
+  {
+    "id": "15e6a8df520cf68a2246b3df2929f816b142dbcd",
+    "source": "파이낸셜뉴스 금융",
+    "category": "domestic",
+    "lang": "ko",
+    "title": "소송금액 수백억… 송사 시달리는 카드사들",
+    "snippet": "#OBJECT0#국내 카드사들이 연체 카드대금 회수 등 영업 과정에서 발생한 소송 부담이 커지고 있다. 올 3·4분기 기준 카드사 관련 소송 청구액 규모는 1900억원을 넘어섰다. 카드사들은 재무적 영향은 제한적일 것으로 보면서도 이미지 훼손이나 당국 제재 등을 경계하고 있다. 16일 국내 전업카드사 8곳의 공시를 분석한 결과 올해 3·4분기 말 기준 신한·롯데·비씨·삼성·현대·우리카드 등 6곳이 피고로 계류 중인 소송사건은 총 192건으로 집계됐다. 합산 소송금액은 334억4660만원이다. 롯데·우리·현대·KB국민카드 4곳이 원고",
+    "keywords": [
+      "제재"
+    ],
+    "link": "https://www.fnnews.com/news/202612161826147462",
+    "publishedAt": "2026-12-16T09:26:10.000Z",
+    "collectedAt": "2026-12-16T20:41:27.399Z"
+  },
+  {
+    "id": "0fecc325458a1370f04a1d6bc59264777390fb7b",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "ASH 2026: J&J’s showcases promising data for bleximenib in R/R AML - Clinical Trials Arena",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXNheE9wS3Q5Y2FiX2xJQzY5TmxYdVZ0eW02d0RSTEtNY3JuaHJoQU9SVFF1MU5mc0NWM1FBWWlLUzZrXy1lYURSbUhFR2dubFBncjQyalJ5T2ZtaWNHVG9yMXJ3WXFpNHNYSS1FUG5tel9uV2tOSUdFZGdJZWFJMld0cGhxMHhyT2JhVzZBd0ZFaFRubTJCYThDUDlTcFdabFRvYnNxY3pPaDVTMWpKQ19LRFp3M2s?oc=5",
+    "publishedAt": "2026-12-16T16:52:20.000Z",
+    "collectedAt": "2026-12-16T20:41:27.645Z",
+    "translation": {
+      "titleKo": "ASH 2026: J&J, 재발성/난치성 급성골수성백혈병(R/R AML)에서 블렉시메닙의 유망한 데이터 선보여 - Clinical Trials Arena",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "96f3d09200820eac3b4ea30675fcc4ff92742a16",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "AML/CFT reports - Global Regulation Tomorrow",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85RG9ia1BrNFhycndlTklNcHp6a0E4Y1h0R0pRQ3htbjlPRWFvaHQ0RGdZanpXQUNDbV9EclgySk9WSjM4TERwUjFmVkd1QjZLMnUzdm5VcnhyT25wd2hubnZLRVU5N2p6X3Qw?oc=5",
+    "publishedAt": "2026-12-16T15:07:57.000Z",
+    "collectedAt": "2026-12-16T20:41:27.645Z",
+    "translation": {
+      "titleKo": "AML/CFT 보고서 - Global Regulation Tomorrow",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "8951f6b75ef1881e607deb93248e98fcffb84885",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "To Stop the Flow of Illicit Finance, Regulators Must Close Crypto Gaps - Bank Policy Institute",
+    "snippet": "",
+    "keywords": [
+      "illicit finance"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaExwNllHWWFxNXZUcmF1TXRKcklYSkkxZDNncEE2Q2haeW1vM05NUEw2RktmWmRSaWNqdDJFUU9oVlFQTTZkclJ2MnZhY2lYb0hLNzRFWDNfOU40V1Zad3BIRF9qR0d0X2V4WTQtOWk4d0xVNmcxalZ1X2FMNEFRQVdqejRyTGFZT290aF8xbw?oc=5",
+    "publishedAt": "2026-12-16T14:00:36.000Z",
+    "collectedAt": "2026-12-16T20:41:27.646Z",
+    "translation": {
+      "titleKo": "불법 자금 흐름을 막기 위해 규제 당국은 암호화폐 허점을 메워야 한다 - Bank Policy Institute",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "787597f390766e4383dd3a890d2f7d410d1b0a68",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "AUSTRAC changes annual AML/CTF compliance reporting arrangements - Dentons",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWFdaUVhWeHFkYnh5NV8xN0xSZHM2ei1WNWc3VXo0Y2dtZGhTdlBLVl9yRXVoYk5MMlk4QmxEX1J1TUI2Q244ZVJnRVVocXdleGlCSkY0X1U3eUNmeXNBeHo4OWFfa2JRUjRpLWg1T2JnZEZWcW5fMW1RWUhYTVplcEZwTU9meFpXYjdubzZMS3Q1cGFfVjRRbzJWOW1tMHU5dndiT0JhX0FiZw?oc=5",
+    "publishedAt": "2026-12-16T13:05:25.000Z",
+    "collectedAt": "2026-12-16T20:41:27.646Z",
+    "translation": {
+      "titleKo": "AUSTRAC, 연례 AML/CTF 준수 보고 조치 변경 - Dentons",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b5dd645eead1a2fceb95dd8719cdf38333784841",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Mendus Announces Genmab Collaboration in AML and Reports Positive Vididencel Trial Results in CML at ASH 2026 - Oncodaily",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tbk9OcHJXaDZJSGI3U1poQ2lUdFdTSnFhZ054UXl1b3M1MWthdUJjWHR6RFpSLW5ZZkpLSzk2ZEpYU3JEN1Jpc1FtUWJNT3lGS3B5OTBnazJER1VpXzVmeg?oc=5",
+    "publishedAt": "2026-12-16T17:48:54.000Z",
+    "collectedAt": "2026-12-16T20:41:27.646Z",
+    "translation": {
+      "titleKo": "Mendus, AML 분야에서 Genmab과의 협업 발표 및 ASH 2026에서 CML 관련 Vididencel 임상시험의 긍정적 결과 보고 - Oncodaily",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "22388567f0828b40a1959807acb59a3231bb043f",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "How large US banks should judge AI AML platforms - FinTech Global",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOG15eTZLT2pOQjJtRmE4b2w0cWJCbEJCeGY3U2s1TXJwM0NvMk51OXlCYnVpdkczdUlQTDVYNFdyTUZFTFVja3ViSFIzdzdZSVkwMGNGSGdXUThlWjBXNU1SMGlnRW9UaHZaRDlFOVlHcGJiS2p3Y1hOZ2hENkpjaS1rNFdtS0pnZGlr?oc=5",
+    "publishedAt": "2026-12-16T14:10:04.000Z",
+    "collectedAt": "2026-12-16T20:41:27.646Z",
+    "translation": {
+      "titleKo": "미국 대형 은행들이 AI AML 플랫폼을 평가해야 하는 방법 - FinTech Global",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "58abc3011fcc026ecf3d379dcebee1c7d602bfd5",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Precision Medicine in AML and Time-Limited Therapy in CLL Take Shape at ASH 2026: Drs Gruenbaum and Shah - OncLive",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON1BMUzBuZ09rQ0hDaTlDNUtXcGdLYkEzNXlxZjRpZUR5UkNfaVVpTmFzZjY2blkzVHBZTzNsTnpLOFAyV1Z6a1RINmppV0ozSnhLSlVkNThrcl9CeUNHdDE3cXozTjBrbUswY3JSUVlQNVVXeC0zejk4cUMtMEJEb2R2MUh3SHBlTmRiZFp6b0tneEJZeldtSXJHUmUtdFJJOUJ4UERLclZQM25ZR3VuQUxWZG1pZ1NISk1tQlBaUkt2cS1ZUnZPYW9iUEo?oc=5",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.646Z",
+    "translation": {
+      "titleKo": "ASH 2026에서 구체화된 AML의 정밀 의학 및 CLL의 기간 한정 치료: Gruenbaum 및 Shah 박사 - OncLive",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b59a69c86051767cd406bbfe2bc9b7383410fc31",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Earlier treatment? AML mutation-targeting drugs boost survival - BioWorld News",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZms4bGxhMmJSM3RpSG9fNXZEMVptSXNCWURnMU81aW9BMHMtQW96dDMyZEgxbzFxMjNOeGZvTVVYYTMwNVRqMC1YaHY0TTlSU3NsdEV0U1E1aVJ6ZEdPalNSY2E3WTJyZVVtZFBzOFJGTGlxMGFUNDlDVmZ1em1YUDk3VDhsT2dNejd1NWp0SDh4QWtyRS1NQ0hfLWlPdzF1eUZodA?oc=5",
+    "publishedAt": "2026-12-15T17:00:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.646Z",
+    "translation": {
+      "titleKo": "더 조기 치료? AML 변이 표적 치료제가 생존율 향상시켜 - BioWorld News",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4fc5aa61b5e07651cc9ccd50f18fa3602021a2f1",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Gilteritinib Plus Standard AML Therapy Kept 68% of 24 Older Patients Alive at Two Years in Early Trial - Medical Daily",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0dGVkxaZXRvZUxZY2RoXzNzYVNCX19USXA3N29VQ3pRbV9FdlNlTkFTUG9tWWxYQmx2UnFRTk1tbUhNU0Uyck90UUtOVGRiMjNRS0FxR0g5TEE0dmV1aU9LQmVkc3FmNEc2TTdwSUk2MHlaZ0FMcHp5MmZJcmxMN2JaZE9uNk5BU21KXzhENDZNNDA?oc=5",
+    "publishedAt": "2026-12-16T15:37:36.000Z",
+    "collectedAt": "2026-12-16T20:41:27.646Z",
+    "translation": {
+      "titleKo": "초기 임상시험에서 길터리티닙과 표준 AML 치료법 병용이 24명의 고령 환자 중 68%를 2년 동안 생존하게 해 - Medical Daily",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b8a7ce61179533e40428a752b6980c96981d7c81",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "The Verification Threshold: Where Crypto Gambling Meets AML Compliance - finchannel",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa0xidzgzLUpoSEZjbGpmY09nMFcyVHRxUGlUTkkzYWRNT1ZmcXdobHpGRloxT0sxblpRMFZkNW9ZVUlMSi0zNE1lYXhzMFd1VGY5NWRpYmJxWFZDS2VRYXdyNEZSQmNFRmVOMTl0NjdDbnlZSGhXUWxuSHVMdHg4RTRwUXY4MUxKRFhCenl0Rmo1bTNOaUVEM05ydUVnUWFXSkF3SE5zRmxYc3FyS2psLV9xeUs0TjZsSGw4cFZBbWFseDNqR0lGMjF0SUt3LTNsMUZVOGw3ektWczIzSkE?oc=5",
+    "publishedAt": "2026-12-16T12:29:58.000Z",
+    "collectedAt": "2026-12-16T20:41:27.646Z",
+    "translation": {
+      "titleKo": "검증 임계값: 암호화폐 도박이 AML 준수와 만나는 지점 - finchannel",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "8610e3701fccc4615ba534f9335da0eab38c70f4",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN issues new AML rule impacting registered investment advisers and exempt reporting advisers - Norton Rose Fulbright",
+    "snippet": "",
+    "keywords": [
+      "AML",
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNEljUkFGQVpYSGcxYjg4UXRvR1g5cUlSRzAwTzVzcEhYek9Ga2NVbjRGNTZmUExxTnE2S2J1enpWVkRtMUp3cEdfOXZpNkRWYkFDbmxoRGNvS3VTYVk1amVSek9BYWJNRW9oRHlzd2FLNGZTWE15NndYTVQySmhmSVhNdEpKMVE3NXZLVjIzemJHd25NYlhzVU1OM182NWtaQU5xR1RHQlNnV1lxZVVHdTFDelViN2FLMmEtbWZ6Wk5CZFRzT0E1SDdHdjBjUThFeDd3M3lkZ1cwX3RMMk80YjJjdkR1NUI5VmRCQVF3LUY2MzVsdTM5d1N3?oc=5",
+    "publishedAt": "2026-11-25T00:54:21.000Z",
+    "collectedAt": "2026-12-16T20:41:27.647Z",
+    "translation": {
+      "titleKo": "FinCEN, 등록된 투자 자문사 및 면제 보고 자문사에 영향을 미치는 새로운 AML 규정 발표 - Norton Rose Fulbright",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "71e4ae929dec951e8c43e013956206fc7768f1eb",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Follow the account: What the EU's new AML rules mean for online gambling - Regulation - iGB - iGaming Business",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHNLbVFYVE03SkNQbUhVc3R1Mi1zOXFJQlI3VEVZbGRKRGI3NjZGWGg0YzNraWJxVXRySXUxekVyLUNsOUJyb2hOeHZCNGd5Yy1Cb01vTW1aR1dYZmxucDdnMUtrSml6cy16d3VnR2FkRER4NDVWbGpya0JGSjEzZGxCS3NHbkZ4dm5ZX0ZuNEpNaGFTb0pNNFpBY1JhY0R5bEVSMUx6bnVGbXMyczBqOURERzQwVEU?oc=5",
+    "publishedAt": "2026-12-16T13:50:09.000Z",
+    "collectedAt": "2026-12-16T20:41:27.647Z",
+    "translation": {
+      "titleKo": "계정을 추적하라: EU의 새로운 AML 규정이 온라인 도박에 의미하는 바 - Regulation - iGB - iGaming Business",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "5274ae23454eb53d6ff904294b195f8f2969ccf4",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results - Yahoo Finance",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc2VQT3hyY1pBd3RZTjNXRlB6SmRTOU5wSUpxbjJLZmI4ZDlJWXdVbC1OOGQyNUU2V2hXdjRudFkyT1RvWVl1QktxZHI3a3ZqbXVBT1prYldKTDFVS2RzLThiT2diVG5uSnRoOTM5ZE5iYThxcng4VnJWdjJvQ0FLaHBzd2I3TUNEenl0MDN5UDh3QUFIX2Rqd2JINA?oc=5",
+    "publishedAt": "2026-12-16T02:10:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.647Z",
+    "translation": {
+      "titleKo": "SELLAS Life Sciences Group (SLS) 주식, 임상 2상 AML 결과 후 프리미엄에 거래될 수 있어 - Yahoo Finance",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "5eedba01d99187d85746d481921a5fdb40ebe5ab",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Bill C-43 has one small step for Canada’s anti-money laundering regime - Gaming News Canada",
+    "snippet": "",
+    "keywords": [
+      "money laundering",
+      "anti-money laundering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhWUVueGR3aEdiSjdqeHRnOG1OdmRCUkdNNHZOZjRfMExtT2NqVGhEYkVxWF9oYnVfSWRGdVpHZERhYlNSVk9MZmxZVDNTMUdXWlVpZW5Ib2xPTFVzVjkwZWFhVVZzMVlSUzZKZXoxYzBPZmRx?oc=5",
+    "publishedAt": "2026-12-16T19:54:15.000Z",
+    "collectedAt": "2026-12-16T20:41:27.647Z",
+    "translation": {
+      "titleKo": "법안 C-43, 캐나다의 자금세탁방지 제도를 향한 작은 한 걸음 내딛다 - Gaming News Canada",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e2b57f575e23c3a3d5bcc120ea10dd5e4b7da4c0",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "New Data on 14- vs 28-Day Venetoclax/Azacitidine in AML - The ASCO Post",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREJnb1g2dzhkaWdEeHVBWklhdWpMdWdGYlF0QTZNczRCdEprSEpZTlN3dEhGQnYwNS1jNHJ1ckNEdVB5ZjdiUUZJSExyeHVmOVVrRkxnaHJjSGEtSU9FRXlkWlRtNWtWcUpJTkUzRFhlOTMyei1kVHBRZUZ4b2p1ZEpvc2U5YjRFeHdMM09uWkltZkdreDhVWGFNLXRfNDlM?oc=5",
+    "publishedAt": "2026-08-06T07:00:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.647Z",
+    "translation": {
+      "titleKo": "AML에서 14일 대 28일 베네토클락스/아자시티딘에 대한 새로운 데이터 - The ASCO Post",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "559f2b380aa4b62be5a87b69b66acde79c0bd99f",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Kura Oncology Reports 100% Response Rate in Small Frontline AML Combination Study - NewsBreak: Local News & Alerts",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTDlsSUZjd1FqQno1SXc5VTdOOFZhNXFEX1E4T2hsOEFRbmdsU09MOFgwM2FCMXlFT3BVeW5IenNxLUx2aGEtZTZla3hhQ2xTT0ZKakRyNlRFa1dJTVVUTlJJblBtQzhxcXBGd0hlMnFpSkFhUV9TbFA3YzhzTU9UTGtmUUNUSmRfdjFIQ3dFbTZoSHd2SjktaXBJZm5YX1NIZ3ZGcVlEQy1fb3BydkVaQm1xemZWSlRKT3F5U3M5VVdIR3RaYkpBaGxGQXBvX1RGQnduTmQyd0w?oc=5",
+    "publishedAt": "2026-12-16T00:05:49.000Z",
+    "collectedAt": "2026-12-16T20:41:27.647Z",
+    "translation": {
+      "titleKo": "Kura Oncology, 소규모 1선 AML 병용 연구에서 100% 반응률 보고 - NewsBreak: Local News & Alerts",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "a0537579ff894476ba7a741b4fc5ceffd0c35c81",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Why Trulieve (TRLV) Stock Is Jumping Today: Revised FinCEN Banking Guidance - GuruFocus",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnE1RGVSa2FmU1NIdjIxczdPYmhkaS1LdlRLOWxucHI1RHBzNUV3SnB3RGhwVk1JZldMRjBvWmdxQU1WUjctU1ppbEZXMDJ6bTVfMmxBM1hxbC01bFpZeE5lLWxxT05PVVFoclZEdXBoc2V1dG5jSzc3Yk5hOUlwaXFSSWJhS0w1aFc3QnVnWHBvR0stTXJvMDUwOE0wLTdBT2FhSE44Q29EdFFqbEg3NA?oc=5",
+    "publishedAt": "2026-12-14T17:38:41.000Z",
+    "collectedAt": "2026-12-16T20:41:27.667Z",
+    "translation": {
+      "titleKo": "오늘 Trulieve (TRLV) 주가가 급등하는 이유: 개정된 FinCEN 은행 지침 - GuruFocus",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "a4179e5a9cf2df6e28b9e974496be6e175fc1bf3",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Trulieve (TRLV) Jumps 10% on Revised FinCEN Marijuana Banking Guidance - GuruFocus",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS1M1OTdTclBvSjRyckg0MDIzZ08zb2ZTTmdwYThsZVZnU0ZBckYyUllaUkxfVjNwaXo4S2tzRGQ3TEd1NEpSc2Jpc1RXNXI5ajNBRUdablBqcXhaR0M0TEo2LWhYMHZ5YUZVZXJVTFotV01rYXQ1M0YxSno0a3pFbGdCdW1uSVBBYWRaWWs0RVhLN0JXVDRiUTBvQmpabW16dVJuMHhEc3hkQQ?oc=5",
+    "publishedAt": "2026-12-14T17:14:35.000Z",
+    "collectedAt": "2026-12-16T20:41:27.667Z",
+    "translation": {
+      "titleKo": "Trulieve (TRLV), 개정된 FinCEN 대마초 은행 지침에 10% 급등 - GuruFocus",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "22388567f0828b40a1959807acb59a3231bb043f",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "How large US banks should judge AI AML platforms - FinTech Global",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOG15eTZLT2pOQjJtRmE4b2w0cWJCbEJCeGY3U2s1TXJwM0NvMk51OXlCYnVpdkczdUlQTDVYNFdyTUZFTFVja3ViSFIzdzdZSVkwMGNGSGdXUThlWjBXNU1SMGlnRW9UaHZaRDlFOVlHcGJiS2p3Y1hOZ2hENkpjaS1rNFdtS0pnZGlr?oc=5",
+    "publishedAt": "2026-12-16T14:10:04.000Z",
+    "collectedAt": "2026-12-16T20:41:27.667Z",
+    "translation": {
+      "titleKo": "미국 대형 은행들이 AI AML 플랫폼을 평가해야 하는 방법 - FinTech Global",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "bad03d2ca1f10495ec62cbe9a09cacac5d62fa18",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister - BBC",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
+    "publishedAt": "2026-12-16T07:38:40.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "콩고민주공화국 분쟁: 폴 카가메, 르완다 장관 제재에 대해 EU 맹비난 - BBC",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "8a75caa43cf7ca9aea9689d56aca8d8bff96da70",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU ambassadors agree to temporarily extend Venezuela sanctions - Reuters",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRF9sc3p2TUxCVTRIZ21LU0VxVmtHYWFfMkYybGYxOVp1OENBX1k0STFJNzZqN2c5UkRaRC16djlQZnlDeFBzaFBPTWxfV1RjWVB6ZUQ1YkZnblNqR3FPbUcyTUEzUlM0Tl85aTFiWmZGa0tORWhwbC1JUzMtbkRxQjQ1TnZDZnAxYzNLS2QwZnYtano2VnpWOTJWZDZDQWxxTTBMM1RnRjgtck9mREpz?oc=5",
+    "publishedAt": "2026-12-16T14:15:43.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "EU 대사들, 베네수엘라 제재 일시 연장에 동의 - Reuters",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "27254b89e1f621e1305b233d52e8b336f3d522c2",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Treasury sanctions massive alleged Caribbean cocaine network located 50 miles from US shore - Fox News",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUTVJRmFUT1ZsRm9zbDNVcW9xQS15VEh2ZDFRZ1ZqZWcwejF5NU5ZZFg5ZmJEMzlmYXRHNXMxcTc3TW9lSkpRblM4NlJGaWJCR3VJSjA3TzlvUklOelhrVmg5eFdzWGtlZW5RdGs0UVRWSFFtMjJZazkxNUhiMmJBUmhLR3UxQVFDQlpnMkp0VHpya0FpY1o5dnJ3QmVtTVB3YTRybGxLVFlOOGtoQkZMdmQyWQ?oc=5",
+    "publishedAt": "2026-12-16T18:38:20.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "미 재무부, 미국 해안에서 50마일 떨어진 가공할 카리브해 코카인 네트워크 제재 - Fox News",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "3fd443068cac4ec61b69f79deeb15f20ea73ef32",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "‘UK sanctions Israel amid trade with Turkish-occupied Cyprus’ - JNS",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV18wVE1JSHcwLW9WeGsyd2Q2TDV2Mi1hRTM2TkJaTVJQMGN1UXJXMFY5T1FVVF9ySTBTTkVUclZvY0R3THlxTElQWll2TW1uQ3pHcDBwbnpSVU9IcFI1QnpRRVVKYjBINDhjTXNHLW03cnhhVFlnOFk2Zm1tOHo1V3k3LVBkTVpQWm4xS3UtMy01M2Ru?oc=5",
+    "publishedAt": "2026-12-14T19:58:54.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "‘영국, 튀르키예 점령 북키프로스와의 무역 속에 이스라엘 제재’ - JNS",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ab6fcee8284eb021e38ff5aee87114ae6ff01e62",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Is the ISDS threat against EU sanctions overblown? Mikhail Fridman’s delisting and the lessons from Emergofin v Ukraine - EJIL: Talk!",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzZISTN3Tm55MS05OVZ0YUdNS2M5S2YyWDBvckhfVHphYVFrSmZvTEhaOXdyUV9rdnZGQm5lbjNfbUZuTEE0YnJGZ0RzbHZOLU5BaTQycnlrN051eDVMU0ZUbkpPcjhJeDdBQTdFNjB3MEw1TWxiQWRqQms5bmJZbWZKdDRFdUVTdzQ2c0tnSzZ0dndfemJPUDlrMTFJQm1xTjdEUVZuWGZhVzBQSWJDdTV4bFJsblJjQWZIanJMUWVtUXBBMEtwNGFaSVRJVllQYkJ3bmtnQjZDLUk?oc=5",
+    "publishedAt": "2026-12-16T14:06:18.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "EU 제재에 대한 ISDS 위협은 과장되었는가? 미하일 프리드만의 지정 해제와 Emergofin v Ukraine 사건의 교훈 - EJIL: Talk!",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "efe43cf5518dd6f10bdc424367ece6d07a666afb",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Trump administration imposes sanctions on Bahamas drug-trafficking network - Miami Herald",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEt6ZnlqT0tDelozU1dQaFZvLWdhZEVGdE12SHdUQkEwWnotOEV5UGZRUFVwZ242b0dSR3BGTnN0SnJJa1h6UHQyZ0NtTmdJQmlEc3FGZWZ3RHRoRmZhQ2gxY2FLWmdfd2tEdGVaU29mcmlmdTl6QzRuVXBILURpZTFwYjNGd1Y5eHfSAYoBQVVfeXFMTkhmbjBiN0hUUTZoc3l1MVRremF5ZVZvazFTNG9QNHRib3RKX3hFdlliUXNfX0x0TkxrVWtIMVhwSkx0R0pxQ1VhRnQzSVRLeVJXUEhzc2lRYUhYQ0JGQ2ZWZWZYZi0tQ1RLc25CSVd3eXlJcmxBUTZiRnMyRUhKV21fSVpuX0c5ZHBn?oc=5",
+    "publishedAt": "2026-12-16T17:32:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "트럼프 행정부, 바하마 마약 밀매 네트워크에 제재 부과 - Miami Herald",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7a72bae236ef505357746b74d56605039ed6ddd2",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole - Inkstick Media",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2UtYXFxRnlFVm1DbWRvTW9QOXV0bFNNYXJsbmRocHBJX0hZOW1jc2VyazlXdmd3azNFV1o3NUUxZmh3dGRFS2JKNGszcFI1UGJFa2tzTTFmRkljOHNIVnV1aWlEQ3QxYVZEbWlaMU1OTnp2QUN6OTRyd1BBcVJTVXJBZE1GTmVOZ0lsQWUwMk9tUQ?oc=5",
+    "publishedAt": "2026-12-16T09:41:15.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "호르무즈 해협에서 오만이 이란의 제재 회피 구멍이 되다 - Inkstick Media",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "032ab7f375dc2c1fac9993b4181c8ab9037d87d5",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Sanctions risks for APAC businesses: Practical guidance - Lexology",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlaSjdlTTZMRnpxaUJKeHdKWkhTYU05Undnb21DaFl4SjNaRnV3TTU3ckVSRy1PVVZUb09RZ1pzcVBoMHV0S0NmY2ZhN3VEVXNtVjJQWC02cDJNT1JzX0VVRF9GWW1YMkdaTUhDU24ybWRBNXhfclYyQmNZNk1YVDQyUkh3Z05mN29J?oc=5",
+    "publishedAt": "2026-12-16T12:45:03.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "아시아 태평양 기업을 위한 제재 리스크: 실무 지침 - Lexology",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "945240f0a2b65408744d01f6a19975bec53747db",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "The Stain of Sanctions: A Judge’s Warning on AI in Court Filings - Law.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSlBRMTVpWVd3U2JKTDQ5MkRtRTRYYlA2RDEwdkJZcS14S01XM1NVUVlSbXk2N0FidTlQQzhGYnlwZjJhN0pnTDdHaVBlRnM5WUp0ZnlFdE1UcmJyQkFiamhZZzhoOWJ4RExteVhjYWU0OG4yRjBiNzZDUmF5WVR3MHpHRm5zMkhRMm92bkFDZGJuaHZpTktEMjQ1RExfLVFyUWduLTR4cXNzN2dJbkhhR1RB?oc=5",
+    "publishedAt": "2026-12-16T14:14:44.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "제재의 얼룩: 법원 제출 서류 내 AI 사용에 대한 판사의 경고 - Law.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4990ec68267412aca77900646d09280878ca7b84",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russian Oligarch's Wife Secures Sanctions List Removal - Law360",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWpKbnJNSEhYTU5sY1lFUEcwemhaNFU0TjJ1Xy1QZUhtbndRZnhveDJWUXNYTjFqajVSR3M0QzVlVjd0SjQ1bXl0ZllaYmItbVFfZlB6TFdoOTVDLUoxdnhfSTJrS0NJb21Wa0pWdW9OaWU2VEE2TzAxa1ZBRDRtcHJ5alBvMEtkVlhDWTBPNW8xbWZHZmRfNjdR0gFWQVVfeXFMT2wteEh1LTJXcHVSLUN6Q0NsaXVfN3pvb0xUTEY1XzJ5aG9WTjNqS0lTcm9zVDUzbExaeDM2RmJseW14NDBfc19SbWRmdVAweTlWellmQ1E?oc=5",
+    "publishedAt": "2026-12-16T16:57:36.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "러시아 올리가르히의 아내, 제재 명단 삭제 확보 - Law360",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "926eaaa9a08f0f6884010ff82efdebe1ad0ff2e0",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham - BBC",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
+    "publishedAt": "2026-12-16T11:21:38.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "대사의 트럼프 메모 유출은 형사 처벌로 이어질 수 있다고 번햄 언급 - BBC",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b7cec53d13e58b37a7d2d41ddc721f224e3a65ed",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "'They Broke No Rule': 11th Circuit Urged to Undo Sanctions Over Judge-Shopping Allegations - Law.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWlOdEgwenNwbWxETHl0dGFLUnZhUGFxTUVWejlCZ1JGQWhnc1F0Yk9rM0JVZVBpNXY4YWJnLVBTZ3VKMGRqbDY1N2ppdVlKUzl4OEVybmlwUzdzN0hDS2dpSk80dnJnZXpYSEx4cDNEY0VLRjlhd21tOW04Slpoc1N6NnRGR1NsaHVwTHk1V3RFLTJGUjBsNmpJQkhuNXk3R3lzQWEyeXRqalNnWUdobDJrNEVsTzhkUnkydTk2Nktld3ltc3FfbFRramVTWk55WlZOOQ?oc=5",
+    "publishedAt": "2026-12-16T16:19:37.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "'그들은 규칙을 위반하지 않았다': 제11순회항소법원, 판사 쇼핑 혐의에 대한 제재 취소 요청받아 - Law.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "afe2d9b7137f897f4201483f091d3d25ee5a204f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US imposes sanctions on Bahamas-based cocaine trafficking network - Anadolu Ajansı",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWoxbF9haU0ydU1PV1A1TFNoZVpRNXdubGZIVWFHT09FMEJIdURZcFBfMkEwUGtHNWEtZWhTRUxES1NJbHVFQk53Mkk0SDg1WkdxSk5McTNMNm5qWlVhbHh3YnFZd2liclpFMFpRZlNCYjZtOGJnSW5OaFhuekdiQ3VLc1hzTzUwVDBpU3F2NFZzQnJOQkhHSW5mUDJoc25pOXJCRGtR?oc=5",
+    "publishedAt": "2026-12-16T18:26:13.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "미국, 바하마 기반 코카인 밀매 네트워크에 제재 부과 - Anadolu Ajansı",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "9372c6dbaf01f140570c301af1fd36734ed0ca4a",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Do NCAA sanctions scare anyone anymore? - Yahoo Sports",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZExwdW11SFZuQ3pxakNvNlU1azZKSVhOSklkQWx2a1FtZV9BclpxUjkwVGNtQnBDc3hWQ2xHM1lSM1JmR0FWSmpmcU9jQXpQSEVlRnIwRk55RlcyMmNicUlPSDJlQ3dZLVdkWVZPX1F2X1R6SXhBU3pwYmtWUXF0cGVTb3R1UTNlWjdNdw?oc=5",
+    "publishedAt": "2026-12-16T17:58:10.000Z",
+    "collectedAt": "2026-12-16T20:41:27.769Z",
+    "translation": {
+      "titleKo": "NCAA 제재가 이제 누군가를 두렵게 하기는 하는가? - Yahoo Sports",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "539c217fbfb041f1f5d9149f50287f2b71a7c853",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Associated Press: US Sanctions South Sudan’s Vice President Over Abuses - https://thesentry.org/",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2wzalFUMXJiUGtIdXVlZ09yY0FTVnMxNHdNQUYzZ1FYeGx1MXRVRWl3SzRBQ0ItOTg0VnI0UHNROEhLcVpuWWpNYjJoVURQQ2hEQ08teFJSM04wUXRWSVJtS18zVFZaN05kcjhRakJoN0JWYjhfRmY2aEFWTVRHZ3ZRYTJCV3JPNTA3YWZTNEh4NnJselY4?oc=5",
+    "publishedAt": "2026-12-16T15:51:16.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "AP 통신: 미국, 인권 침해 혐의로 남수단 부통령 제재 - https://thesentry.org/",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "01721a76591f1d71923cf2dfe1a4083965178777",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "European Union sanctions Iranian cyber unit over attacks on critical infrastructure - SC Media",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSEZLM0ZPbnVleUltS2prSkd0NjNiNnBrdWxxSFRiUWQ3UmdVakstekZnVjRuTkwwSFlYSU9oeGUyMGVHR21JTW9NeGpvLWlmaVRMdFNORWFLbVVzUmVKS1JEdnQyXzBLRkxXZnZ3YXVVS09TTVN0U2xhNnhVLUVHRy1nRWlQS055Y1JiLUw5NzZ6a3hLSmcyLWhCVS1kbmozQjVOSXBQN1RKU0ZzblFnME8wVQ?oc=5",
+    "publishedAt": "2026-12-16T16:16:50.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "유럽연합, 핵심 기반 시설 공격에 대해 이란 사이버 부대 제재 - SC Media",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f2564aabb19eea29cd048c3e0b367da2b83c2717",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "ICC Urges EU to Shield It From U.S. Sanctions With Blocking Statute - WSJ",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHBOM0JMOFA0b3JOVTJXMlE5RTBmOEdFRnRHbXpJWU1MZDBKajc5bFExbnIwOExtT2RwYUNGbTVqSkdPMWtIX3FXcF9CWWMtRmREZExuWHRPaVNfdENVVkRzeUxWeGlPQTVkc2tpV0JsQldpV2RfZ1J0TW9BQzdST25BeXJtbUxHdmdIZTFweGdpbFBPR1MwZE1Qd1NnaFVnb2RMUkVB?oc=5",
+    "publishedAt": "2026-12-16T16:33:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "국제형사재판소(ICC), 차단 법령으로 미국의 제재로부터 자신을 보호해 줄 것을 EU에 촉구 - WSJ",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "63536965b2091e671f01eed42e63c370c7cdbdea",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "France's Macron offers Russia sanctions relief for an armistice in Ukraine - Yahoo",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWZuQ1BMOW5hUHVsZG1Gcjh0eDlnZXNCRTRRZkdtZWtuTkw5T3BWMjBCWG5ydVN0WU1HbWwwVEtKcmZfZXN3b1BxcW9pV0dXRWVfc0JSUHBEaDdOVTJwSTFERmlzVHNmM2k4NU5VMW02QmgySk85cWpFR0RxNlBkdWxuczhUMnZFa3ctUVB5bHJWQ1JDSnUtUU93WQ?oc=5",
+    "publishedAt": "2026-12-16T10:06:12.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "프랑스 마크롱, 우크라이나 휴전을 조건으로 러시아에 제재 완화 제안 - Yahoo",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e92ea7324db3e444cb6075648bb0bb6a62a22a5a",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Frontline boss: US has waived sanctions on three tankers to join Hormuz shuttle - Hollister",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZm9XTmVFaWExSnFFcl9LblhMTDZ0MDFRX1VBMUpHM1FYaV9TWWZFSVJkRVJzRFpJSk4wLTVEaXlBSzlpQ3BtZlhsTEpYcGJvNC12Q1RhU1F4dmlmQlBtOW1meE1tcDNKU3VLSlpfUElUekRDM0lzOHc3N3FtVjk5bWZjai1iVGlScV9iWGNicmN3aDF4R3M2YWktZWx2Q3ZraXk2OGVhVGF2T3FiZDY3Q3NMU2VlWkJkeE1WT0ZySmpRUE16MGZfcg?oc=5",
+    "publishedAt": "2026-12-16T14:26:08.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "Frontline 대표: 미국, 호르무즈 셔틀에 참여하기 위해 유조선 3척에 대한 제재 면제 - Hollister",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "5de28dbdf4a2a135ea2362aea397e8ee94e6a22c",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU Sanctions Kremlin Officials and Allies Over Disinformation - WSJ",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa2k3bHNXZmJsTDVhZ1M5THJQdEdDVmowbmZ3MlFoNllzV2xhQjl6TTNMLVE2cFdXLTNVNkZzU0xmTmJaOWlmaHpQWDYtVTJNQzdsU2V4bVEzOTA4M3gzdmI4cEJQSTFwZ0E5OU5UOUV3aUMwYlVwdXVQb3VQcDhMLUt4TkU2SnNLd0lHUWlvZV9HUGc3QmRMUlptblFqTDA?oc=5",
+    "publishedAt": "2026-12-16T13:29:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "EU, 허위 정보 유포 혐의로 크렘린 궁 고위 관리 및 동맹국 제재 - WSJ",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "89685f05762811329bc34f2bc0c336ab5eb53c1f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "U.S. Sanctions Southeast Asian Entities Tied to Scam Compounds - WSJ",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkQ2X1o1dmNhY2RqanYyaGpkOEtNYnhfczk5NGtpd2dJd0EyNkQwd3NyZThXNEo3OWc5WjduT1o2UVMtaDVXQVY0TF9tbkw0X29zdk5jaXAyN3p5SkV3d20zUFZ5U1BxQ2FZZWN5ZmE4ZVpiMTVDeVB3ZUo1SXd2aGFIZGRVWnNrLTM4MUVxX3ZLdmtlTWQtQXNQcExEVVE?oc=5",
+    "publishedAt": "2026-12-16T13:47:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "미국, 사기 단지와 연계된 동남아시아 단체 제재 - WSJ",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "3ca149fedb41a7ec06bbf058603735a264c67ccb",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Sanctions, Economic Pressure on Iran Destined to Fail: FM - Tasnim",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnQ4MjNHNHJyQW1kTXBaZVpJYjA4empxUy10bEdtUkRCTmctM0tZR2ZudFBoUnd5cnFfRHdVaXlWeVZ5T1dGNVpfelBFMFA3Z09SR3cxQk05aTVUUW56dnZaekN2bVZJZXdYQVQzdk44TTVibk1ySmNYZzY1UnQ4YnJLdVVONEJQRXFoWUZPeDRjNUxyTjRRMVg4UG84Ti1RbUl3TXVxS0JVM1l30gGyAUFVX3lxTE90Znl4VDN4RlhySnRUdElhNW5SZFV4Ym8zNG9vUUZXb08xTkJZTjlxdVBGVmNHMjFxV0hXM0wxNG5Ta2lrUHVydXd6azBsQzhvUGNGb1dIck40YkdDM3l1cFViekNEc1lOaXhZemlUOWVhUDZIVzJBV3ZVaExLbm1FNUlPUUsxaGJLalRkeFg1VTFRT0wtdW9OMVMyTC16ZmtYaTJIaGwzblRCWDc5a0JQZ3c?oc=5",
+    "publishedAt": "2026-12-16T13:23:43.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "대이란 제재와 경제적 압박은 실패할 수밖에 없다: 외교장관 - 타스님",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "a083010fac033d80bc9ae04377e109e82cefc228",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU lawmakers push for tougher Myanmar sanctions after genocide verdict - TRT World",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmdDBtRmo4Y1cxeVhISGlnYzhhNm1rcUZ1VUFmaXVIVE8ybXRPakR6UVQ1SnB4VjFwYThLcGhXN1lvQ2M0ejhUVFRXZ1l3Nm9nVFc2cE1wN00?oc=5",
+    "publishedAt": "2026-12-16T14:36:55.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "EU 의원들, 제노사이드 판결 이후 더 강력한 미얀마 제재 추진 - TRT 월드",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "783af45c38b55f235c1e04999ce572660ba3cd3a",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Shipping Sanctions Compliance Italy: An Operating Model for Owners and Finance Teams - Global Advisory Experts",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFgtaGRFOWJPNVhCWG1tUGM1bjJlbFZKbmZFTDl0MWRVVXF3TWpKTUZpOFhkem5Db2NUTHc3azZzdGVRVWs4NVMzdHJTU29LaG5vYUJRTGVsdWhzai0yZzltNEJTOVJYWGpOMnFvOV8yVERmYXV6WVN0aVhRaDZGNXV2WGZNZkVMWnN4NHNDV09vcUVM?oc=5",
+    "publishedAt": "2026-12-16T10:50:40.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "이탈리아 해운 제재 준수: 선주 및 재무 팀을 위한 운영 모델 - 글로벌 어드바이저리 엑스퍼츠",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ef14d91a6dcff50936005bedf80b55a07fbba6a9",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Burnham warns criminal sanctions on whoever leaked Trump 'angry bird' note - Washington Examiner",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVRKclBXVE4xdEZqN29FNldGdTJrZ0JCYlVTVTYtV2c2T3dmWXBWbTFULUhqRHFCMEtYZEpqQ3BsTUZOdWFodl95XzZBekNEVENGN2NZVndYYjZpVVBwQWxFYWoteXZWalJwT3hlX2tVN0s3RUFrUVUwT3kyZlNpV3NTcVd1QV80VFhnYWhwQnhNZXFCSkVuTlBOZF8xRWZILTlzSVg1djlGTndHazc5dXRyU2MyRWZJ?oc=5",
+    "publishedAt": "2026-12-16T16:30:50.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "번햄, 트럼프 '앵그리 버드' 메모를 유출한 자에 대한 형사 처벌 경고 - 워싱턴 이그재미너",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ef402788f04f689692a548117b78d18dcbd2def4",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Amid US Sanctions, Cuba's Food Crisis Spirals - Newser",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbFA4U05panZUa1didUxwajF2RGFGNTFKUjBkMFRQV0N0bW95a3l0TWliZ1NvQUtuaXlHNVZuamhNaFg0clpVZHJwNHJsS2JqTGlJRXhPSXBaRnpxZ0NSMWNJandJV21Ib1VVbDFjcy0wbU10ZUU5c3o2eTcxUm1EcTJzSUlwVGFTTmhLQXo1VEY?oc=5",
+    "publishedAt": "2026-12-16T16:55:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "미국의 제재 속에서 쿠바의 식량 위기가 악화되다 - 뉴저",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "794c053f3c0dce1126881900c940a126d371e76a",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Trump administration undermines international justice with latest ICC sanctions and rhetoric on Iran - International Bar Association | IBA",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY3laMG84SWUtN29VOGJGVnV5eXc5ZkdIUmNWVXBaZ2xtSTluQ3lrMXdvaVdGSU8tR0RDMzZWM0hPMk1PVkpZdGxTbFhmOTVobTlEMFJvcUhLenJVMGd0M2t5b2JpN0s3WnhiSzJtLVVqcmNnZl80eHdKT3F0eXpzazFaeEJGR2lheHUxSlV5WG5iS0prVjZibDBVRDQzTzRNeVNJU05ySFBOM3NMcU1RbjJIWU1nVnBrQ254eTZ5SDQ?oc=5",
+    "publishedAt": "2026-12-14T08:00:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "트럼프 행정부, 최신 ICC 제재 및 이란 관련 수사로 국제 사법을 훼손하다 - 국제변호사협회 | IBA",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "23860befc6da4897e62f7d5325c814c5b388dc07",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "UK Sanctions South Sudan Army Chiefs, Opposition Leaders Over Violence - The Defense Post",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xRGl0aS04dWV3Q2RMR3U3eDhNZGxubjRCWkpXMmRmcXRSNmZNWExYeGhHSWRXc2FPOUZwX3ZPcG01dlI0aEZ2UnpkZlFncnhhWkdCNm03Yi1KN2FjOUJ6UTNMNHZsMHgxTjc5LU81NTQ?oc=5",
+    "publishedAt": "2026-12-16T14:57:25.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "영국, 폭력 사태를 이유로 남수단 군 수뇌부 및 야당 지도자들 제재 - 디펜스 포스트",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6aca68ebc826a1480d691064b11ad61a3852627f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU drops Russian Deputy Prime Minister Manturov, Putin aide Trutnev, and nuclear industry executives from draft of 22nd sanctions package - https://theins.press/en",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qT0hSUnBCY3gtLXNMa0hldHR5SF8wNl9SdWo0SGJOMFk1dmFVZW9ldU1zUWVVUmJPeEROTkNHM1NGOU5DdWp4OHFjTQ?oc=5",
+    "publishedAt": "2026-12-16T15:56:29.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "EU, 제22차 제재 패키지 초안에서 러시아 만투로프 부총리, 푸틴 보좌관 트루트네프, 원자력 산업 임원진 제외 - https://theins.press/en",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "29a862f724ec8e828fa6b5c692c65c2b3616b953",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US pressed Cuba to give up control of key industries for sanctions relief: report - WBFF",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWWNvNEFxSmNqcW1vSEJLRVpkSHFIaTlZSElmNTkzS19MYVV2bDlFZTVoTkotMTBtX3hvWDJJa0UxbXpTcUFVbEtSS1hvbnVWSGZaRnVIYVJtTE5XeEIyaTlPaUZOQlJ1M1FqTUhxbzh4VEt3Q3dDWVpVd1NxSWVnX0NBMmFvZndNZmNXRkJhYW1VLU1zTGZRU3cxX3BYWFlxcXRaLTRYNXdjVUhWcl90d0owMDBVT0dyS2ctSVF2TEg?oc=5",
+    "publishedAt": "2026-12-15T22:29:01.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "미국, 제재 완화의 대가로 쿠바에 핵심 산업의 통제권 포기 압박: 보도 - WBFF",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "93a4501ba8c5132fdef18b49eec55c13078f63a2",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Love us as we are: How does Minsk want to get EU sanctions on potash lifted? - Belsat",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcC1lTmlDV29Dck5DOE5QN3hDaVl2OTJKandhYThFQl93VHowazBvUHJLZmoyZUFSVWRYZmNtMmpxY0pjalQyN2ZIRVBJQ2Rpdk9TYWdITGJDWk9yeVEzakNIamR3SG9JZmVFNUNSZEtybll2YlB0RThsMmVaclpvdmQ1eDZSa2xmRXk4Y1ZOeWFOY3g1NlNIUF9hVTVHU2NSc2VMYk5VOA?oc=5",
+    "publishedAt": "2026-12-16T10:43:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "있는 그대로의 우리를 사랑하라: 민스크는 어떻게 가리비료에 대한 EU 제재 해제를 원하는가? - 벨사트",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6c74837da9f747734d047d79fbb5673596fcb98d",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU lays sanctions on Iran cyber unit - Northwest Arkansas Democrat-Gazette",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVphQlJiaXB6Zy1SSHVoMXk4Rzg1TVlLbVoyT0trNmNyNlc0NmFFaGZtalF1djlEM3J6by1aanNNdXMxT0tkQW1ZNWtJZG5KRXREM0xuM0JIM2N0WTZSR2JoZW43YzB1dUN6Qm5KZDdEN1Ztbmx4MXYyT05abkh3Z0dJZEJMT1k?oc=5",
+    "publishedAt": "2026-12-15T10:00:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "EU, 이란 사이버 부대에 제재 부과 - 노스웨스트 아칸소 데모크랫-가제트",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4538259a526f67442a3f3f47f84a2405cdc43b88",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US Sanctions Five Cambodian Security Firms Over Scam Compounds - Cambodianess",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzdva3FRYUEwMFBSSHdpM0xHdzNVSFpOdnpWT1hFak5zYXNobVpsSDZCOWx3bTlYWG9iWUh1cFU3NGxOVzR4d2RPbXNYQURJWXFRci1QSE0wMkJZeHJfZ1ZpYUlmbWRUTktXX1ZZbEh3dTdHVnhTcWNmT0FXeEZ2SWdhV20xWVF5UVB4NkZSaUoteHlZWUUxOUFNbw?oc=5",
+    "publishedAt": "2026-12-16T10:19:43.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "미국, 스캠 단지 관련 캄보디아 보안업체 5곳 제재 - 캄보디아네스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f9c71e8bb10c238a06d52fd54ba1f88c887ac562",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US Treasury sanctions Lao, Cambodian companies for scam ties - Ucanews",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDFHdXRiUnhfeENqbnJ3TFFad2M5dktpbk5XNVBZazVrYm9XSzRzcmFCZkRmZlRSWXRLU0hHT0FZdUJ5UTU0WHdObGpYYzZDemZ3bnRUb25UZDYxWWJJNWQwb243TXNLbkZpaFBla0VZSjhvN3hxMnhWX1hRQ2lzTjVaUm01ajlIeWZZcjdMTThBMlJiZC1icldkQdIBmgFBVV95cUxNQzFiNmRBSklzbUxJaXVHSWx2TFI5OVZPMUFYcXFRQjdYakpsZ1pTTXF6aGEyYjRxTFFwd2t4U0g1MDBSNGhicU43ZUFmNkhETURWQXV5VnFrQTNsWTk5dHZybnVEZkVkcjh0Z25nekFQTXl3c0lLVE9GWFRENGFweHNDU19YNWZsOWRaWW1IVFBpaVM1RHlYbVBn?oc=5",
+    "publishedAt": "2026-12-16T11:42:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "미 재무부, 스캠 연루 혐의로 라오스 및 캄보디아 기업 제재 - 유카뉴스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6b34b4d73d93a36cf7649df50aaa7d105e3556f9",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "When foreign sanctions disrupt trade: A blind spot in modern FTAs? - ET Government",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzE5RGtaMkJXbGJBRUJCUU9TNWszUzVLM0VjZ2czQURhQ0N6X0RMQTh4ZjZ3ay15a2VqdkFMQTVJcHo2dG9qcU41YnZ4WWJZZWQwWnNOZjJLXzgzMnIwM2VaZFh6ZVpUMVBkUGdEcFZzbUJJelh1cXZPbEhfdlIyMFRKOU1McTRCZE9GdVFhbWNqQ015OWNHZ2w0MTFoMktjbEVZeEVwSVBZNE5ybnB2SDd0R0YwanZLMjAwNm5oa1RPMnoyekHSAcsBQVVfeXFMT2hOaWxNTmhNWGM2NmxjLXo1alI5eThlYWlGVWVHWHJldGlraHF4dXFmY2dIX3BpZFFsN3pHZzdWbEw0alBMNlJXLTlzd2VDZXFET05QUW1ma0VDM2tMYnI2RXRHREI0bjhJRVRsQThtLURUdW8weTMyRjNDZlkzT0lOczZaV0J6bDNZaUhnb2k1RDVRMHFHU29VNVFlTjJQSVk1SEhUcmRpVnU3ekp3UW96eS1fVlBtSklRV3ZHTHlHS1hSRW5OYk9iQnM?oc=5",
+    "publishedAt": "2026-12-16T12:01:15.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "외국의 제재가 무역을 방해할 때: 현대 FTA의 사각지대인가? - ET 가버먼트",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4652fadacc07928fa00b445c80293a9ac1b28f3b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russia/Ukraine Sanctions Update - Month of November 2026 - Mayer Brown",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVktHZmp2TTNKR0NmMTJTUnRWNk4weGw3UkVUUGNidFR3WGlBeEJWNDh5SGZNYTIwQ21sN01jM1NQWUg1Tnp6YkcyQUp4ZzVWWTcxN3kyYmdTTmxlV21tSmVxTEJSWDhqS1p0X1ZBZGhPWUZiX3ZyUjFBV3hlX3JPR3hWU0NPZ21CbGN6Wm52Sk5aaGVDbDkxUmxuYUxyMk55eUwwaGJhd1NfbUZLMTVQLU9lUnA?oc=5",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "러시아/우크라이나 제재 업데이트 - 2026년 11월 - 메이어 브라운",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e87b9f277952295b2b9e1b7baefdf69c371fd70b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Venezuela's Rodríguez demands EU drop personal sanctions - TradingView",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWxHLS1lcE9MWDVIMFZScDlRQk1Xa1RjY2MxazV3TXY4RVNzR3hTcmxpMU4zR3Q5UGtROGRLcHpqUWg4QkU2XzJOTEtCbXVzZFpNeHhDa1BlQkE4cVlWUzF5aHRZRGJKeW0zWFUtWVZfU3JJcjE4dUNSU2RHWmd2R054VEt5My1HekF6aXNpS1ZIa2tndlA5bHZyQmtmX09PR2hHNXBLb1VCNWhkUTV5UnF6Yw?oc=5",
+    "publishedAt": "2026-12-16T16:54:15.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "베네수엘라의 로드리게스, EU에 개인 제재 철회 요구 - 트레이딩뷰",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "c94fa6034c4c74e8bc1e8bc03b5500474bad7ba9",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "VIDEO | Are sanctions on Russia working? - Trade Finance Global",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU0hkdEFsQnFZSUFWQUR4Y19JdG4zTWxMVFdHT0VlLWNmSEItX0ZtWTdvb25Fc0kzVlJkUDloTW9pQmhiTUpESmpvOVhtc1BxamJuTldOdWJQZ3ZmNXdibkgwNk5Ua2V0QnR2UWt6cERIS3M2anRBVEVoQUphNTVIc2hnWFFuZw?oc=5",
+    "publishedAt": "2026-12-16T13:10:18.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "비디오 | 대러시아 제재는 효과가 있는가? - 트레이드 파이낸스 글로벌",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "d027f70aaf479ab74ebd24c80906dd5c95cf717e",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU weighs dropping Israel tech sanctions despite Gaza genocide - The New Arab",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTA5VFp5VGNEa2VqUkNMaXAweDgxY2Rod3RPSGhOaHRlTUk4MkR3QmtLa3V6MElnZmd4TXlIME9COG1BZlIzQ2J0LV9kVW1oWjc2OVNJTXdzU24wVWlaUEYyYlEwUVN0NGItQm84NmdJR3FwNWxLMUoySXFpc3JnRVdscTZrRENFZGVsT0VlczBrbU1JZXc?oc=5",
+    "publishedAt": "2026-12-16T10:30:00.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "EU, 가자지구 제노사이드에도 불구하고 이스라엘 기술 제재 철회 검토 - 더 뉴 아랍",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "0bd971305dfaa67528b0216ed1a894bf68cca9a9",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Sanctions, economic pressure on Iran destined to fail, Araghchi says - Tehran Times",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFJKeEprM2RtdUQyenNDd3NUZmo5TnVxR3ppejJHSGhueGgwa20taENXb0RKR01PYkJIUTN4NlZrQk94UFV1NmdIdXFPRkFrTVVlajI0VW51M3UwNzZYNlZSNFgyOXZNV2dnSTdLdGRIQzZqWDU5Q0Z5SjdwajIyY1c3dVpNQmdEUnpsem1vYTBMVzJseUdaWFM3RVRtbmtLNnU4?oc=5",
+    "publishedAt": "2026-12-16T20:06:21.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "대이란 제재와 경제적 압박은 실패할 수밖에 없다고 아라그치 장관 말하다 - 테헤란 타임스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "25051a10bf89c95ddd99c81f087a4f1d0ecbde17",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US frees Russian journalist detained over alleged breach of sanctions - Yahoo",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZHhGdkM1WFQyaGpQVkU2S1ZHYVQ1eW5DME54V2NQY19ZeGtRYVJiYzJIZHlVWV9yN2NIOGhnWnQ1Smd6VXV5eUJUckYzclQySDI0UVhKU1BKX1BNZXp0RjdwY3R4VkpWUm9tcEJFbl9nSkZRVXoxcDgyQks1VXIwZ2picU8xbUx4d3UwR0d6RjBHSnYx?oc=5",
+    "publishedAt": "2026-12-16T18:18:27.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "미국, 제재 위반 혐의로 억류된 러시아 기자 석방 - 야후",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "a974f23092540bd0462453b98baa20800d680d10",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Condemns US Sanctions for Blocking Food and Medicine Supplies - 8AM Media",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOemYwN283a0MxWDdvQi1EanlOZl9rZDlMbS1RR0EyZTJ2MUZIY29MUzUxal9qQzBSWGViRGo5MmhVVjl1bEhKamhsbnJhYkJlRVZ4RFhIQ2N4STZvYlBwZFJlRnNtX3VQUUlsbW82bDVwME1jSXJhRzdTZ1FWcWg1aGdxZ1lpR181VEJkVlJuV2hsLXM?oc=5",
+    "publishedAt": "2026-12-16T14:53:05.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "이란, 식량 및 의약품 공급을 차단하는 미국의 제재 규탄 - 8AM 미디어",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "c611b4f7cd1d7aab1df2472304a389b5dbd9226a",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Why are Putin's associates and video game creators on the same sanctions list? - Tomorrow's Affairs",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ3hHNk9PRXJ0NDFqdGRKNXRGNC1pSU9WQVNwWUV2VFFsTExTNUNOV2pTa0RnaW1DOTNTV2RKeXFrYTk1UGVfNjgyc2pJWUZXVUJJNjNiTEJQSEVIbExheVFzckwwc0xHQUR6c1RVYVhEWllXSVBYcTdSazk4bTZ5ZjJmaHRqQXV4WnFxWmRSc0RSaFNZaVFQNi1DV2loSGhGT2RkQ0FRR2lTQQ?oc=5",
+    "publishedAt": "2026-12-15T18:45:16.000Z",
+    "collectedAt": "2026-12-16T20:41:27.770Z",
+    "translation": {
+      "titleKo": "왜 푸틴의 측근들과 비디오 게임 제작자들이 동일한 제재 목록에 있는가? - 투모로우즈 어페어스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "81b23844dd38506e198ab18b01f1aaa3e92c7436",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "MEPs urge end to Hungary’s sanctions but demand more democratic reforms - Howl.Link",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QT2xVM3dRMktkVHNOeVV6S2VSLVc1NGxkUkM1NWpOdEF1SHVyeE13SkROM0xJOXlESFpv?oc=5",
+    "publishedAt": "2026-12-16T19:25:28.000Z",
+    "collectedAt": "2026-12-16T20:41:27.771Z",
+    "translation": {
+      "titleKo": "EU 의원들, 헝가리에 대한 제재 중단을 촉구하지만 더 많은 민주적 개혁 요구 - 하울링크",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "d1b2e8cf94d9b4f29f85d5d2fa0cb843a7549f28",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "The US Treasury has imposed sanctions on a provider that supplied internet access to crypto scammers - Incrypted",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHZOSEE3eUNHR0Jma19ZbmZUTFVsSHgxVnROVzhHQTJXdkU1QUpjbzBKb1NZU3pLaDdnbkJPd0Y2bGN3MHZFM05XZkhWanpraDVxRTlIT1Jpd1k0cUZUQlBoMnZCcmx2SnVBSWpmQTJUTzZsMVM0U0tvQkRwc0N5M1hBSlJfU3MtWmIwRkFtUXRqRDBSVmN4T1dacjhoSld4V005TUEzNjJ6eFFFRWkydGJ3Vk5selB0Y1U5ZVVoN0lRUzVFanc?oc=5",
+    "publishedAt": "2026-12-16T10:05:52.000Z",
+    "collectedAt": "2026-12-16T20:41:27.771Z",
+    "translation": {
+      "titleKo": "미 재무부, 암호화폐 사기범들에게 인터넷 접속을 제공한 서비스 제공업체에 제재 부과 - 인크립티드",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "2eb9e1f577e0c5b51ca124277d77d01f1fb5f63f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU parliament calls for more Myanmar sanctions after genocide verdict - Macau Business",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzhiN3JmM0JXY1psbEQxRmdsZUN0dUtHdFBCbnFCSUZDOVRPNFRTbmZKXzQwRFViVjRBYkxvN2tURXNkSHpOa1hzZ2JTU0xJZ1ozQTVGNWdjbUxLS0F3T0R6Q0E3YnFKWGE0ajJkaUdTRmtjM0pacUhJQVFNTXVKY2tmdkh4X2JENWpOS3FmbmVCVGdNS09MY3J6U1E?oc=5",
+    "publishedAt": "2026-12-16T15:23:43.000Z",
+    "collectedAt": "2026-12-16T20:41:27.771Z",
+    "translation": {
+      "titleKo": "EU 의회, 제노사이드 판결 이후 더 많은 미얀마 제재 촉구 - 마카오 비즈니스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "2ba973cea6892ad38dd5b317a4c0dc8dde178bf3",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US Sanctions Five Cambodian Security Firms and Two Individuals Over Alleged Scam Links - Kiripost",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTk2X2sxYXY5Q3o5Y084RFZOZVBDR2Y5cHd2cXJDbnBaTTd5b1pwUGFBclhaYXJnYWpfWE13WlRySE1OTjd3RktNY1h0bEw2M0FlVmViTzM0Y2V0Q3pYSFBQS25CV3Bid1pLNUFBdERKbi1zT3NDZDltQWl1VlZkSmMzMUtOLURSSWxBZ2ZQTlZlQnNfcDhtTUZBanNFWEZMekhBZkJZWGZUcjdhTlhpVG5xX1lsQQ?oc=5",
+    "publishedAt": "2026-12-16T12:05:53.000Z",
+    "collectedAt": "2026-12-16T20:41:27.771Z",
+    "translation": {
+      "titleKo": "미국, 스캠 연루 혐의로 캄보디아 보안업체 5곳 및 개인 2명 제재 - 키리포스트",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "aebdc4b41bfa05f43725acb4861e1d6154f7c669",
+    "source": "OFAC (Email)",
+    "category": "investigative",
+    "lang": "en",
+    "title": "OFAC SDN List Update: Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
+    "snippet": "[ http://www.treasury.gov/resource-center/sanctions/Pages/default.aspx ] * Search OFAC's Sanctions Lists [ https://sanctionssearch.ofac.treas.gov/ ] * Sanctions List Service [ https://ofac.treasury.gov/sanctions-list-service ] * OFAC Recent Actions [ https://ofac.treasury.gov/recent-actions ] * OFAC",
+    "keywords": [
+      "OFAC"
+    ],
+    "link": "https://links-2.govdelivery.com/CL0/http:%2F%2Fwww.treasury.gov%2Fresource-center%2Fsanctions%2FPages%2Fdefault.aspx/1/010101a27f46b9d6-a3debc1e-7ef6-4f85-843f-6fae1388511e-000000/8lkILCZq2E6JDJF2wQXtYRK9PoSMJFURMRuzOuZ93Ok=452",
+    "publishedAt": "2026-12-16T14:34:31.000Z",
+    "collectedAt": "2026-12-16T20:41:29.136Z",
+    "translation": {
+      "titleKo": "OFAC SDN 목록 업데이트: 마약 퇴치 지정; 마약 퇴치 및 북한 관련 지정 해제",
+      "snippetKo": "[ http://www.treasury.gov/resource-center/sanctions/Pages/default.aspx ] * OFAC 제재 목록 검색 [ https://sanctionssearch.ofac.treas.gov/ ] * 제재 목록 서비스 [ https://ofac.treasury.gov/sanctions-list-service ] * OFAC 최근 조치 [ https://ofac.treasury.gov/recent-actions ] * OFAC"
+    }
   }
 ]
