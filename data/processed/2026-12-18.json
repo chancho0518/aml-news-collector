@@ -985,5 +985,647 @@
       "titleKo": "이란, 미국 제재를 견뎌내기 위해 90억 달러 상당의 금을 활용하다 - Mining.com.au",
       "snippetKo": ""
     }
+  },
+  {
+    "id": "d692b6c73a7fd8171d552a19cdf18f54dc47e3d9",
+    "source": "OCCRP Sanctions",
+    "category": "investigative",
+    "lang": "en",
+    "title": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
+    "snippet": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman.",
+    "keywords": [
+      "sanctions",
+      "sanctions evasion"
+    ],
+    "link": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
+    "publishedAt": "2026-12-18T09:16:00.000Z",
+    "collectedAt": "2026-12-18T10:15:15.765Z",
+    "translation": {
+      "titleKo": "브뤼셀, 러시아 제재 회피에 대한 대대적 단속 속 키르기스스탄 전체 암호화폐 부문 금지",
+      "snippetKo": "최초로, EU는 한 국가의 전체 암호화폐 부문뿐만 아니라 주요 은행, 러시아 유조선 및 러시아 사업가와 연결된 카자흐스탄 결제 회사를 블랙리스트에 올렸다."
+    }
+  },
+  {
+    "id": "599eafba1d36d37ce28de3e58b0a834152eb9738",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "공소청, 中 밀항 보이스피싱 자금세탁 총책 송환·기소 - 아시아투데이",
+    "snippet": "",
+    "keywords": [
+      "자금세탁"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVmduT0hTTEwtaUotTTJBeWVGYUttcHRjczJvTVJyZU1oWkp6V0FCNDgwajRhUlpMMXU4MnBSTGUyV1VHVTIyR2tEczh1am9ZSEpXV1pwRWhkY0FKNm92WFBQd08tYlhBZ2t3OQ?oc=5",
+    "publishedAt": "2026-12-18T06:25:27.000Z",
+    "collectedAt": "2026-12-18T10:15:16.107Z"
+  },
+  {
+    "id": "9df84efb2e643bc3c4de32688f29b05ac4df8b6e",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "中 밀항한 보이스피싱 자금세탁 총책 구속기소… 100억대 세탁 정황 - 서울신문",
+    "snippet": "",
+    "keywords": [
+      "자금세탁"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SNjNHSjVvZWtBMVQtZG1zbTJBcFU2aGlPdV8tM19jSmI1NTdQTmtyTVhXZzVPNHJRRmh6ZzVhbEtxVGhXQ1EzUWxlNEl5ejJtXzJlZlE2MEdGQ1RHOVVpZFpqUkVKWXFTMEwzdGs0OA?oc=5",
+    "publishedAt": "2026-12-18T01:41:18.000Z",
+    "collectedAt": "2026-12-18T10:15:16.107Z"
+  },
+  {
+    "id": "b03f9484fa821e5e49e9c60b5e358561b64fa4dd",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "Block, Cash App 자금세탁방지 실패로 9억6,400만 달러 벌금 합의 - TradingView",
+    "snippet": "",
+    "keywords": [
+      "자금세탁"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mVmxDRlhFOUFJMS1lV3lvQXFhcTNtd2RZblBmQlhEQXpKTFBiRWpzcThJNng5MjBPaVE2X0VSUVFLc0VCakVUX2dYRlFTMWhGSmVCUnV6NHpyYlVEbkk3QzBUaXMybUlKWkwxanRGOA?oc=5",
+    "publishedAt": "2026-12-18T00:18:02.000Z",
+    "collectedAt": "2026-12-18T10:15:16.107Z"
+  },
+  {
+    "id": "f736c813784a039178af4fd37a9f29072f38a0f2",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "잭 도시 ‘블록’, 법무부와 1조원 제재금 합의…자금세탁법 위반 혐의 - 블록미디어",
+    "snippet": "",
+    "keywords": [
+      "자금세탁",
+      "제재"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UOWd3THNDYkFLNGI3Tm0wclU1N2xIVzBJU1BjQjVTWVBQWnJCb0c2UVo1MG5qeEJ4ZnZYbnEwOXFtN1VMSkx2N2kyV0F4OFVUVDBxSm1aRGU?oc=5",
+    "publishedAt": "2026-12-18T05:10:02.000Z",
+    "collectedAt": "2026-12-18T10:15:16.107Z"
+  },
+  {
+    "id": "99ca7c67204ce7592074eb67dc651ef06ce348f4",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies - AP News",
+    "snippet": "",
+    "keywords": [
+      "money laundering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2swR1pzcEZRQmg3MjJCY292SVJ3MnVLaW9TSU8tNENtU0tCY08teHB6OUVqSWJJVUF0VGJpdjdqVGU2UzY0MTRJSC1KRDM0Z0FUS3FKc0g0cDROM1psTUZuLWI0Tms0TnplZE1HM2lsNkhKT1Z6TjNTbl9xZUxuc3ZOaktKQXltcU9WVWhRdWY5MWh6XzhsQnpLcDd5Z25MUWVodDh1MTJsWjFyVVBVbQ?oc=5",
+    "publishedAt": "2026-12-17T22:43:00.000Z",
+    "collectedAt": "2026-12-18T10:15:16.067Z",
+    "translation": {
+      "titleKo": "캐시앱 운영사 블록 Inc., 자금세탁방지 정책을 '고의로' 무시하여 약 10억 달러의 벌금 부과받아 - AP News",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "a50266878b199a09b7e59e40065a28685da7c20a",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Block Agrees to $964 Million Penalty Over Anti-Money Laundering Failures - Benzinga",
+    "snippet": "",
+    "keywords": [
+      "money laundering",
+      "anti-money laundering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPODFVdGRzMDFEQ3VLN3RpcmZvSXlMMlNoUnlpckc4UFRLSF9TeHhvS2xFQWhsenBNbEhGa1k0elZnOTNuWVNOUjJFS0dETExOQ1hYeVZna3VvSDVaX19VRVdQckZZTkY4QV9vaDN4OTBjRkZPUnZ5RlBCSjc2eXRzZUxVblVaU2U3OERyRVpZSGZEYnJrQVQ5ZXgzV2FNX1hUYnZZWU93U1VUNl81cGk5T1Q0M0FKcTlFRllUX1ZYYVRtMW44dVM5Q3VLbEw?oc=5",
+    "publishedAt": "2026-12-18T09:57:41.000Z",
+    "collectedAt": "2026-12-18T10:15:16.067Z",
+    "translation": {
+      "titleKo": "블록, 자금세탁방지 실패에 대해 9억 6,400만 달러의 벌금에 합의 - Benzinga",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "730387409c9bddb8ff34df8b4007a4e94cb04792",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Fiserv's German arm hit with AML restrictions, Jack Dorsey's Block to pay $964m compliance penalty, the perfect AFC gift for Christmas and New Year. - LinkedIn",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVc4UG8yUWRDNC04Rk1ZaWo2eWJGcUM1S1VmMzdzNTRLNEZadmo0QlVmTk9zVUdNVDlsRDBENVZDTVRtZ2RUckZGcmRmdmdOSGt1UTdsSFJuZFFUenM1OW55Vmhob1oxbkY5cGJ6MURudC1JOXpIcVhsU3lpRFJoMklycF95SGxMaWhkdW1JeEwwU3ZENWprdi13UQ?oc=5",
+    "publishedAt": "2026-12-18T09:27:16.000Z",
+    "collectedAt": "2026-12-18T10:15:16.067Z",
+    "translation": {
+      "titleKo": "파이서브의 독일 지사, 자금세탁방지 규제 받음, 잭 도시의 블록은 9억 6,400만 달러의 준법 감시 벌금을 지불 예정, 크리스마스와 새해를 위한 완벽한 AFC 선물. - LinkedIn",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ed8de2a4d705ef675685114cd1a9b366b32db0db",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Jack Dorsey’s Block Admits AML Violations in Cash App - ForkLog",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXprTU5zc0RFRDluRGRSTTNLLVNKY24zc2FKcHVxZ1c0bGRwYjVSTnp0UE82ZEM5aUtOTWUyVUFzS0o1aWNqSGljcGszaVVKc3BxN3BKcGkxQi1KYnB1QkFVbml3YVNYZzVMWVptLXU2b05wQ1BCUGdUS003cy1ZUEJ3?oc=5",
+    "publishedAt": "2026-12-18T09:01:00.000Z",
+    "collectedAt": "2026-12-18T10:15:16.068Z",
+    "translation": {
+      "titleKo": "잭 도시의 블록, 캐시앱에서 자금세탁방지 위반 인정 - ForkLog",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "03623cd2ad3385da07ce7da040b028c6b2f4e6a3",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Jack Dorsey's Block to pay $964 million to settle DOJ anti-money laundering charges - The Block",
+    "snippet": "",
+    "keywords": [
+      "money laundering",
+      "anti-money laundering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWDAzWmhSWHJmaDRuQ1YyT3pESmFZMjNxYXVYRVZfWnUzZmpuZ2VWUGhYMmxUVGM3Rm5QTHdVdnlRZ3VjNmVCZ1pTSDVMUnhESE1fODhRekNkNXJiR2lCU1UxUWZVU3FTYmxQbThob29lVWgtZUZvNWlpci1OOExpOWxWZTVRVVpHWTA3NURMbWk2RGlR?oc=5",
+    "publishedAt": "2026-12-18T06:12:00.000Z",
+    "collectedAt": "2026-12-18T10:15:16.068Z",
+    "translation": {
+      "titleKo": "잭 도시의 블록, 법무부의 자금세탁방지 혐의 해결 위해 9억 6,400만 달러 지불 예정 - The Block",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "d2f7625d89013db6bdb4eb2d11c8657241ebb926",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Sensitivity to ATR–CHK1 pathway inhibition in MDS/AML is enhanced by SRSF2 mutations and reduced by RUNX1 loss - Nature",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NQnBuY2o4bW5hSEJUUmhLVkg1UlBGempnbXhLSG1TT2V2dzBJVDczVUgzZ2tyVlJiNFhyeDVCVVQ0SXFCem5qbU03ci05RC10MFRwSjdfSFF4MWhmU1VB?oc=5",
+    "publishedAt": "2026-10-06T07:00:00.000Z",
+    "collectedAt": "2026-12-18T10:15:16.068Z",
+    "translation": {
+      "titleKo": "MDS/AML에서 ATR–CHK1 경로 억제에 대한 감수성은 SRSF2 변이에 의해 증가하고 RUNX1 결손에 의해 감소한다 - Nature",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "381860dacf2dbb12a555c6c4d3fbbe7655dc7f0a",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Issues Guidance On The \"Who, What, When\" Of Beneficial Ownership Information Reporting Requirements - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "FinCEN",
+      "beneficial ownership"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR1I5eDNJTC1aajNucUpHUHBKSHZKRDJEYS1EckZTdElFRFBiNXZnbm1wNDd3OEZkc0lfd2t1N21obm1jN3N2WndUY0VYMVNESHJCMjdlQUNmUlA1T3dqUVc3Yld0SGpSMFhtcnpfeDhuVVpNRnotR0tYYU5RSjJTTTJ2UmFObDhPQnA4TFBsdzlmeGtNSHRwY3I0S18wMUN6a2d5ZUpjSHIycDRldENDaUZlb2JoZVpBNUNkMTY2TjhEaHNIOU9wcUNFOXU1azZGV2FoZUZnZ3R5ZjNnMUtkSW8wVzlTUWcxNDFneFRnU3dNMWc2MEhMcmx6SjJna0VsQW5zOExMX1E2Nkk?oc=5",
+    "publishedAt": "2026-12-17T21:08:43.000Z",
+    "collectedAt": "2026-12-18T10:15:16.048Z",
+    "translation": {
+      "titleKo": "FinCEN, 실소유자 정보 보고 요건의 \"누가, 무엇을, 언제\"에 대한 지침 발표 - Legal 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "3f24be7e42943d2c78ba96760c22e7f93809f32e",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Extends Geographic Targeting Order In High-End Real Estate Markets - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcXliVWRDLUUtdWd0a3JlZkpxOGtoeHJiSk51ZE5qRjVaNHh4QVhvdlZ4VDFoRGJRQ296bUUyRTBpcllFLWRRVndDUXl6QU81bU9ia0dVNmNnaXl1Y3dwb29CSFIxanlvZnFpQ1MzNWh6WjJ1Wl96anlLMGp0M1FYdkVtVFhhazdvdWozbVZvZUZ0UUw2b2hpY0g2UkhhUnpvUHFwQ0VrT3hacUVQZ2t4YVphZGllNmU0bDRFOVdtSEpXampPQnJWdXd4YzRiQWprYm1Dbm5FUHBXeHRpOWc?oc=5",
+    "publishedAt": "2026-12-17T23:51:48.000Z",
+    "collectedAt": "2026-12-18T10:15:16.048Z",
+    "translation": {
+      "titleKo": "FinCEN, 고급 부동산 시장에서 지리적 표적 명령 연장 - Legal 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "12a20a62c8a80286af47d33f1986de254fb22e71",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Proposes Permitting Broader Sharing Of SAR Reporting - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "FinCEN",
+      "SAR"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcUpXVE9wM293RFZVZFZ5ckJKQ3ZxeGotOWZTY3pIM0lWekZsdV9zVm9OdkxGMm1oNTdHZHVLdG16VGU3Q3EtVXJPd3p6Y2lJSWxxU0NEQl9DNmFsOVhPbGZFbmhpTmRGc0tlTFF1ZEgzZ1JrM3M1bWpJQ0c0SzZCXzB3NGRQaWxDOFg0ZF9lbFdmT21MR2JaeElfeWRSVEx1ZE1BVGJNRm9RQWZUNlk2SUxDVF9leHRzZjhkTDc3N2Jaak1HdVN1UGFjWQ?oc=5",
+    "publishedAt": "2026-12-17T19:31:16.000Z",
+    "collectedAt": "2026-12-18T10:15:16.048Z",
+    "translation": {
+      "titleKo": "FinCEN, 의심거래보고(SAR)의 더 광범위한 공유 허용 제안 - Legal 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f669029df945fe92a950f8b27075b2058bb3eb5c",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Locke Lord QuickStudy: Final FinCEN Customer Due Diligence Rule Released – Concerns Abound As Covered Financial Institutions Grapple With Implementation - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOeDNoVEZraHJLSDd3Z2FhX3hFaWFhMHltR1JlZjVCbUdHQVlDZnU5b1NOcDJiMEZET0M2WnA3N0ZZSlkzVDlybEVIR0lxM3kybFBfT01vVWY4ZEkybDJqdHJOM28tanF1WTJTR1FGVGtiallVVTBrdkp6a245cXM0Y3lhb3A2a0RFQWhhNTRucWhuMjFfRUFEd0V0dEVOWW5tV3ZaWnVCdHc0QUo5cHptaU8zNDJCOVJMMHZhNTVEc1U2a3BfUENOQXVkbEltdUo1aWc1a0FWOVk4ZFVlcnZtS1E0OEVHbzIwaWlqcERoR3pPQjN0a2JQbkwxUW1JTWs0TUIwYXV2cXFEcW1wRHVaV1FoVEdHRDF6QmdURlA5Rzkwa3Z0cjF5MTlsMTVvRlY5X01BV09McVJSRDNJc3F3V0k0c2ppN3piM0FzVXdvR0U?oc=5",
+    "publishedAt": "2026-12-17T16:07:22.000Z",
+    "collectedAt": "2026-12-18T10:15:16.048Z",
+    "translation": {
+      "titleKo": "Locke Lord QuickStudy: 최종 FinCEN 고객확인제도(CDD) 규칙 발표 – 대상 금융기관들이 이행에 애를 먹으면서 우려가 무성함 - Legal 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6c7d7a9b8b82311720a3f968bf5a3bae78ce828b",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Proposes Anti-Money Laundering Rules For Registered Advisers - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "money laundering",
+      "anti-money laundering",
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc0VJYlk2amZjUlNzV1FvNVJLNkdhVTRWYkNnQ3FFUjB5UTRrcE42Vl85TTQ5bklYVllibU03SWItel9vbF9mR2NRZUhrTTVIajNBTGRidXBoeGF6NHlzMUFMdTJvNWgtcks1dHpNdzJ0U1FLYVVqNVR3cnJ2UVRybWZ5dVhhQ1dxMVlEcjVBemExUEFQaGxoYTlqX0RsWkpMNW5mU0NjaW5ZczhTdTNITXNDNzU2MEtEbllNQWMydnd0R1RnbDRlTk9KT0pxaHE1Vm9ETEN3?oc=5",
+    "publishedAt": "2026-12-16T00:55:30.000Z",
+    "collectedAt": "2026-12-18T10:15:16.048Z",
+    "translation": {
+      "titleKo": "FinCEN, 등록된 자문사를 위한 자금세탁방지 규칙 제안 - Legal 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "2f65a98e72b048b1f27c4e136e2ae2906599ac48",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+    "publishedAt": "2026-12-17T18:15:56.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "EU, 운동선수와 암호화폐를 겨냥한 새로운 대러시아 제재 패키지 채택 - Reuters",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "224e69e9824c66f4630e6475acaf48e35a00b36f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Sanctions: New states of mind - kpmg.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUx3RnVZelJLa0VHTl9QQWlPM0dwWFVZcnU5Zjhhakg5T2NCS2FzUXRxclBHTjlaQUdqYVZrdGNkVjdUTmdTYjdWdW15NFZWVHBla1lTcjVPUkRhcU9tbjY0SW8zb0lWaHppT25xTDQzclMwdzV1ZzFDZnpjYzhJOXhDLUpUQXpxV3Rj?oc=5",
+    "publishedAt": "2026-12-18T07:10:57.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "제재: 새로운 사고방식 - kpmg.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "01c0f747095524788981b57d409d38e78201d06e",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US Treasury lifts sanctions on Venezuela’s tourism minister - Al Arabiya English",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUlmRTZzS1NlWVR1YVJ2emRBdWllcE1VZVVIcGV6ZFlCZEJKMnR5amhkY1JXS3otelMwQ1p6MnhqdUZkemZQUkVsaUUzbHNNNkJOeUVFbDBmUTk1eC1MRGZsdzFiUDhGNzE4dmxfUTRhcTVpLWU3U25FM3VIa2QtV2ZIVUxFM0h2dmF1OGtDODZneTFjX2VTRkhnRGFKYkNrMVNjVlpyZXdSM3BGeFo4ZdIBtgFBVV95cUxPYmMzZE91M1hudElhZ3dmeVU3X2gxX3lfUXpoMXozTy1NbHlIMzRpY1JnV1NtX3JrNWwxY21JOUdnNzUzNm1hLWRlTmpFalFXWXpNcC1KUUJUaVdIY1RpRXFYd1pIZDZUb3NXcEJmdk5SNGFlQWRkcmo2Q1ZqSEVrLWhyX09vMldrVGVFMm42eGdzREF0RTFoLVFnWl9YV1BfZGQ2U2VoNEd6OUdwdzNXdzJ0VEJSZw?oc=5",
+    "publishedAt": "2026-12-18T08:10:00.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "미 재무부, 베네수엘라 관광부 장관에 대한 제재 해제 - Al Arabiya English",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b0d9ec04f23c637ba98b3f59ce604b19ebd3f797",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude - Marine Link",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcExESFlsRE10LTlqNThUY0pUVmVfM25QUkg4SkVscTNiVXVfTmRKX25WUllMT0hxbzRfVkxIUWhwaW1peEVlVTI3WDl1NXRLOHA3aEJLWDY0MVVNZ2dpaGx6MjZyQmMzZGFIN1BxbW5UNFNiSnJMdnhCUE15bFFBYmxhSQ?oc=5",
+    "publishedAt": "2026-12-17T20:09:42.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "러시아산 원유 탈피 다변화 후 조지아 정유소에 대한 제재 해제 - Marine Link",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "945a2b3f5cf8753aaa0b6605b42c6b565ceff6cd",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU adopts 22nd package of sanctions against Russia - The European Sting",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2JDZGJsNklSZmhVcjRheEppam9EVks5NmdnNTJsalUxTEZMOHRfT3dzZC1jRWlzdU1HcGo1NGlkZENHT2haMUhjME5xb1ZuSksya3pHeWRCSmFHRTVtWmFyY21OTkJWWVQ0dWtMZGlGWVFkak9DUUtzd1lXZWdZV3V4ZGN1MklSY25fTHZuMEM1Zw?oc=5",
+    "publishedAt": "2026-12-18T09:07:42.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "EU, 제22차 대러시아 제재 패키지 채택 - The European Sting",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4d2cb31069a3d8d9d10f102b33616f4b300eb264",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "U.S. Sanctions 17 People, 6 Firms in Alleged Cocaine Network Linked to Ex-Bahamian Police Chief - Latin Times",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczR3T1dBTk9yNk15WVp6WHdBbEZtSWItWFhhSnQwTVU5aVNWUm52Nm9jQktsRDVzbERnRTlvRk5ueEtVM21PemdQWXlsS3RzX21Kdkdib092NjRpNVV4aVZqZzQ0ODVKY0hmTU5kb2pnSV9MQWpmd3N3aWlFa204RkNxM0t5Zw?oc=5",
+    "publishedAt": "2026-12-18T04:05:18.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "미국, 전 바하마 경찰청장과 연결된 코카인 네트워크 혐의로 17명 및 6개 기업 제재 - Latin Times",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f85543ecafbc8dc00a0938721d6a8456a4d0d749",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU court backs sanctions on Russian oligarchs as bloc tightens screws on Moscow - EU Perspectives",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd2ZPQ2dDQ1BjOXJJNDdJSlA5QmxCUlduZDF6cTI1YWNDUm45NUZJcGtiZGFRUjEtdHdGMWkwbkJaa1NSVWJ4a3RDdTJSb0NmWGVDOUNTZlAtR0lUbklNRHBpUGpkZmdtQmtkNWtrdjRleVhaenhhQTNKT21VdmhVZjFjVmwxQnNNeWtnR2V5emhwOTQ4NzZhQnhjTFc?oc=5",
+    "publishedAt": "2026-12-17T14:34:17.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "EU 법원, 블록이 모스크바에 압박을 가함에 따라 러시아 올리가르히에 대한 제재 지지 - EU Perspectives",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "38ac3ff4c09efbffed8e98f8e28ecd5925ff28a6",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US Threatens Mali, Burkina Faso And Niger With Sanctions Over Iran Pact: how 5 outlets framed it - NewsCord",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSHRtZ1pOcHh6clhrZmxFTks4ZThxeWxTQkQwVHV2Nm0zeWExcldncG5sNVdrZDNjYlJzZGdkWF80U1dqcURvRllYeXM2M2licFpyaTBKS0tRQTlzTzRFQ2FULXF3X1piY29PZWdpYW51Yk5ubjk3ZnhmU0ptQ0lvYnJDdXJyTzJRdWZ4ZERkMlhrTTJjZGZGTjI0VnVZZ0hpRExwUi1yLUxHTm1NRzNidjBWQTI2MmJSVTFaR0VmZkZWYzB6QU1XR2E3NHdFMTNaZTlXV3R1VVdjR1pM?oc=5",
+    "publishedAt": "2026-12-18T06:21:01.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "미국, 이란과의 협정에 대해 말리, 부르키나파소, 니제르에 제재 위협: 5개 언론사가 이를 보도한 방식 - NewsCord",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "1a430c4be04ee6c11cd44408fbc193b6030018e6",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US sanctions six Cambodian and Lao firms in Dec 15 crackdown on scam centres - Nation Thailand",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FdHFRbTRvN1V4OEhjdl8yaXVmRk96bloxYUZYVGJYOEs4clM1QWFrODN0Umo2c3ZkYVhPVjh2U2tSekxCRnNPaG9rOW03ZWFkbnBVSThlUVpRUmZlbW9QSEl3?oc=5",
+    "publishedAt": "2026-12-18T04:11:00.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "미국, 사기 센터에 대한 12월 15일 단속에서 캄보디아 및 라오스 업체 6곳 제재 - Nation Thailand",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ba8bacd760c6b285975c7e1c11d0041158d91660",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "The Rohingya after the The Hague ruling: experts call for sanctions, use of frozen assets - EFE - Agencia de noticias",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWZHVjlSYzlsUzZyTURPYXR4QzhOUno5Z3F0NkFnbzZ4Y0FwN1A1RS02TjE0b3NOMVlaZ2wyUGdFQzNmaUtEZWttZk8tNUZYeE5Id3RWUjZDMFYxX3VRV28zS0N0aV9GUTFLWVRnWWFVZDNfYjBuU1J6aGtZTlE0LTJBQnk1Tk1UcERVbV9wRE42ZjRwM0E3c1pTcU1RZldaSkE1QThnbnJUV3FTUkxmMWV4UGZDdzJTLWNSaFRBT0p3dXBVbXRtSjN2amU3UEpa?oc=5",
+    "publishedAt": "2026-12-18T08:24:15.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "헤이그 판결 이후의 로힝야: 전문가들, 제재 및 동결 자산 사용 촉구 - EFE - Agencia de noticias",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "cfa31b6349f56b6c52ec0e83d140017a1238720f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU top court overturns Fridman, Aven rulings and broadens sanctions benefit test - Yahoo",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUEdlaHRuVDVIODRldG1UYXVnSUM5bDhVLW1rc0d6aGJyV3J5VmRaRmlCV0NNN0tjUjhsb0tpVGZtVGJWZm5yQWpYbVBPTnhITF9mTzhVX0VoZUtDSm9vd2NsUkx5RFBtU21fdVk3Q3YxZldnX0NVT20yNzdXMk5RZWpzaTJEVzRZUUx0VVh1WmY2cmxX?oc=5",
+    "publishedAt": "2026-12-18T08:36:18.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "EU 최고법원, 프리드만·아벤 판결 뒤집고 제재 혜택 검증 기준 확대 - Yahoo",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e9a5de8237d9692e83434efa748951865693b922",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US warns three African countries of sanctions over strategic partnership with Iran - Iran International",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00VVdhZnBUSnhGWk5SWmhVeC1uYWFXQllFUHVQS0xnZzNpTlVNSlFlOW52RklzUThHSFBnUks5ZXNWLUp0TnI3bmc1OUFJVVkwZUE?oc=5",
+    "publishedAt": "2026-12-18T03:49:39.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "미국, 이란과의 전략적 파트너십에 대해 아프리카 3개국에 제재 경고 - Iran International",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "c13212bd0e2006dca4527c042d0a72ce60637cb4",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "REGULATION | EU Sanctions KuCoin, Users Urged to Withdraw Funds by January 7 2027 - BitKE",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TcVFhRXVOZThiWjliQUNmMjJteWZ4RDkyd090a0JYVmxXTVNBODRfSkFtaEJwMHVCYXJ1UlBlVEdBU3FXaW1zU1BKaUFEZnh4M19lOHBVdmxvcUpQWVE?oc=5",
+    "publishedAt": "2026-12-18T09:00:09.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "규제 | EU, 쿠코인 제재, 사용자에게 2027년 1월 7일까지 자금 출금 촉구 - BitKE",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "968c5d3558f33940fe1cc7383354b1aa0f69d7c0",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU Adopts 22nd Russia Sanctions Package, Extends Economic Sanctions to 36 Months and Targets Crypto, Shadow Fleet and Banks - Avi-Go",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkWlhrM1RGcksyajJmdTNfaDdxTmp3RnRVaVp6QnlDZjdzR3NZMmJBTVgyNlZxMk1WWUxuN29XUWstYWp1UlRNbDgtUnJLaFVzUXotdXcxTFFMSWt5NG5IR1NmSE91RklOV0E2bmRJNFliLXc?oc=5",
+    "publishedAt": "2026-12-17T20:50:48.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "EU, 제22차 대러시아 제재 패키지 채택, 경제 제재를 36개월로 연장하고 암호화폐, 그림자 함대 및 은행을 겨냥 - Avi-Go",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "94f06ec99d1a71867639bbfc2bb98c6eb58ed7a5",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US sanctions Cambodian and Lao firms linked to Southeast Asian scam centres - Khaosod English",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1FYRHN5blNwR09zWkwwem8yMVRRQWxqcURyd2NBRm9rSFF4ZTc0R3ZOdVNoQmo5V293UTlkWW5FRmZpUHpjTGNGYk56U1FBSWxqdmhFT0tFRWZOeWNOdGNiMFdtTC1XQ0IxSURBWHRpTTZabWdmcHpYZ3lyUDl1T3ZDWjNBdk9aT2hldFc4N0t4UW9Md0Q5NERUQXhNdWI0N3pLWE5TeVBxdk13Ny1TcGZocXpuQ3NVWkJuMmtOMFZvMmI1R3fSAcsBQVVfeXFMTllicWFQSE0tU1owS0loSGFOQXZZR1RTTVlBb3FRTUlacmt4cHFmazJWVjl5RnVNQzh3cmlqY1NFa2xlS0xyd0JFbWlONGczQVF1MzRuTjVYbmJDYXh6WVNraUt6OFBTMmZtSklYZi1mVFh6ZHd3VVB0MjlkQ0RfRjBnc0JlaG1nTm5nSkppcWZDM0pCcUJTLVhaTGR2MTlvZ25keElDeTFoVTVudWVRc05BMW4xckw1X3dqbGZDRHg1cXZfVHEzNTVtUFU?oc=5",
+    "publishedAt": "2026-12-18T05:27:51.000Z",
+    "collectedAt": "2026-12-18T10:15:16.117Z",
+    "translation": {
+      "titleKo": "미국, 동남아시아 사기 센터와 연결된 캄보디아 및 라오스 기업 제재 - Khaosod English",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "3e047d8abbb342f8b7f3256618f33d16eb7ed7c2",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "U.S. should rule out sanctions exemptions for N.K. economic zones amid forced labor practices: report - Yonhap News Agency",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qRVpXeGU1WmNlVi1qUXNBVG5fZTBBbWR5RENjdTJGVjBaVTR5VFRYbFZiT2twdk9NU3M0dkVqbFBBRTJnSGxjQndSejlucHo0VEtoNThqWjNVdw?oc=5",
+    "publishedAt": "2026-12-17T21:59:20.000Z",
+    "collectedAt": "2026-12-18T10:15:16.118Z",
+    "translation": {
+      "titleKo": "보고서: 미국, 강제 노동 관행 속 북한 경제 특구에 대한 제재 면제를 배제해야 - 연합뉴스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7437d9738e2640cad3b297fec9a12da6667c6502",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "E.U. sanctions Umar Kremlev, boxing chief tied to Trump Jr. wedding - qz.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOTA2djVjaG9jODZ6R0pjcWE0V3N1YncxOURCZGN3VHN5NUNCVnRGLU1Vb2N1Tms2ZGpzcWtvWV9mQ1pOR2tHMzMtU01WWWxLSGtERVo5MlpRMHZ1LUg2R25DdUhVRTM5eWNUVHAyTEY1ckRQd0xqS0dWVkQyQnY3NGtGSnBENmI0THh4VDU2alQxVmoyeDZBUFU2X1ZaNDBjc3haNEpzX3l0RkJ2SkRJVTdMdWxCU0FqZUx6dUtZaDZTQnJLenJVZ1hEVnQ?oc=5",
+    "publishedAt": "2026-12-18T07:12:43.000Z",
+    "collectedAt": "2026-12-18T10:15:16.118Z",
+    "translation": {
+      "titleKo": "EU, 트럼프 주니어 결혼식과 관련된 복싱 수장 우마르 크렘레프 제재 - qz.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "9cce2568ae7772fa392e312cadac7b680aaf604b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Schröder stepped down from his position in Russian Federation following new EU sanctions - Цензор.НЕТ",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2RJMVVyMkJjc3llUHU2ekQ3LU1KblprY2FJUVpCbnMzdGIxckRiMWhKVXlSVktiMWNrZkk1VlhYdjhmMUlGdUpHU3BtdlFRZjYzZXFqa202UnJCZEJxUmFTYlF3cXVaQ1ZDbXJ5Q01uVTB4T1JXSmRIOG9VbTBoQTBCVXZDc3lPODdldDhqMXdnMVIta3NOblBaSnRXTGZ5akEtUy1EZVRVNFpFb21ETE1uRG8tTHVjRGNzS0NUN3c?oc=5",
+    "publishedAt": "2026-12-18T08:46:00.000Z",
+    "collectedAt": "2026-12-18T10:15:16.118Z",
+    "translation": {
+      "titleKo": "슈뢰더, 새로운 EU 제재에 따라 러시아 연방에서의 직위에서 사임 - Цензор.НЕТ",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ac1291e87465d2a0954c365d1aa8ab431fffe51c",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Energy, defense, and sports: EU officially approves 22nd sanctions package against Russia – Rubryka - Rubryka",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JV3VsT2l2ZFlxaHk1WWw3WFdMMXhjb0FqZGZaYUg5UUR3ZEZ5NFktWk53V2hhNk5JYi1hYzg0QXlYTlhwQ0hfMDRtamIzTWZsc216a2UyX2NVUDRBblhIVG9CeDh4UlNRclZHTFJKQ0NzY21Vc3lJ?oc=5",
+    "publishedAt": "2026-12-17T14:30:17.000Z",
+    "collectedAt": "2026-12-18T10:15:16.118Z",
+    "translation": {
+      "titleKo": "에너지, 국방 및 스포츠: EU, 제22차 대러시아 제재 패키지 공식 승인 – Rubryka - Rubryka",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "272111e04e9f3d7ebf9a05a2270010ff60872953",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "KuCoin Rejects EU Transaction Ban Under 22nd Russia Sanctions Package, Plans Legal Challenge - FinanceFeeds",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONmJnUmxYX3VKSlc1UkxVUURkV2tzYnBJYnItc05JQ2t1b0FMeEdYcUVtd3lyMmc1TVgyUFdpNV9GUmVzT2l4OGppbjNPUG1RMU5iNjQ3Y1BxZ3FueFgyZG9zQWN6S1pkQnNXX3BHUFY5N2tRNHByZU9hZmYxcDB3enFkUWdsMmRtSU0tcGgyc2k2azN0WXRNZ3RPQmFtNWxJTlkxUjR6SHpGRXZNSHpjWm5MTDhVN1Jm?oc=5",
+    "publishedAt": "2026-12-18T07:55:40.000Z",
+    "collectedAt": "2026-12-18T10:15:16.118Z",
+    "translation": {
+      "titleKo": "쿠코인, 제22차 대러시아 제재 패키지에 따른 EU 거래 금지 거부, 법적 대응 계획 - FinanceFeeds",
+      "snippetKo": ""
+    }
   }
 ]
