@@ -703,5 +703,124 @@
       "titleKo": "제재와 봉쇄로 어려움이 가중됨에 따라 쿠바인들은 이번 연휴 기간에 축하할 일을 거의 찾지 못하고 있다 - FOX 56 News",
       "snippetKo": ""
     }
+  },
+  {
+    "id": "2e89f0ecce786a9c51f22ba1e10405bfc9c78e51",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "대포통장 102개…2300억 원대 자금세탁 조직 덜미 - 서울일보",
+    "snippet": "",
+    "keywords": [
+      "자금세탁"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRUlRtVTF5ekhtLVc3VjBQWEQ4M2hzT1dIMktuWVoyWFNGdVYyMHZDcDZrNm5qVjNvckpoVzAzUGpzbE5iSjBfSV9IMzliU3pNOGl1Q205c1FCdHhRV205LWdKN29MX2Z5Tkxz0gFvQVVfeXFMTVNLMGNDVjdtYXpOZFdVbm1CWGQ2VW9zMkRYbmN0VW5KbUY2dURVSndIaXRBYXNpbUphMEY2WFJsODNadUxSMlVQX3VJZnNmSGltNThvWHdKX2dJSUZBZWp0UUM0dmhCUTJ3WW1QdjY0?oc=5",
+    "publishedAt": "2026-12-24T12:06:16.000Z",
+    "collectedAt": "2026-12-25T21:02:51.550Z"
+  },
+  {
+    "id": "9d38e6b7db6a87207d38eee94150cc1e706152a7",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "북한, 자금세탁·테러자금 '고위험국' 또 지정돼 - 연합뉴스",
+    "snippet": "",
+    "keywords": [
+      "자금세탁",
+      "테러자금"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kNjM2SXhJaGlsY2J3MWVpUWNvY2J0NGJULUlQa2hPYXlzTDFMU1ViamYyaUVoMThNbTJpbWRDQ3BTOHZPUTYtdW5fbFQ4NUJsZWhOZ2JJT1VXUVXSAWBBVV95cUxQUUFKRXlnbm1oSEQyZzFTNW9TOEMwbXQ3Z0pOcDBXYWx1QjBhOGVod3RzU2hBR0ZhdDBxZmg4cDRkR1VXRmFKUGtxVjJEYjNZVEF4Nm9mckdmRTNId3NDc3o?oc=5",
+    "publishedAt": "2026-06-21T07:00:00.000Z",
+    "collectedAt": "2026-12-25T21:02:51.666Z"
+  },
+  {
+    "id": "13a360e9de9eab65db590e5cea6d1a9766545530",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Amendments to the general rules under the AML law: Key changes and implementation timeline - Hogan Lovells Cadwalader",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0V3UWlHTUVDbHA2M3AwNlgxVjZqcHFCSkJNeGRtMmVNa1pndkxZVWdvUlp1SWxPYzA1T1ZIMHhFMlB0VzhqYllQWEtSeDBOcThhMTRSaTdsTktnSEdaQmNHelpENmZIakJFdUxZM1BzN3NXdjRNeG5rZ09BdDhLc2ZidWZIc1FWX1hJblp2clVLM1lYbVZSTEhQZWZjZnlhLXFqbEJHTTNXZU5WVFhGb0h2RVB6TXdNTDhNeWlsakEzRFk?oc=5",
+    "publishedAt": "2026-08-12T07:00:00.000Z",
+    "collectedAt": "2026-12-25T21:02:51.607Z",
+    "translation": {
+      "titleKo": "자금세탁방지법에 따른 일반 규칙 개정: 주요 변경 사항 및 시행 일정 - Hogan Lovells Cadwalader",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "3e91e7b0659aabb3cca218a815f6790596b3cc85",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade - PBS",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RSX0h5dW8wN05xSGdJNE81Q0ZkcjlQR2w2d1N4dTZ4NHhhVmlGZ1dyMHZzOWVfNUtTVmdCai1BeXZyQ2l6RE9GTUxVSUx6bXEzblhibElMX0RkcEx2elZ2V19LaURlS0RvSDFWVWI5ejNUcTBVUEx5YnNyNzl1TnJoRGhEbkpMbFlBZUM4UUlUakM4NW1HYjhIUTQxYk5NRF81ZWhxRWI1a3cyRTFkM0tOVklSSWNoUHJCOGd2LVlTdw?oc=5",
+    "publishedAt": "2026-12-25T19:47:31.000Z",
+    "collectedAt": "2026-12-25T21:02:51.560Z",
+    "translation": {
+      "titleKo": "쿠바인들은 제재와 미국의 에너지 봉쇄로 어려움이 가중됨에 따라 축하할 일을 거의 찾지 못하고 있다 - PBS",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "9f8d525732a6399b685a915e014d63ca687f1821",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Additional Hong Kong Companies Face U.S. Sanctions for Iran Ties - HKTDC Research",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wNXFEZUN0cEQzVElDUXFWUmVSQ0NjSmxnRm5QR3Y4UlcyVEtyMjd0VUFiR1ZxTUZLQWhOTHgyeC12bnNwSEUxYzdWcjVDbHFNQ3BMWnJha3BaNzJUV3JaQzZn?oc=5",
+    "publishedAt": "2026-12-21T08:16:38.000Z",
+    "collectedAt": "2026-12-25T21:02:51.562Z",
+    "translation": {
+      "titleKo": "추가 홍콩 기업들이 이란과의 연계로 인해 미국의 제재에 직면하다 - HKTDC Research",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "5e2e172fb5e85428ffd808a5e7ffc51feb8e6548",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "\"Carthage\" case: Duka on attempts to impose sanctions on Fiala - Spilno",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS1VEem9BLXF3QXVoNWJSYlNIeURuSV9Rdmt0Mm16UTI5NTR1YzdFMUhnTEJMTjVTcjUzVVJzcVBVem9ueWFLX215RmhobGk4RjBTWlJwRGUtS3BUbzJobzkxWFNQMUkzTUNDWEhqajNJNDZUVkhwWnBxVHlwaDdvODMtN2hoaVpBc0tGR191UWVyLTZs?oc=5",
+    "publishedAt": "2026-12-25T13:21:46.000Z",
+    "collectedAt": "2026-12-25T21:02:51.562Z",
+    "translation": {
+      "titleKo": "\"카르타고\" 사건: 피알라에게 제재를 가하려는 시도에 대한 두카의 발언 - Spilno",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "74574fcbaa9cdfb9ab92dd3cb359a5a0c44cc0de",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "China chip group urges sanctions over US export bill, then removes its statement - TradingView",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYm1aY2xRb2F4c3lpSnZlQ2ZvNm9jSzg2MEswaWk1RjFwQ3lPOWFOaWViTzNRVnhocU5hTnlpbGVheEZJNFEtaThTRDE3T2RNWllFckhTbzh5aFNJZEZvWFY4bXRSSG5UMmJiZWVQMHJyaUxUdG0xbjZ2V2xNLUZjWlowTF9QNDJsekxYbHBsUkRmVE1GWUV1dm1oX1kwZ3dNa25xUHI5TUdNaTlQc0tNWTBGMG41Z1hyNzNUYktKWnJrS3g4THptckl2LWtmOTlFX3otNDVB?oc=5",
+    "publishedAt": "2026-12-22T23:21:46.000Z",
+    "collectedAt": "2026-12-25T21:02:51.563Z",
+    "translation": {
+      "titleKo": "중국 반도체 단체가 미국의 수출 법안에 대해 제재를 촉구한 후 성명을 삭제하다 - TradingView",
+      "snippetKo": ""
+    }
   }
 ]
