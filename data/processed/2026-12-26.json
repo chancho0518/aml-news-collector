@@ -489,5 +489,96 @@
       "titleKo": "러시아를 잃었지만 EU를 찾지 못했다: 조지아 정유소가 어떻게 제재의 덫에 걸렸나 - EA데일리",
       "snippetKo": ""
     }
+  },
+  {
+    "id": "8bd4b566c2d41c5352f3002d3a89cc0b7c7e465d",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "CFPB and FinCEN Sharpen Focus on Non‑Work Authorized Populations, Ability to Repay, and BSA/AML Risk - Consumer Financial Services Law Monitor",
+    "snippet": "",
+    "keywords": [
+      "AML",
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQzBFeG02ZXJESF8xa0YzZUp5MjlralpHZEdRbV82M0o1enBZMmFZYy0tSE9RZ2c5LXZLX3NwVGJCYWw0bVFDdGd1WkJCRGIwdUptaDhLVTQ3SGloNndqZDVud3djSnNGQmpVY3k3TW5aeEp5QzFRSGh5c2pxQzdlVlVuVkhrNG1ZUHlGRi0xekhfMExHRzM2OEt6eFAwYXRJWkJ1TXMzVDN6OFY0RGp6RXdxcWJWeDNPS252SGRjUlQtRWh6bUNwZ2w4Y3FXOU1UYmtnd1M4U09fZjdEZXJRZm40NVkzS0VXdkYtZlBIVW4?oc=5",
+    "publishedAt": "2026-06-09T07:00:00.000Z",
+    "collectedAt": "2026-12-26T23:19:10.632Z",
+    "translation": {
+      "titleKo": "CFPB와 FinCEN, 취업 미승인 인구, 상환 능력 및 BSA/AML 리스크에 대한 초점 강화 - Consumer Financial Services Law Monitor",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "37e1f85a749c993f6912d40c9a1c5d782fccb395",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "BANK SECRECY ACT—FinCEN... - VitalLaw.com",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUy1NUjRqa1dTOU1qNHRaMnJIZFJrcEFtYmdSNFVLeVFPRWFpUmRKWnN2SFNEcy16ZkktdlU4blNpbE1VX2tMandvWm9seURxV2NSQzRibmJvWlF5OW9mNi1zanJYVjR6SzVBUVVRRE9lUzBCUUVCTE1Ody1udlVHa0ZEQ0tnRUZQNnNiUGdObDJwRGNlRllnVm9QTGxneTdHOHotOGJhNFZBb1BySGgyYnA0TE82bFBENlBRNmlZZi10cGNSR2JTanVadUtMNmY0ZWQ4bmdaYWxhYUcwcXdMQmtpLWdOQmpjZEtkRHo1ZXM1RWZNNlBoQnVYSnZMVkZlUGdldmVRYTdCa2ZYZWc?oc=5",
+    "publishedAt": "2026-08-12T07:00:00.000Z",
+    "collectedAt": "2026-12-26T23:19:10.632Z",
+    "translation": {
+      "titleKo": "은행비밀법—FinCEN... - VitalLaw.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "77612e3dc912876fc514298db3ddde291a4f4a55",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Renews Its Focus On Minnesota - JD Supra",
+    "snippet": "",
+    "keywords": [
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTG9RQnI4cUliTzhuV3FTcWdEazlLTEQwTlo1RmZzWHBqZVh2QWxvNThhVzdBWk1lQ0I1Sm1DT3lBaTIyMUhGbzF1RVo2OERSQmo5ZC10X3dLdHoyUE03X3NvV0Y0MTZmbVhhSzZNbXNoOXpNbmpHUm1KVng5MFYwcmpDMW5Qdw?oc=5",
+    "publishedAt": "2026-09-18T07:00:00.000Z",
+    "collectedAt": "2026-12-26T23:19:10.632Z",
+    "translation": {
+      "titleKo": "FinCEN, 미네소타에 다시 초점 조명 - JD Supra",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7d645eb88b62256f10dd5a39b3f1cffe2679d5e4",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Moldova prepares EU sanctions alignment as reliance on Russian trade declines - EU Today",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jcmRRNnRqR3JmVUZrTmlNZGV1LTFJT0owbFlJV3EySTBxbzNPa2VqZ1AzYVJieGZYbGdDUndOMjZNemd5UzFCMEpmak9HRlBGS0RSTHlkOFd3QkFYNllVaHNmWDJtUk1zMEgyRkxpQ01oVk9Mby1kNWwydUM?oc=5",
+    "publishedAt": "2026-12-26T21:48:49.000Z",
+    "collectedAt": "2026-12-26T23:19:10.658Z",
+    "translation": {
+      "titleKo": "몰도바, 러시아 무역 의존도 감소에 따라 EU 제재 정합 준비 - EU Today",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e335bcbf5a0fcaf9d1b20b58b06f758ab7bc4c63",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russian LNG tankers rush to EU before new sanctions take effect - Bloomberg - RBC-Ukraine",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1dfdW02VUFncWo1cE5zMTV5UlpxYXFaald0b2lDMUhZZHBCSGxEcDc3cDFPVUd3dE5CTkl2dlVUT2NCTGNmREdIcmZncFdMc0JxU3NIMl9sZlZaNGhJQW5INFQydGViWVoyQmdvSllZMVd5bGl3MUdnQ2FDQUJnWkl1dVE2dFZMYWdzODEwQ3hFOUU?oc=5",
+    "publishedAt": "2026-12-26T18:25:35.000Z",
+    "collectedAt": "2026-12-26T23:19:10.658Z",
+    "translation": {
+      "titleKo": "러시아 LNG 수송선, 새 제재 발효 전 EU로 서둘러 이동 - Bloomberg - RBC-Ukraine",
+      "snippetKo": ""
+    }
   }
 ]
