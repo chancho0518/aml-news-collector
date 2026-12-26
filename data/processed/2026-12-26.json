@@ -370,5 +370,124 @@
       "titleKo": "러시아의 우크라이나 침공에 따른 제재 이후 런던 중심가의 3억 파운드짜리 저택이 썩어가고 있다 - 더 미러",
       "snippetKo": ""
     }
+  },
+  {
+    "id": "7c55513da49dd167c7b5b8a7ed1dedd4f01b8f9d",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "\"대포통장에 자금세탁까지\"…15억 챙긴 범죄조직 일망타진 - 뉴시스",
+    "snippet": "",
+    "keywords": [
+      "자금세탁"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjYVlzY2lncXk3bldVc0d1TnkyZ3l6TlJqajdXQVVUNkpJeWtxUE1pZnZDSlVBNUhYbTFialRSU2VRU2ttOVdLaDZlTW1sU0luSGRmZWpxZ2E4WEt6eHZsUdIBeEFVX3lxTE9KZ3lqTGJtaVZRNGVFT2JGZFlKaHlsYllVaUwtbDQ4Z3JwZDRHMmJaUWx1N2Jhak1ndTNsWXpFRjZGVWppR0t1Wnl4WHFDVGhTMzJWWDVnVTZNSmtKcG9fbHltZkg2RlBjRWk3Z2dtc3E0NjR2RkFrYg?oc=5",
+    "publishedAt": "2026-12-24T01:00:00.000Z",
+    "collectedAt": "2026-12-26T19:52:51.310Z"
+  },
+  {
+    "id": "9d1b3344d05d63fc9ccd3cb985fa7ce4ae2d3739",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "FIU, 특금법 전면 개정 추진...변호사·회계사에도 자금세탁방지 의무 - 파이낸셜뉴스",
+    "snippet": "",
+    "keywords": [
+      "자금세탁",
+      "FIU"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IMzVwUkpDMFZMcXZLTUxDVmlaODNqekVkSUxBc2ZVLVp3SnBsWms1bUtULWlmemZsajlVRVRHcW01RkFCbkZzallkQXpBTEdDRXh0RXctNjdZZw?oc=5",
+    "publishedAt": "2026-12-23T06:20:37.000Z",
+    "collectedAt": "2026-12-26T19:52:51.378Z"
+  },
+  {
+    "id": "cae850efea0c321d90b267d9d557bfade06e2838",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Abdul El-Sayed Blasts Trump Over Cuba Sanctions, Military Threat - Newsweek",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSy1EZ3JjVWZpVWRXQWxkN3hPTWcwSTdhSXdfRW00RE5UWXBEck5ZY3JrMWpDZEFXMjl1SFVpYWtJeGFYTVYwc3VoSkM4LUp1YTZmUDMtcWRSdm1TbzlBTDBNeEJhMDRwRzBHXzF6c01BTnZSR0dWQm4zV2dLRXJqQmNvdVpRTUxUSmdSSW9BNE1iVFBTc2pEcUt6RGVkdw?oc=5",
+    "publishedAt": "2026-12-26T18:02:00.000Z",
+    "collectedAt": "2026-12-26T19:52:51.358Z",
+    "translation": {
+      "titleKo": "압둘 엘사예드, 쿠바 제재 및 군사적 위협에 대해 트럼프 맹비난 - 뉴스위크",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "9874fc4f801d36d085d7c561b1eb90b590a39f10",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Time for Washington to revive human rights sanctions against Tehran - Iran International",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90WnphdUlLeGpfRjhhN3hxaGRCX09pRTA0aktwQUV0NFZNRWJ2VTdSbHVxZk5aTFdRT2VIX2M3QXBGZUNIMFpPWVljb0VJX2czY3c?oc=5",
+    "publishedAt": "2026-12-26T19:22:00.000Z",
+    "collectedAt": "2026-12-26T19:52:51.358Z",
+    "translation": {
+      "titleKo": "워싱턴이 테헤란에 대한 인권 제재를 부활시켜야 할 때 - 이란 인터내셔널",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ec19962646b23357c23e927623c56325babb8359",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Enemies Tried Everything: War, Sanctions and Pressure — Yet Iran Stands - Tehran Times",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWtwNzdlcXJHdlNUN3ZXWjNUSGlCQmVHLUNpMGdMVjFVa3k5VEk0MmpzTHpKczBJS1dMTG5Ba3JQZDVQYVNiVXBKYmUySkJtNU5GakNuRFQtMHpnZzdDMjBSZ2F1ajJtMTRmbEg3NUZxV1BheWZHb2dFM2hQcTRtQ2xzc0JSUWFoY1EtWFlUb3J6U1RFNEhkRENrWm5EekxTVUE?oc=5",
+    "publishedAt": "2026-12-26T14:57:20.000Z",
+    "collectedAt": "2026-12-26T19:52:51.358Z",
+    "translation": {
+      "titleKo": "적들은 모든 것을 시도했다: 전쟁, 제재 그리고 압박 — 그럼에도 이란은 굳건하다 - 테헤란 타임스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7233618d42d1e08313892c557d900bd34f2704b5",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Having become Washington's bête noire and the prime target of US sanctions, Chinese giant Huawei is emerging as the linchpin of China's AI revolution - Le Temps",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPMkgxSUdQeVQ2UGZHRl93djdJRnk3eHh0UFlqUERJZmlIaTlBSGlRWVZPZGFMeWNaZ3d2Qm9fYThlanpZRTFFc1Z3R2dfNEpLLV9pTXBScl82VU1RSDFXYkRZZ19zdGhSS0dHa0d1N0FQU1FLM3NTaFI4M2JCb04yMzZ6TGlQQlhEMUpyQXVieXgwSFhabmlfbnJibl9Fa1JNRDg4YnpSNTh2Z2wwRkh1dUdTWlhMWWMyZVdUeC1tMjRja2I5U0lERXVMWDhnb3ZiOWZhYlRiSGlVMm14ODJITHBabVRNYWFxUjJnWk41UnNUbFRETzhXQ0tKNGpRWnVwWXlaSHhNS1lLTkdN?oc=5",
+    "publishedAt": "2026-12-26T04:30:04.000Z",
+    "collectedAt": "2026-12-26T19:52:51.360Z",
+    "translation": {
+      "titleKo": "워싱턴의 기피 대상이자 미국 제재의 주요 표적이 된 중국의 거대 기업 화웨이가 중국 AI 혁명의 핵심 축으로 떠오르고 있다 - 르 탕",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "1e5ce020d9324824d5ac3638c1d373cf64a00223",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Lost Russia, but not found the EU: how the Georgian refinery fell into the trap of sanctions - EADaily",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVpIcF96SFdGTGpZOTJ3VVJXOHhReEprTFc5UlRyVTJGR0h5cDE5S2NkT0swRDNhOGZ6UHZKbWV3UzNBWWdudW1IdjE4NEFtUGhRaHdsZEc3UkJQQ0p0bE9fSXltaDB1dTViT2Z4ZkRWNWNTODFSVmNLamREbHFxRHJuU0h1MXB1UkQyZ1lvbGJlZTNIdGZidVNDUVdaMnFEejUwT0lpcGdSTm5qYTJhb1pkb21rd042ZHlJa1JxRjZ5UElGNi1wbdIBzAFBVV95cUxPVWRJZXgwbl96bWJlUVRfZmk0cXZPRVlxdlJPS1h1Y0dVaGIzd2Vld20xZE9CQUZmSzM3eVc4R3VQdS1EeVR2Q0ViVEFpRUI2dmpwTGxzR2dnVnpZNV9Ta29hMVlpekxsYXVHZEJMQzJzQTZ4OGtLWGFzdGhScGdWeFlHY1UxeEZlV0FhWTEtd1BlaXplNmJKZkVhWVY1Rk9FLWcydkdNT21BVE1BTEZBTVhpLVcxQUlVaEg4Wkx0cmpBU3FPUnUwVW1RVDg?oc=5",
+    "publishedAt": "2026-12-26T15:20:00.000Z",
+    "collectedAt": "2026-12-26T19:52:51.360Z",
+    "translation": {
+      "titleKo": "러시아를 잃었지만 EU를 찾지 못했다: 조지아 정유소가 어떻게 제재의 덫에 걸렸나 - EA데일리",
+      "snippetKo": ""
+    }
   }
 ]
