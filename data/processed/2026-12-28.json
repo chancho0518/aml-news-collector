@@ -1,1 +1,1005 @@
-[]
+[
+  {
+    "id": "bb48bd5f3357186cc3c76f0f520646e9b497b0a3",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "[단독]20여 년째 표류한 변호사·회계사 자금세탁방지 의무화…감독은 협회에, 금전제재는 유예 - 아시아경제",
+    "snippet": "",
+    "keywords": [
+      "자금세탁",
+      "제재"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43UHdNSEIwSGl6RG5WVk9oVWtreGdpOVNPdjJxYXJueFJ3N21mWHNnZGd3Uzc3N2FmU1E1enJUc3Zod0loc3J0SVpMZXFldzJFWU5haXZ0bVZrQ0ljUFQwWQ?oc=5",
+    "publishedAt": "2026-12-28T02:11:16.000Z",
+    "collectedAt": "2026-12-28T18:26:00.429Z"
+  },
+  {
+    "id": "d4819ca094f4cdca87934a839f398c4f697989ef",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "금융정보분석원, 불법가상자산 취급업자 9건 수사의뢰 - www.intn.co.kr",
+    "snippet": "",
+    "keywords": [
+      "금융정보분석원"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1MjV1WExGanA3dmV5X21yS1dmUkhXNFJReUlrYzRUVENJd3NZekRhNmtWRnRxdlpxR3NkdTFmc1JQWjVHUndVQmJoa001WG50dUxOaF9EVDNqRUVGT2ZfMHdHcGRsQ3BUdFE?oc=5",
+    "publishedAt": "2026-12-28T12:57:01.000Z",
+    "collectedAt": "2026-12-28T18:26:00.363Z"
+  },
+  {
+    "id": "a2f87b76d801f1f14ca518ccadb46c343f4c2065",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "FIU, 테더링크·테더포유 등 9곳 접속차단 요청…올해만 29곳 수사의뢰 - 전자신문",
+    "snippet": "",
+    "keywords": [
+      "FIU"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtSnd2YXNhQ1BKWWd0dERxTk81TFUtTjZEU29KRkJqNTdWY3E1Ung0TlhTUW1EUmlqaERSb2JiUW5HalQxZk9aUm9sSlZMQQ?oc=5",
+    "publishedAt": "2026-12-28T06:17:32.000Z",
+    "collectedAt": "2026-12-28T18:26:00.363Z"
+  },
+  {
+    "id": "a598ed3ccd2134fd8be047b98efd1b715bc154ef",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "FIU, 미신고 가상자산 사업자 9곳 접속 차단 요청 - 블루밍비트",
+    "snippet": "",
+    "keywords": [
+      "FIU"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHTG9JVUxvNWpsRzN1Q0o1VC10SGh6YUlFd1hySE9qOVFSNnFIM0xOaXlKM1FETGhGWVlvREZxWnJPNER6VG9PYjN5RVJYNjZj?oc=5",
+    "publishedAt": "2026-12-28T07:42:22.000Z",
+    "collectedAt": "2026-12-28T18:26:00.363Z"
+  },
+  {
+    "id": "14ea7e1a5a2fd374e782ffed52a107214639b8df",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "FIU, 불법 코인 레퍼럴 업체 등 9곳 접속차단 요청 - 디지털애셋",
+    "snippet": "",
+    "keywords": [
+      "FIU"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16UUpTRUg3R2F2YkxRY3JvbFMzRDBCa3c3ejNLOEN0RWdKNDhTUDVkd2Rhck1IMlF6ZnZ2cHpGT2xYZHphbXBWdTVQY0NaalhaWkFxc1huZVpyWml1OVFaUFlRMS1fZzhXdHk4UVpLMG5oUQ?oc=5",
+    "publishedAt": "2026-12-28T07:10:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.363Z"
+  },
+  {
+    "id": "854e6b2cdbea5f893ef6878653ade7a83240b279",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "FIU, 미신고 가상자산사업자 9건 접속차단 요청 - 아주경제",
+    "snippet": "",
+    "keywords": [
+      "FIU"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OdE1uczZjbk1wUUFuX3RKY01pdXFWSFN0WnlqRTlSLUVLSDAzQVFmWVhnR19jOG9HdU16dTlLZHhjTWIzT0l0M016MndiMHFEeG84bzNnd3podw?oc=5",
+    "publishedAt": "2026-12-28T06:47:46.000Z",
+    "collectedAt": "2026-12-28T18:26:00.363Z"
+  },
+  {
+    "id": "0baa363d0f10e62b0b0e8fb3165712ffe1b9976b",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "FIU, 미신고 가상자산사업자 9곳 접속차단 요청 - www.edaily.co.kr",
+    "snippet": "",
+    "keywords": [
+      "FIU"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd3pjalRtRHdTdG4tSlZxZ25ybGlsdVJIV3N1cDlrOW54M1hkczFnaTBaTVhPai1CZENuX1BDREJ0YlR0NlF1YXdyQVlHNFhXWDJOWlVkbFY0VEV2T1pnZ0U3X25TUkh1ajdqYlBoc2pqdWN3bjRBYXI3Q080a1hUMQ?oc=5",
+    "publishedAt": "2026-12-28T09:18:27.000Z",
+    "collectedAt": "2026-12-28T18:26:00.363Z"
+  },
+  {
+    "id": "bb48bd5f3357186cc3c76f0f520646e9b497b0a3",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "[단독]20여 년째 표류한 변호사·회계사 자금세탁방지 의무화…감독은 협회에, 금전제재는 유예 - 아시아경제",
+    "snippet": "",
+    "keywords": [
+      "자금세탁",
+      "제재"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43UHdNSEIwSGl6RG5WVk9oVWtreGdpOVNPdjJxYXJueFJ3N21mWHNnZGd3Uzc3N2FmU1E1enJUc3Zod0loc3J0SVpMZXFldzJFWU5haXZ0bVZrQ0ljUFQwWQ?oc=5",
+    "publishedAt": "2026-12-28T02:11:16.000Z",
+    "collectedAt": "2026-12-28T18:26:00.364Z"
+  },
+  {
+    "id": "38c23585d8a7635e1278051dc9df81edefa7530b",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "FIU, 테더링크 등 불법 가상자산업자 9곳 접속차단 요청 - 아시아경제",
+    "snippet": "",
+    "keywords": [
+      "FIU"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWQnpzeFREdWRyZGhWSU9oRVZVMEswUUVYU2U3enZ3MjFmeEVyd0pfbmx2OXJIUU01NU92TS1jb1lkMG8zeWpWeGZKS2tPT3RzTVA5aHRFa3NPMW1MUGM3eQ?oc=5",
+    "publishedAt": "2026-12-28T08:13:08.000Z",
+    "collectedAt": "2026-12-28T18:26:00.364Z"
+  },
+  {
+    "id": "44ea31d4a7e5df7d1023728c9e70f33a3ac7c841",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "FIU, 미신고 가상자산 업체 9곳 접속 차단 요청⋯DAXA 수사의뢰 - 이투데이",
+    "snippet": "",
+    "keywords": [
+      "FIU"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vVmtEa1VaNzZyazB1Z0p2dWFhY29udnhydlFEcHBKVE82cjRmMVFQWU92R0dMT3BxVTVyOTFiYlNHWEVqa3FXTUk0SXFtcmlsQ0pDdw?oc=5",
+    "publishedAt": "2026-12-28T06:21:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.364Z"
+  },
+  {
+    "id": "3becfb923b3860f785f91a3fc7a0548da32a780c",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Dr Borate on Why Shorter Venetoclax Didn't Mean Safer in AML - Targeted Oncology",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kb2IycFVXYlU2Q2hYV0JCN0RfUEpud2kwMlJWa2VjZS1WM0NHZTlKT1Q0VTV6azN5NVFrdlpNa1k5U182Vk5RSGV2QzlfYURnUXJQcVJLZzRDQmdsVHdyZ0xVbngzVXVTWEhFcGdZeW03bzF0ZHRhRw?oc=5",
+    "publishedAt": "2026-12-28T15:08:56.000Z",
+    "collectedAt": "2026-12-28T18:26:00.328Z",
+    "translation": {
+      "titleKo": "AML에서 더 짧은 베네토클락스 투여가 더 안전함을 의미하지는 않은 이유에 대한 보레이트 박사의 설명 - 타깃 온콜로지",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "520e0eda994a7d4d176a65d213987b912259b33b",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Top AML Takeaways From the ASH Annual Meeting - MedPage Today",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CTlJTZmp1NDhBYkdxaFJfT3BLcUVQLXhRdmhIRnZQZld2VUZkWVVKaVFIVTE5cGdhYWRvRzJ3T19qX2RiNmZDSUdiSFN0a0RocmJxNEI0bU5WRTNzZ1RNTVhOTUF5THdYSFZtVFk5bnloM0Iw?oc=5",
+    "publishedAt": "2026-12-28T15:43:45.000Z",
+    "collectedAt": "2026-12-28T18:26:00.328Z",
+    "translation": {
+      "titleKo": "ASH 연례 총회에서 나온 주요 AML 핵심 정리 - 메드페이지 투데이",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "59c0d0a8197b9e57a7d14c9dd9e0bbefabd48393",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Community Bank holds risk, AML, CFT conference - New Age BD",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDBybXotaGFseEpsUzFOLVZWeEg0M1ltOWxiZE5wUDJBck9fRjNaWm5qZ2ducTR6RUQ0V3ZncHdONHhOMVJXV011SnI5WVJYSDF5akxJejZpTDlVS0VTTTNVbEJ2N2NpbFp5VHZrdXhSX3hpN0JhMGJWcHBnSzU2Vi12dUg3N3g5OFZRUnZOUHpDVXMyVF9HMDU2WVJ5VWttUk9v?oc=5",
+    "publishedAt": "2026-12-28T17:21:35.000Z",
+    "collectedAt": "2026-12-28T18:26:00.328Z",
+    "translation": {
+      "titleKo": "커뮤니티 은행, 리스크, AML(자금세탁방지), CFT(테러자금조달방지) 콘퍼런스 개최 - 뉴 에이지 BD",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "65a06c9b24ab68dab46db29b26c861b99c20f3d3",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "SELLAS' REGAL Phase 3 Meets OS Endpoint in AML - Briefs Finance",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHZSSmhuLXpaYXZJY1FkMmFNb1RfaG1QSk5KOURBdUpQTk5UbC1pUlNzbG1TSXNVZk15RnFzOUFMNkJTdzVlWTkzbzQ1TTlZOGxoWjFQNm4zXzE0S3MwZ1FNbkdLRlgtRy1aUTJ2MnlnRHJ2dE5MRU9yeDBkZlFJelowV0RYc0ZVOFZrcXVEVm15UQ?oc=5",
+    "publishedAt": "2026-12-28T17:15:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.328Z",
+    "translation": {
+      "titleKo": "셀라스의 REGAL 임상 3상, AML에서 OS 평가변수 충족 - 브리프스 파이낸스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "0322b621efafd74bc6d021b52436c2a160165128",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "[Exclusive] AML Obligations for Lawyers, Accountants End 20-Year Stalemate... Supervision Assigned to Associations, Monetary Penalties Deferred - 아시아경제",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fVERkQTVYbFRQd3Zzb2Y3YTY5T21FOG03UWM4aTczWE1CN1ZZc19sMXNoRE45cG9KQVZYSmo5YUtHcE5xWjRjYXl4Mkp1N184eW11YzFQSDlXOWdxbkVnemRLSUk?oc=5",
+    "publishedAt": "2026-12-28T02:11:16.000Z",
+    "collectedAt": "2026-12-28T18:26:00.330Z"
+  },
+  {
+    "id": "f74fbc13d22a23d1289af97959bdf2cdbecb76b7",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Several Anti-Money Laundering Rules Narrowed, Delayed, Or Vacated - Legis1",
+    "snippet": "",
+    "keywords": [
+      "money laundering",
+      "anti-money laundering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DamMwTzBWSjg1dllxaDZmWHB3UVhaNkNXM1Rjb1ZRYkNsRjRMVk8xaXVjMzhsUHM0aEF1d0xqOXVfNlVPOTFLakdzTjJwR0tNLTRVdXA1YS1hU3lNcXZBS21SQ1JhUG1BUWx3d0VFekU5Y2dqWEFF?oc=5",
+    "publishedAt": "2026-12-28T16:31:37.000Z",
+    "collectedAt": "2026-12-28T18:26:01.408Z",
+    "translation": {
+      "titleKo": "여러 자금세탁방지 규정이 축소, 유예 또는 무효화됨 - Legis1",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "39c1f1b7b12df5d6bfc6a2509c88f5f3aa95edb2",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+    "publishedAt": "2026-12-28T11:22:35.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "이란, 제재 해제 및 해상 봉쇄 종료 없이는 미국과 대화 없다고 밝혀 - 로이터",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7fa75fca4fe6249bc854f199ce9f35658a653afd",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow - Euronews.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIRDFFRjA2TE5VUXVEaXVER0Rxc3hKcnQ5UWh4ZXNSSW5zWG9VZ2N5LTM4ZWN4enE3OUVaWXdWUERjdGVNNlUyMWx1cEo0UHpKZEhWTkFoRVRqZEpzb3I1RGRXdmw5dlFFMlNKTGVqTGZITklkSVFBa0djZGlGbk5TNzl0eGV4akpHcVNweTYwOXdyNVF4VE5uQXFsdG94aS13Ug?oc=5",
+    "publishedAt": "2026-12-28T13:31:22.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "슬로바키아 피초 총리, 모스크바에서 푸틴을 만나며 EU 제재 비판 - 유로뉴스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "5a898e165700b19a87ea0c841ba56940a0609e8e",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Cuba has cobalt and oil to be explored, but sanctions and lack of fuel are stalling projects - BNamericas",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkFiZjV3ZzZnT0t3WXVVeTFpVFhOT0dwRVVyX3l3Y0RPSW1DNFBvU3lFakRRT3VXOTlnRThPWGJqYWFidGY0NmhTM2d6RUxDYXV5X1A5Ym5qM2RFQ3dEa0xhNGlmOFhJMHBUV1FyU1ZiYTdUOW5UTDBmSFhac3dKVTBzbVRUY0tnWnVDQUFaTjRRUlNSdWx5LU5pU21JU3NuSUZfbHgwcE8wTkx6N2tVMkZNYXNNdllqVUdNNXFQeFJBRTNk?oc=5",
+    "publishedAt": "2026-12-28T15:33:45.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "쿠바에 탐사할 코발트와 석유가 있지만 제재와 연료 부족으로 프로젝트가 지연되고 있다 - 비엔아메리카스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "561e179d519d68426ef90f736ad3e28de4c17d76",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban - Crude Oil Prices Today | OilPrice.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2dLX0ZXd05heHh2QklXSTlTV212TWI5YmdtY3RGVzBUa3B1X0xGQVhuNUFCb1RHcXBDZTBqM09jY2s5bmtRV0plYi1PWk9vU3JjbDhXdHNLN2p0aUllRjRWQ1VxU3ktS1oteXoxd2J0bnZrTVEzUkRJM3M1VTNnWWw0N1hxMHpuZ0J0Q0ExTWtBNDFnbURFR1pqVWRCQ3FGOHlwOV9IN3F0UdIBrwFBVV95cUxQVzlXNy0tQjB5cTdmbWRac0dCMTJCUE5VZmRlRzF4Q1JhLVk0MFpTdTIzSGh3MXloTTZSV3hvSHdnSW5OVDZqODBONUo4UXlrYjZPRHR4bTZ4SXFyY3dhN2tuLUh1VTZKek4tN3l3dUpvSVlaajFBMkpVeG5nMzl2a0tqS202T3MtVkhpb28ybFVPTl96SkVGUmN0ejBRdHZ2NlZ2bDRhNWZFVzFZTHRR?oc=5",
+    "publishedAt": "2026-12-28T17:00:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "전쟁과 제재로 이란이 탈레반의 품으로 내몰리고 있다 - Crude Oil Prices Today | OilPrice.com",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "78bdb69e882377631f98a664ec1d47f391c6436b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Schmitt says US likely to stick with economic sanctions on Cuba - The Hill",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0Q3WEViYkdiaVFBUEJUdVlnanhtcWQzc0NYbEVNQzNOdXdoaUNnTmRhS1NoQUV2bnAxVDFWcGFIM1c4QmNSTDBIU3NMVU5BaU5mMWRhbFBGX1VfeGhWSHFjSzFWN05qdlN6anMwMHdGNzA3S05KX3BiWFk2SkxSQzVCWkdxRHZYMWVMQtIBkgFBVV95cUxPU2pDUjVXaV9ZdWZUeUZ3SGoyNW9VUndEUFY0SngzNEpndzFNcFNKZFU4MmJWZWNqS1U3aUhQamhTczJPVzZqaW5xV3hNWFJuckM5MFVqVU1Bb2o4UU9DSG9mREFldGF5MW9nbkNLOGs0c3RleC16SHJLUlNkQlhtYTBqVTllWWxsc3dTQ2V5ejREUQ?oc=5",
+    "publishedAt": "2026-12-27T21:21:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "슈밋 의원, 미국이 쿠바에 대한 경제 제재를 고수할 가능성이 높다고 말해 - 더 힐",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "48b2a070c43f831b908963bf71703cb08311b9a2",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Arab News",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWhkcHBrSlFUeGFPcmRMSElGX3RfcndlVjdEV3M2dkhGeTFhaXdqbXdaQ2J0bjhhTEswMjlTRERjZWl4ZXVkMERhcGhqUGtITU1ud3AwWmp5R3RYdnR4aGl0aUo1UzJDZDYwTmR0bDEzWmFYay1nNVNfcmQ2UmxacldPem5OZ2N2N1RXWUh2MExXdGJBZklVZy1jaDVsN0UtODJuTG9qOTIzaDRydnVRYkF2bFgyZ2s?oc=5",
+    "publishedAt": "2026-12-28T10:31:28.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "이란, 제재 해제 및 해상 봉쇄 종료 없이는 미국과 대화 없다고 밝혀 - 아랍 뉴스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e06bf738ff2dca5eedc93e41a5757770da80a3fd",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions - Middle East Monitor",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaW5MNHBFLVNGaVBLUUd1R09scFdDSmdHaFNxaHhjNmpkRlQ0UHZ2Z3hDZFp5MlZ5TnJsd3NDSno0TlRGcTFna1BNVVBEU1JnX3lKWG9UZ3Y2cWpzQm9scEdXNzRha1JYNTV4UDl5VTRUamdXc2hoY2pSYVhBV3haanptek4wYWxGMVdCaGdxYXdzb01FR3kxc1llRzROYllzMDhIQlZXaGVfaW85SnRPUDZ4Tmh3QdIBuwFBVV95cUxPSEVzSFNFME9BQm1NWS1yNFdkajBxc29ibXZsZ3FwV1otcHlqam10Q25kT2lGd3l4cl9NRzNwamVXT0VQUHM2ajZIbWU0cDFOcmxWdVJrcGQ4eHRMWkRfYVU4ZU90OVJVUlppa1hfVXlNNTZxNG5oZHN6a3J0bDRUR1JhazdVUV9DSlQ4NWM1ZERlSk9fd2Zuc3dzZnJ5Y0hzRWRRQnR6RmE4bW1jQnBSdk1TZTVTNmtRVHNV?oc=5",
+    "publishedAt": "2026-12-28T13:22:08.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "이란, 제재 문제를 다루지 않는 미국과의 직접 대화는 '무의미'하다고 밝혀 - 미들 이스트 모니터",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "79359be0510a3ac13ad6ed36fa138a9ae054341d",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Republican senator makes case for sanctions on Cuba, not war - Los Angeles Times",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWViRkkxcjVEOHN1RHp4dWhVajZJYTJOc1UyMFFFM1ltMUktd0dVRk1WOWl0d2QzeW5iMnFOMk9oQkV1LWlIVmJxME5yVUdFVFYwUUVBOE55WVBYUXpjcTFUSl9yTHlLZWtBaUlFUHRVdWhWckpQRV9GelNSWHo0enhqTDVDc1R0R2l0RmViMmpEYnhnc0VYSE51TktvS1J4SGMzSE5FVDFzZHZya3BEdDdEdw?oc=5",
+    "publishedAt": "2026-12-27T19:44:04.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "공화당 상원의원, 전쟁이 아닌 쿠바에 대한 제재 필요성 주창 - 로스앤젤레스 타임스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "316714f244f1499377a9d79a273a78ccb5d21757",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Sets Conditions for US Talks, Demands End to Sanctions and Naval Blockade - Modern Diplomacy",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFMxR25WQkNJelM3TmF4WDBKWFg5VzVvekF1THVBdmNYX3NoSUEtX240YTlJQmcwNVphUHFyY0l1RHZvM0xjMGt2X1NVM2lJMnNIeHZfVnJkT2JVVGNjV0E3MncyT2dETXNhcmwtMi0weURhTVY3ZjRjSXlkLUVualpON3FhS05FQmEtcmxycFdDT2NnWWpRN21VcWJUd05Vb3NxRWFQRTV6VTdUdnM2M005N1hfSDg?oc=5",
+    "publishedAt": "2026-12-28T14:49:37.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "이란, 미국과의 대화 조건 제시... 제재 및 해상 봉쇄 종식 요구 - 모던 디플로머시",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "5cb923d8f9bac0776b7dac0144ac1045d52a6e66",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Baqaei: Direct talks with US meaningless without addressing sanctions - Tehran Times",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVhOOU8xcnBSSUF0UWZ0akwxTGhwTHAwelRITVQ1VW1oYXJqTjhQRWRhck94NWpxT0x4Rkl6SUpLLXBBOUJ0WHdraHhvQ1lseU9iWEZWc1Y4bkRhdVliOTQzWHZfRUN1YW9LZzFkZE5QcEgyYV9uRFFCb283MlFGTGg3T0NFNTlOOUdyZXVKbk9KNWdFcEFTNVFJdUsybi1Xdi0zVzN6a0VJTURL?oc=5",
+    "publishedAt": "2026-12-28T17:07:22.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "바가에이: 제재 문제를 다루지 않는 미국과의 직접 대화는 무의미해 - 테헤란 타임스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b88ea2690714b9a7014466e64dba578b3d091c40",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Kim Jong Un’s Daughter Hits the Slopes on Luxury Swiss Skis Despite International Sanctions - UNITED24 Media",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa3pWVUlKWVRkdWxodUxsaExramdDbHpCTFlGaDZnSzFXbHhOblhkakE5VktWMG1aZ2xJdGhCU21pQXBhcHdWRzZjLUh5ZHM5RDJPX3hjZjZ2bzF1WVVub3JlODNIQ2c4b01UQnkxVFZwSWtFOU1hM0NwcElveFlmdGd2YkhNSEFFMmtCS01KMzlwdlZFSHkwWFBzeVFsSXlQMl9Xc3BVZVdBMzhzSFg1cndSalN2UEt2MmJ6S0pQOFloU2wtazVZ?oc=5",
+    "publishedAt": "2026-12-28T10:03:38.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "김정은의 딸, 국제 제재에도 불구하고 스위스제 고급 스키를 타고 슬로프를 즐겨 - UNITED24 미디어",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ebbe19eb9391dd94c4195c10fd8bf64e2a659ace",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran rules out US talks unless sanctions, naval blockade lifted - Türkiye Today",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX01wa0VGWGtoekRPM1ZDcG0tbThmN0RfQnBKLWFZSE53RHJ6RV9taW5NeF8yU09OMjhoQWt0a1RjRTdfSUtmN1Q2Wll6Zl9IdlFlQnR0NVFibnE3UFI3dmx4MktuVDZReVREOERKbDY1dVRDa1NCY1lYVDZURmtRUDJ1elpRRDdDWXk2YVI5LXhsdFVRWjZyeWY4SzZFZl8xNXZFQnh2TElYZw?oc=5",
+    "publishedAt": "2026-12-28T11:09:26.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "이란, 제재와 해상 봉쇄가 해제되지 않는 한 미국과의 대화 배제 - 튀르키예 투데이",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f052ce15f544316172b1073dcc9b942c47ca7ab4",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Says Direct Talks With U.S. Are Meaningless Without Sanctions Relief - ClashReport",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbVdMT1ZMT1hLcWNOSW1lX1ZYY0RocTlvWWo3M1ktM0lYWTBwMkNsMnNTVmlfMV9QV3E5cnpKa0EtMUV0SExicGRrRkFtU0p3T2RscXZvdmJYOFNWaUZiWVlzQmZUSkprVGlPYmxsODkyNDlBTWRxZVRoTWUzTFd6Wm9yb05ubThYSEM2aTVXUjJyalhCMzRWeGU0QU92Q3FXVi15Y3dEeHM5UjZHVVdUel9RamVQVkNLeHZ1LWVlSGQ?oc=5",
+    "publishedAt": "2026-12-28T13:09:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "이란, 제재 완화 없는 미국과의 직접 대화는 무의미하다고 밝혀 - 클래시리포트",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7babcd610b86cf7a9863e08f4f696fa16e335dde",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV — even dry DUV scanners could theoretically do the job, though overlay limits and yields loom large - Tom's Hardware",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQVm5tV2NzUWw1OC1laU1MSF92UlhZc3htT0YtYnhMU3luMFEzYjJsTzMzalBYUHM5ZURtWUdMZ0pUem5hbTlCS08yQ2FwZ1g0cXFLWERJd2phMDk3TWxhV3JIN2I1MkhUQXhiU0NuZG02bFItak1SbHFwX1VSb0drdlkyVTljWldHN1czbXdtUTF4eTNXQUZtZVZUSnZqTlk4WS01bDUybi1ZV1FIakNTdW0wb0ozTC1McDJVVmNDLXViQmZjVHNiRGZfLWJiamdtaWFLMWVWWHRrdEE3UFlBZzliVUtWaERzcF9FeXpvUVpESmJnOWlWM01OaF9LY3lGWFY1X0pHai1vcWpJc2xabEJ0N3hVQTFaYnJneVg0SFV5S2Z3U2tpSWljeHZabS1YaWdpT1hYMmY3cGJUVkRsc2lFc0VDamRqZE92TWdsQTVYX19fUldlb2ZvcC13M3VvSEhqYnA5eDNDZw?oc=5",
+    "publishedAt": "2026-12-28T14:30:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "화웨이의 특허, EUV 없이 1.4nm급 칩 상호연결로 가는 제재 회피 경로 제시 — 오버레이 한계와 수율 문제가 크게 도사리고 있지만 이론적으로는 건식 DUV 스캐너로도 작업이 가능해 - 탐스 하드웨어",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "c2571be7be1abf7da2c19bd543d828d0b26cbc03",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Yearender: Iran through 2026 -- weathering war and sanctions - Xinhua",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ul9Ud3FzNHZZUTczR0ZaVWp4V2JndWVIZDJWOG5MM1FuS2dRNmNuQlNaTGVIdXQzWDVzNHF3cVRRVzR6NkdhcWJSVFlJeWFYNVlhZ2Qxd0JJMzdJV2JnNEtoUUoycFVxVkowNzF4QUxlUGt0WHBXWk83TFM?oc=5",
+    "publishedAt": "2026-12-27T21:51:15.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "송년 기획: 2026년을 통과하는 이란 -- 전쟁과 제재를 견뎌내다 - 신화통신",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7759d8c3af1c7c9eec2943ff3ea246cdd57b14da",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU Adopts 22nd Package Against Russia & Parallel Sanctions On Belarus - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmFaM3NmSzNjUWhwMmlISDhtdlk5SDlYOHZuN3Fsb2VZb0FLSndmMzBGaWJhb3poUFJEcDJWRTJYSVYycnJaSFJqNlF4Ukg0azUwZXpZaWp0ZlY3SGpZajB1aUdxU2NqeHI3QjFkcy1CQmRkYUVWY0dhUy1DSDRrVWtOeldxY0JsRlpMWHkzOE9TX3I2OGxyYlJaNUpHc2p5cnhib20wTVJyZXJRVjFUREJTNUlsUG9ReW4wNm1CSkdRNzVPb2NLckIxazBvRlU?oc=5",
+    "publishedAt": "2026-12-28T15:22:53.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "EU, 제22차 대러시아 제재 패키지 및 벨라루스 대상 병행 제재 채택 - 리걸 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "1a4c513e472edf6b2420cbc514585d989239ace6",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "DW News. . US-Cuban relations have been strained for decades. Trump tightened US economic sanctions and now has ordered military action against the island. But the clash was far from inevitable. \n\n#dwgeopolitics #USstrikeonCuba - Facebook",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTNBSDlSLVpfNW0weXF3S0h2SVhjVndDeHRrRmdCSkxYNHBMclA0ZTBKSzVReEdleUhub1pLb0RsQmp4ZE8yYy1CenJFLTZHQ3JTUUkxVFA5a0xqZmxrVmgtM3Fjdkx4MFBHcU9sMm13RnV1LTZ2VG9ZWUJPejlCdG9OYkZyWjVDdFZxbkU0VmNPVkk1MFNyZk1oWjFRY01Ea29aMDFfcHZyYVptVk5TeTdKZWJSb2ZoS1pIb1JkbE5mV1ZhbG9HWWczVktFeHY2TS1DandIYmZjdjZuaWNZeE13?oc=5",
+    "publishedAt": "2026-12-28T15:22:17.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "DW 뉴스. . 미-쿠바 관계는 수십 년간 긴장 상태였습니다. 트럼프는 미국의 경제 제재를 강화했고 이제 그 섬에 대한 군사 행동을 명령했습니다. 그러나 충돌이 결코 불가피했던 것은 아닙니다. #dwgeopolitics #USstrikeonCuba - 페이스북",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ca9588a5f46d276e287eeab089614896d1387cf5",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Tehran rules out talks with Washington until sanctions, naval blockade lifted - thecradle.co",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWUYtVTJ2cmZZV3R3bWFIWmdjcjdBV0E3UFRCalZod2VUTEU5X1VWdDBhdmRYN2k0WGNBYjRfNWhmdzgxRzJoaHdGOXBua3NUZjJzcnB0bVVTWTFxY0dYdlJiclg2aDdReHBqVTVVb1EtbXNNWnNmT1NBeDJQNVlhTUp4bDVMVzdxRkxaRDBEcW5uQ3FRV1J0Z09WWnpYS1k5dkJXdW1MbE96dw?oc=5",
+    "publishedAt": "2026-12-28T12:49:28.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "테헤란, 제재와 해상 봉쇄가 해제될 때까지 워싱턴과의 대화 배제 - 더크래들",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "25bdc1d5d0e8497f78dddeafd0da65962e7f2981",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Rules Out US Talks Unless Sanctions Lifted, Naval Blockade Ends - Arise News",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjEtdl83dzRIeXlYTHhIeHRocnl2Z2FHVlpWN3lMd3k0ZV9DUVRMeGNWVklBWUplQWVxUHRXT2NNa2JYMGNMdU9iTnFEaEZ0REdiLXRFaUlDbWJ1OTVaMEpqZEdoNDUwaEIyYWFQUnN5bVd4ajFqemJVcnBZTFFVQ2ZWSlB5bUxudDJnT2tKdUJaVkE?oc=5",
+    "publishedAt": "2026-12-28T14:44:32.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "이란, 제재 해제 및 해상 봉쇄 종료 없이는 미국과의 대화 배제 - 어라이즈 뉴스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "49f616a8580d72235077cc66a9e43db9fe79dc12",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Slovak PM Fico criticizes EU sanctions during Kremlin meeting with Putin - EUalive",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjBfSGFqMUFLcloyTHV1TmhET0Y0Y18zNU1NNDNZOUlfOTd6RnpjV2RQdHJFdHZMVEkxdTU2U01PZVZzTkY1R19OQzVxR01RNzhEV1Q1bElibHM3b2pLZW5sdFpQak53RUp3cDhGTHlIQXBiMFE5VFV4c2J6YWpwTHotX0wyelVhZWgxSHBueldpNktScWZQbg?oc=5",
+    "publishedAt": "2026-12-28T16:33:06.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "슬로바키아 피초 총리, 푸틴과의 크렘린 회동 중 EU 제재 비판 - EU얼라이브",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "bbd3954c152fa7d4d61d20e9622583bf21554162",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Serbia elects Student List candidate Radomir Saičić as president. He opposes sanctions against Russia. - Meduza",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa3pWNjlhOUY2dm9VdGZGVlFwTV93b0kyYzBsNWxRbW5HUVdjZ0g5anhNcm1ZbnNaR0lLYlNISDFzN0hlMkhrT1FkQlBLWmlFUlR2VTFWRmFBZlNVZkRMNGhJOFJ1akNlZVNES0syaGdUcEN5TVQ3ajBkYmVZNEZzTlV2MXM3ZHZmbmhsaFQ5dm9CVUgxOWFGMUxPa2N3UG1saGM3dDd2aFBQN0NuTXVTczFGV2taekVKWVl1VnJpd0Rlc2pUcGVyWXJERXNWVlZiUjA00gHYAUFVX3lxTFBrNXVRSk1PZ0p6ODNfemJhbkNCNlQtOE5VWUtDbjhCWjRlUXFvNzZsdzcxdVo4WVowX2lsSjRNYkR5clViYjFBZnJkZkxpcU1MU3c1b2Yxak5abGVfNERkT2RvdURWUGI1NUJ6Ny1ncmRhNUEydVNvREhKc0pBTVM4YjBPNjFXdkdIQkRuSm5MOHdGRlRVeTdkc3ladWViTHVaeFpTNHp5R0o3Q1RsTzlGTW5pZEZqZVZMQlZ0UEVZOUtMUC1QRHQyZ014WmRRcnJXMkt2VXAzRw?oc=5",
+    "publishedAt": "2026-12-28T09:44:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "세르비아, 학생 명부 후보 라도미르 사이치치를 대통령으로 선출. 그는 대러시아 제재에 반대한다. - 메두자",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "9d2e29d1589b86d3a157e7824b7bcd43e92ed31e",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Call for Swiss government to protect International Criminal Court from sanctions - SWI swissinfo.ch",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVlFUEZkSWk1NkotZUY3emdHZnNETTFuOFM4RjR2NFJtZml6bjZlNDZZS1I5dG14S00xeEEwaFZpa2MyMDF4cjJ6aVo0cmIwZGY2endSemRhRXhHNjltcDVSUmhPVERuZ1FnbWZ2MFRTZG1GZURTd3VKcnU4cEFuN1RYQW0wX21GQTRZZjZBc3F3eGpUZ2lIZ1hROFY3MWFyTjg0NThMZGRfR1FQZ3N0RGQzWEJhczgtV2ViVEVWR19SUQ?oc=5",
+    "publishedAt": "2026-12-28T09:17:16.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "스위스 정부에 국제형사재판소를 제재로부터 보호할 것 촉구 - SWI 스위스인포",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6003487db23b0ff4b4a23beedddd211045a09860",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Aircraft YV2040 Designated by OFAC Under Venezuela Sanctions Program EO 13884 - Avi-Go",
+    "snippet": "",
+    "keywords": [
+      "OFAC",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5reTFXUnlOcHQ0X29qeFhNbjJfeTR3dWZ1NW5oU2xRcWxTU1Flc0dVQkljMmgzWFI2VU96Y2tXUzF0dGp4dTRrNk5lZXhadnFESUJuVHhrZElaWmtkSldwbXJFRkhmY1E4SlRzV05kV1VpNU0?oc=5",
+    "publishedAt": "2026-12-28T05:00:03.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "항공기 YV2040, 베네수엘라 제재 프로그램 행정명령 13884호에 따라 OFAC에 의해 제재 대상으로 지정됨 - 아비고",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "653be1b2ca22267bf00afe6ef2c9829793791079",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Korea’s FTC Rejects U.S. Bias Claims Over Coupang Sanctions - Businesskorea",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qSnFCTk5RTTdERHByVXd3VkFOb3Vfb28wMkFzVnA1Y253a25zWDcxRjRoUFpoc1Q1YUVSSmVqNGh6STF0V0JCa0FDcko2Ym0xek9JVEduYnVHa05ZT0tnenFQSXo3QjRJaVFpTHcyUTBHT1p2?oc=5",
+    "publishedAt": "2026-12-28T09:23:28.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "한국 공정거래위원회, 쿠팡 제재에 대한 미국의 편향성 주장 일축 - 비즈니스코리아",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e2d2ea9ba92d5166e0c2829e6b4afa7b099cdb2f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Conditions Talks with Washington on Lifting Sanctions and Naval Blockade - Yemen Online",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FUHZIUHlsYWVCQjFhLTJfN093RERfdU02Yl9UTjk3SHMwa3RlZmI2Rk95c3BEMVBaeF83QUY5UzJId3FFaE9vTmlPQXR1RjliUS1JWg?oc=5",
+    "publishedAt": "2026-12-28T15:56:58.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "이란, 제재 및 해상 봉쇄 해제를 워싱턴과의 대화 조건으로 제시 - 예멘 온라인",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f25887fefe33205530f90c227d98d32677db4f80",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "From sanctions to military strikes: How US-Cuba tensions escalated in 2026 - The Statesman",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNktZdWZTUDdfRlB5NjJtQWd3UkU1aHpMZndkSVFjMy1sNUg5OXJmbVV3VlhDRktwaWZPZzJpdHhxRUdrdkQ4NmNXYXo5dkYycmlzclV1My1MTWN6QzF5ZENYaVJIR1ZtRjlMMEFlQ3VNWGFvOTRxRWxKZ3QtMFZBcmZSUXZEM0VGYnk2OGl0Z09FUHlQTWxpcVdTc3Q4T0d0ZnFaYW01ZmlaakNVSUlrU0pTOGJFRUN3cjFfNXlHYkFpd9IBxwFBVV95cUxQcG9PYkFTWEJoaW5KTGstZlR6Z1N0aXJpa0NpRk9QczlBMEE2cjhudnNqZHl0YzVDSEFickx3NTFQV0pFeDJsYnFtRTFKeGlhSDB4aWNmTVp5UkpzNHpXS1dEYi0xWGNmWVZFUF9nUVBLd2NEcE12X2xhanhBempIeU1nUVh5OFBnNGtnMjBLSGZNeVlXeEZXcU1MUVNZUTljdHVxQXNzZ3dva2N5RHRXZnloNkZwTjlFVDJJd2xYRjNXTC1RQ3Iw?oc=5",
+    "publishedAt": "2026-12-28T12:30:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.349Z",
+    "translation": {
+      "titleKo": "제재에서 군사 타격까지: 2026년 미-쿠바 긴장이 고조된 과정 - 더 스테이츠맨",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "44f64c2cba767b4bad4b6695ab5aa3de398ef9ff",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Demands Sanctions Relief After US Reportedly Offered a WhatsApp Number - the deep dive",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnpoX1E5RWRmMVBVMU1LWGdsUERFM3YzN0l1Z0FxWU9YYkN3RTQ2QlhhY0U2ZXdXQWJsdzJMZHJhMnAzZm1UMFN1S29lNGR4S2JONlduUk9OY3VfRThxM0FDbDlsajJncDNLNUFCY0hRWng2QnBpay16eGJwVlNNSExsZnlKYlNrZUhTR19NTlFHNXpPV0N5ZGN2Yw?oc=5",
+    "publishedAt": "2026-12-28T16:03:10.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "미국이 왓츠앱 번호를 제공했다고 보도된 후 이란, 제재 완화 요구 - 더 딥 다이브",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "bdcbd65ac26a1ca424d5b3a477e7de4e9bdb3764",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "China strongly condemns US strike on Cuba, urges immediate halt to military operations - Global Times",
+    "snippet": "",
+    "keywords": [
+      "STR"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WSUNnT0I3ZlJJRUQ5ZEd4bWNDb0tERW9yc2JRT2Y5clNfSlZZRzR5TTR4VV9RZ3RLamg0cU9FSnZRdFNxY2RRSy01SXA5aDE0TEF0eGhFbjEtaUNWcE9jYVdn?oc=5",
+    "publishedAt": "2026-12-28T11:15:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "중국, 미국의 쿠바 공습 강력 비판하며 군사 작전 즉각 중단 촉구 - 글로벌 타임스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "21a3fdc239ee880a0a9e21b31cc539ab87b3008b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "KFTC Chairman Ju Biung-ghi Says Coupang Sanctions Do Not Violate Korea-U.S. Fact Sheet - 조선일보",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3ExdHVGNVd5b1pONjUtRlM2U25kb0N5U1JMc19CSmM2VjczZ3Bfem8ya0pvOFlOZjlLeWJETXAtTS0teVdHT2VlVXg3dGxvTTlSOHRVR3dRM09zcDV2bTV1d0lYWU1KQlh0ekxaMzJtSlU1TEd3anZEc3dySnpUdk5rUzhuSURZcWNTUlBB?oc=5",
+    "publishedAt": "2026-12-28T06:22:47.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z"
+  },
+  {
+    "id": "694da5ea01bf997b78dde0025d1b185f6c63b510",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow - Yahoo News Singapore",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZWUVIMFRoam0tV0dWOVV0SVgxR3dFWThicFdqM0ZmM0JSaUR3VXlUcVQxLUNtMDRIWlNXT1FrOEJMU05WVm4xaEhzbW5qaHBwY01kdUJZSUpJcVowdzFIR2VSSVRFZ0VoZl9iV3lVaDZnemRwcVN6UQ?oc=5",
+    "publishedAt": "2026-12-28T15:17:42.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "슬로바키아 피초 총리, 모스크바에서 푸틴을 만나며 EU 제재 비판 - 야후 뉴스 싱가포르",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b4d599adf3b9a5bfe7a35d6564327507f5b41547",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Bitter nightmare: Guardiola's farewell and the threat of sanctions dominate Manchester City's 2026 - Goal.com",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVXZJSS1VeHFaR3pTZTNlbUJpQl9BeW1hdk5pUkFtVUFGVDBWU1ZRSERlYkdHR2h1Z0l0VGdyS2dVamIzaWRudXVibVFYRFJDbE9VZ1JHb2FpcGFfVno2dm1CaXFRM280TlhUcXJQNS1EZEwzeVBMREpMVlotdVZqWTZaU0xhcVhvTE51RWFMbUJ6T09GSEE1aHF1WUl2Y2diTzUzQlNHekRiQkgwUjEtZlVDNlU0Rm1aR0dtdXhQQkVEOVFRZ2MzdnlTY2k0NkxVSDJhaVoyYWxpLTM5Rzdj?oc=5",
+    "publishedAt": "2026-12-28T13:59:14.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "쓰라린 악몽: 과르디올라의 작별과 제재 위협이 2026년 맨체스터 시티를 지배하다 - 골닷컴",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e91cab9e9cb6fb449332bba5a6d5874064103a60",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "How the 2026 U.S. Sanctions and Energy Blockade Are Reshaping Cuba’s Economy (Video Report) - South Florida Reporter",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON0MtM0pWM2p3alB0cUdoQXNPM25Na0IxMk1WblNDVmtKZzc3RjJJbUhVdDF6NzdReHRua1dPRlFoZi1MN0JWbmZ5Vm9Fclo1NTlPdHJpZENWSnNqQWd2SVJFaXJVRGtobmt3YXlOdHpOMkJWbWJnWG1XUVRjYTR0ODhKY1hCa2w4dGdENUE3NDZfMUlLcVZ1Vk0zRXlLZzhENmtoZjNLb3ppcWh5?oc=5",
+    "publishedAt": "2026-12-28T06:10:01.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "2026년 미국의 제재와 에너지 봉쇄가 쿠바 경제를 재편하는 방식 (영상 보도) - 사우스 플로리다 리포터",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "40ce0012787d012b117c48e86b78f81850e7113b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Kentucky State Accreditation: All Sanctions Lifted - HBCU Buzz",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uTW03amVMNUtxdGc1TzFPaGxTaHoxTU54czFGUjNCeUEwakpucFM1TXpfVlgtaVl2S3dqOVA3TzFRRnM3M0VZWk1QeXN2eWJIcGMxQWl4RThqakxCSmhmUFppX0s1NWdK?oc=5",
+    "publishedAt": "2026-12-28T00:42:32.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "켄터키 주립대학교 인가: 모든 제재 해제 - HBCU 버즈",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b65466c1bd4f0c3067492fd0fa8884a9cb7e185b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Rules Out Talks with US Unless Sanctions Lifted and Naval Blockade Ends - The Diplomatic Insight",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWt1OFptVTVHVllVSmFiQmNmNkxzdllnU0JZcGFCN0t1M2pkRkJSSVV3enkwdDVvYU8xVXRZWl9HRU1nQVNWdVJvSnVBZnVIVVAxMWdscTdJTDE0UjBxaWx4VFhlWUtGdUZITkZNX2NCeDI3QTdaU2dRMVZ1YTJsWUlsT2dIaUFhZFB6TWpKVQ?oc=5",
+    "publishedAt": "2026-12-28T12:12:56.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "이란, 제재 해제 및 해상 봉쇄 종료 없이는 미국과 대화 배제 - 더 디플로매틱 인사이트",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6586e2c842a0a663128293f4f816cdbcef159812",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran rules out US talks until sanctions and naval blockade are lifted - PrimeXBT",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZm0tdEN4YnhPMjRicElla1o5OHBaRF85d19HbmFyaGVwYXAzOGlXb0VFTjBtUW9YN1BUZkV5TG5EckhGOWpacWtHTjBHc3BNX0g3dDV0Wld1YWRwYnQzOTlZZWxfbERaUzllVXE1ak1ORXJIV2s2eGdGZWFackNuQlpXX0lKcGRkR0hwN2h4UXBLaDhvRndHdVowNlU?oc=5",
+    "publishedAt": "2026-12-28T11:02:37.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "이란, 제재와 해상 봉쇄가 해제될 때까지 미국과의 대화 배제 - 프라임XBT",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "097aa372a7462a629dbb3bb21abdba75a1216e9c",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran rejects US terms for direct talks, demands end to sanctions and blockade - Howl.Link",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9uWG52UEZVVXBNem13WjJrZUZwV3pHLS1LckJRZHFkcnpFX1k4dm9Bcy1FWEhMeExBeHRB?oc=5",
+    "publishedAt": "2026-12-28T07:38:32.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "이란, 미국의 직접 대화 조건 거부하며 제재와 봉쇄 종식 요구 - 하울링크",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "fe15c03d46ad6914689e4c6e53c8bd8f0a8c7f55",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Cuba's Long Squeeze: How Sanctions, Blackouts And Trump's Strike Converged - Outlook India",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd2pPcGtDT2ptcm9MQ3BRc3JOdEhfMmZmc25DOWhjY3hpWmk5WEowdjlrVmdaVm1pUmRjMDFSSlB0cTZqMXU2ZDN4WkNQM0JHUlpCU2FzUGJNYTltSFVscGhZVWt4YjRpdU1VcTcyQTh1YWN1T1QyMm90LTh4WkZoY3ZuZ2tldGFqNEpyQnhNOFNTVEZyc3FuWnd3S1VMTG9kcWfSAa8BQVVfeXFMTUxzdE5WbVNxWjF5UDRPLW5xc1o2Q25JYVBrRl80cU4yYmZSdkJRenhlUzVpdVlQSVN3M1RVMnFUSmZLR2pZN1RmWkEwaEZaN0NfRkF0S1N4bUFudUgyZWRBRG54UkdXdi1vSDMyQ1podWRmS0l6a2xYU3gtM1N1QWpNMGVRb25tRk1sTTlGcFVBQTBjMWNSR3dmaG50QXJwOENOYng3RGVueXV3VnRtQQ?oc=5",
+    "publishedAt": "2026-12-28T10:53:33.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "쿠바의 오랜 쥐어짜기: 제재, 정전 그리고 트럼프의 타격이 어떻게 맞물렸나 - 아웃룩 인디아",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6c367379725c2644f368cbd814e6892ff1740fd4",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russian archaeologists disguise expeditions in occupied Crimea as local ones to circumvent international sanctions - Українські Національні Новини (УНН)",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbWY4U1BTTFNaUFE2NUZ5Sm9WV2JMUTE1enZ4VkhvSllyNVdVMHhhU1FSYjIzMDRTMDNfNDhic0UtbFRSUlZlank5TnZaT01McXhCcjlNNE9RZUk4UlkydjJGdjlzeXhfd1JpbDBzNXpTTkY0T2RHYjctUHp6SEtMZ2lNUjhGa1dydnBQekJMOENZNlNCelBnaExGRUtkTy10SXl1ZXJOVjAzMnRqdnNCSzV5M1RQVWhGMmEzaWxMRmVJYmhIcnlxWmpEX0tyYUd2RDI00gHSAUFVX3lxTE5PSkdqTFg3a2VtSzdpREhHME9IbGFpYjdSNG5sbnoxOWdYMTdMYnpjWk81djNlSjdaRUZPY2FneDFxcnp6VzB4YWZJNld3QTgtR3phWGxnc2d0OTR6UUZuNjU1dVBkdF9Vb1JzcUZrcWRQNWpHZzRPTlBOOFVWeUt3TVdPOWFUSUc3bWg0SXhxR2RBNVhsdTBBWnRwS2tyTUVFNWlySE5EMkJybW85Nkl5OUd4OFlMQ1lxTVRnX2hpQ0NkWmZTU0d2ekZCOFFRelZHUQ?oc=5",
+    "publishedAt": "2026-12-28T05:40:59.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "러시아 고고학자들이 국제 제재를 우회하기 위해 점령된 크림반도에서의 탐사를 현지 탐사로 위장하다 - 우크라이나 국립뉴스 (UNN)",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ecef6329865020720fac8dbb03c1cc975db3a6fa",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Fuel, power shortages and sanctions: Six decades of the US-Cuba standoff and how Trump has revived it | HT Explainers - Hindustan Times",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNTGo4MkNXUDdYOVZKYTVDc05EbmRDMTVRSFlRSHRtUW1XVHdweW1MVC1fb2ItbjE1VU15VHVQYUxTVXlVbHhZVFpONlZhVE14ZmJtdTFDRW5BUzY3cGFlY3o1UTJlYzM4YzNBVk52VW40X1d2MUhEa1dscURYSGdQSGV2YjFrZFp1QXhaMGE1dUxxcmpDSHM4bWEwNUstbGtOaWE3NGhGT1AxVEdXRTJ4djJrbDlaLUYtcm1xS3p0N2cweklCVG5OOW0xZXc5bTJWTjh5Ym1OWWowbW56Z3FSYWxWOEQxdVBhcTZMZkV2VTBRSVVNQ1ZBbjZ5Z0xuUm82T2syakhhb0tBeF9ydnhGRmQ0M2pLVVRFN1RlUUlnZkRQT1NRSmpYc0dHM2FUUdIBswJBVV95cUxOOHhSd2d0YnJ3eVNTY25RZHR2Q1FqMVdpcE5GTW5Mci1lNXQ2VkxlaTZST3VqUGl1cUk2V0psTnoxWWZpelkxampnQllzWVQzT1FCMlpqM0hIZzRwSldnWG9UUkJrMHUxQUZZYUNIdVhZUDlneE1IQVZTUHc5Ym56alZzdGhfVkFrek9lNzRGQkZteUNnelZOTlVwVXRhS1hjbWVuY0EtVlUxc25TT2tjZGdybzNudHQ4YmtRNUlaWWpkYXRFYlcwSm4tQjdIV2NNRWhrc1JScExNMUJubEFmdy1JWFlVUUVVcG9JaFQ4UE4xZFBNSGFVeUJEaS0wN2VWdzFnZG9veVFGWFJ0cHNHUlVreVZJUHMtaFFkemVWS1FMaGFxa291bWhmVjAxbFhsdFc4?oc=5",
+    "publishedAt": "2026-12-28T04:17:48.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "연료, 전력 부족 및 제재: 6년 동안 지속된 미-쿠바 대립과 트럼프가 이를 어떻게 재점화했는가 | HT 익스플레이너 - 힌두스탄 타임스",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "13d5db8ec0fc3e809c0e0b3da25f14eaf92b220d",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Cuba fights back through diplomacy, reforms as US sanctions reach peak after 60 years - 巴士的報",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRjAwVDBOTGpJRDNrSWNfX0h2bTNpMGFjS0NxR3NYSFFGR2JMWWNsZEJVZWZPSHBYQndQRENUVnUxUXRqdUQzdkJZai1kQmJLalp3WnZCYWNRdUZIUk9QV2lpU1RDdWx5Ym1Ldk4wcHF3TGFXdFJqNnhNbm1yYW5kZVhRY05aOWVETzYxTk1DaU1Gc2JGZndtT2pEeXNjMWxSRjlSUHc0RWVPM1lYMEdxSXEyY3NVWjNvY2ZwRllXVEk3U0hWNG5TMXNQNXdwQkRVNEE?oc=5",
+    "publishedAt": "2026-12-27T09:53:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "미국의 제재가 60년 만에 정점에 달함에 따라 쿠바가 외교와 개혁을 통해 반격하다 - 바스디보",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7ef479025bbd2528555a1153058d97c5e50b01cb",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "‘Regardless of the cost’ in October, fearing sanctions in December: How Vetëvendosje is changing its tune on the Specialist Chambers law - Nacionale",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVRIVUV3bk5WYm5XeXRCTVM2S0RoVVVnMDZ4dkRqTGN2SHBtMGVRWE02M3J0RUhpRVVfNXRoRzNNcDd5a3lscC02ckFUMU5fdFFHNFY5c25SLVhOVzBpaWpZQ1RPcDIyX0drZzRHUFFlMXJJSy1IUzByQk1QUTc5aE9KeUphOE5zZnI2cUNLUHk1Zw?oc=5",
+    "publishedAt": "2026-12-27T19:40:31.000Z",
+    "collectedAt": "2026-12-28T18:26:00.350Z",
+    "translation": {
+      "titleKo": "10월에는 '비용에 상관없이', 12월에는 제재를 두려워하며: 자치정당(Vetëvendosje)이 전범재판소법에 대한 태도를 어떻게 바꾸고 있는가 - 나시오날레",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "fa6bc36b2f6feff780f44647ae377d6ff385f73b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU sanctions 10 individuals and 17 entities over unlawful deportation of Ukrainian children to Russia - Council, European Union",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbko3RENKVG5HMTNYczRtOVpwTHJQNmJFN20xT0ZKSzBuTEM2VzMxZkZGMmZFUWZxYUx2OFByS0U5aTVteDNIeG5rRXhENldSZmFsRWlPRl9aUVkyVFRycFZkUTBlQWtBNmJxTG4wTmpvazNBRWtiZ2JrZHd2UXZLZzZ2Qk56U25KRnVnNXhyeTFINElNZ2s3QXhmWU1NNHhwTkNvRHhoZjhkenA0dWt2ejcydkNWOTM1elY4Q0lwZ0VxeUJ1SUZYcjNnVExyZlVtNk16ZFQ3SFNHbjFSakJSOE40dGU4RF9peWJHQi16dGJmN2ZlREpYRzJpLThYdw?oc=5",
+    "publishedAt": "2026-09-28T07:00:00.000Z",
+    "collectedAt": "2026-12-28T18:26:00.351Z",
+    "translation": {
+      "titleKo": "EU, 우크라이나 아동의 러시아 불법 이송과 관련해 개인 10명과 단체 17곳 제재 - 유럽 연합 이사회",
+      "snippetKo": ""
+    }
+  }
+]
