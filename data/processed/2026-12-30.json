@@ -935,5 +935,567 @@
       "titleKo": "시리아 전 알누스라 전선 지도자, 새로운 세부 정보 업데이트 이후에도 UN 글로벌 제재 목록에 남아 있어 - The Eastleigh Voice",
       "snippetKo": ""
     }
+  },
+  {
+    "id": "b4d757419aa21c00bdceaa04c2433108bc674638",
+    "source": "Google News - 자금세탁",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "고수익 알바의 함정, 투자사기 자금세탁책의 최후 - 로톡",
+    "snippet": "",
+    "keywords": [
+      "자금세탁"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qUWtSRG5ublZQUXl6OC10bk9LdVlDdDlpeVZaeVcxMlhBZmdUZ1ZJblZmM19RNGs2ajBoQzV5bUVKTDBKcm41dXdaa0ItSEdNd0FXcUtnaw?oc=5",
+    "publishedAt": "2026-12-29T21:16:46.000Z",
+    "collectedAt": "2026-12-30T23:22:12.007Z"
+  },
+  {
+    "id": "615ae7dd74d6dc5457120ad629af84e3942863bb",
+    "source": "Google News - 금융정보분석원",
+    "category": "googlenews",
+    "lang": "ko",
+    "title": "금융정보분석원 자금세탁방지 정책자문위원회 개최 - 서울Pn",
+    "snippet": "",
+    "keywords": [
+      "자금세탁",
+      "금융정보분석원"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDg3OXgzS3NRMWNhVHJMVlNpczdjNjFqcFpZZldZcGRtQ05ubXNwdkt1ZkJYOGplUDdKdXJrVll0QjlqSURzRUdDNHVaVllTOHl2Nm9JWlMwSFlLT3FhcEJKS0U4OXYzVlNjT1podUZRNFZyVDNnVlBab05hRGpWaDRCY3FYQ25ScWRB?oc=5",
+    "publishedAt": "2026-12-29T08:09:41.000Z",
+    "collectedAt": "2026-12-30T23:22:11.738Z"
+  },
+  {
+    "id": "b9b512879f27d3fe90162fa462d378e1a1387df1",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "MAS fines Raffles Family Office, CIMB on AML breaches - Citywire",
+    "snippet": "",
+    "keywords": [
+      "AML"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2tfTXNTTVUzSkQwUVJPb0lidk4xbWFRU1pSUkt1dkZraWttNjE3ZjZyck10Tjk2d0Z5cWFBU29LQjZMYTVHMWZGaEhjMzFuMGZTdXB2LTd4NGMxbWpkS2ZsSWcycG1jcGtQYy1qWklYTnQ1VXR5VWpHUFl3Ymp6QmNvUlo2UFdDdGR3cmhRUk9TaGJUYXlR?oc=5",
+    "publishedAt": "2026-12-30T13:32:52.000Z",
+    "collectedAt": "2026-12-30T23:22:11.754Z",
+    "translation": {
+      "titleKo": "MAS, 자금세탁방지(AML) 위반으로 라플스 패밀리 오피스와 CIMB에 벌금 부과 - Citywire",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4ecbbb2cc1c1495eafbe10ed4d9111341ab28242",
+    "source": "Google News - AML",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "MAS fines three financial institutions S$5.5 million for breaches of rules against money laundering and terrorism financing - 联合早报",
+    "snippet": "",
+    "keywords": [
+      "money laundering"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVjVMeHMydFJKUUh5Nk9lTVZSVWRPZ0hqY3ZQRFdnZnBHV0VZZk9sR1htMlJMdnRzWkRVVDJ3aGQ5ZEtSQngtY1UtTzgtdE1WS1dGc0h0WTR0MWlEWnA0aUxyRVVYTFJ3ZmdrR1dmQ25BWlIteEt1VGNFWHZzLUhuWWdJR25pZ0ROYjZuUmxYRGxITE5aNVpUbm44UjlGeXhOWnpJeHdyTlFnb3JUTWZsUEpfSDlndTlJSmtfT0djdjRpZzhELWNvbDZqRzVXQ1E0MXBMR0ZhcERnUQ?oc=5",
+    "publishedAt": "2026-12-30T15:25:30.000Z",
+    "collectedAt": "2026-12-30T23:22:11.755Z",
+    "translation": {
+      "titleKo": "MAS, 자금세탁 및 테러자금조달 방지 규정 위반으로 3개 금융기관에 550만 싱가포르 달러 벌금 부과 - 联合早报",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "15e39a3fc6cb72c51b5ea351897214e74dac64c3",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Issues Advisory On AML/CFT Deficiencies List - Legal 500",
+    "snippet": "",
+    "keywords": [
+      "AML",
+      "FinCEN"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY0IteXRHamlVZ0ticUdpbEZlUFluclZMLUZJUDU0TDB4VnFfcV96VDhKelhMQnZuVERNZXFZWkJsZlAyMU9ZWGlCNWxodVVTaWY3Mk92RTZsbzdhVmtqOE9jUktkQnFwWFpvT0ltc1B4bEcyNGxSVG9QUXQwR01lQjN3ODlxNi1OTU1aWTQ1akRzT1pzUmRCRjV3anRWZ01mbDVxV3kxT1pqXzFKQVhCTExpdU5Vb2dKbDlmSk5JUGlxdC1ERmVB?oc=5",
+    "publishedAt": "2026-12-30T05:02:27.000Z",
+    "collectedAt": "2026-12-30T23:22:11.808Z",
+    "translation": {
+      "titleKo": "FinCEN, AML/CFT 결함 목록에 대한 자문 발표 - Legal 500",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f4123e722e535e492ae932d62bf728351637e960",
+    "source": "Google News - FinCEN",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "FinCEN Repeals Beneficial Ownership Reporting Requirements for US Entities and Owners - National Association of REALTORS®",
+    "snippet": "",
+    "keywords": [
+      "FinCEN",
+      "beneficial ownership"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2MxZll4clhFZWI4U3dEMWxFQjRNWmtjNnh0b0dLNTRoRGlpcm15T3FLMjVqaUQ3NDlreXVZQmpsYTB1Qko3N2gtcmE4R3FZM3dqNmtrb0F5QU90SHRaSVZKenVYLU1lS2FwbzNwWFRRMlNWeGpUMEJaY05FZkxFUE96amF5VTZRb2IxYmVUeVJCZkVValpDQzVpUURMMFJFTjJVeUZEclNIU0xZT0NKMGRoMG5mdFlmUVlncGpIdkZyYklBdUlUZVd2TVE?oc=5",
+    "publishedAt": "2026-08-12T07:00:00.000Z",
+    "collectedAt": "2026-12-30T23:22:11.809Z",
+    "translation": {
+      "titleKo": "FinCEN, 미국 법인 및 소유자에 대한 실소유자 보고 요건 폐지 - 전국리얼터협회(National Association of REALTORS®)",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6043f613b92c518a871cd680ebcbd8597633d49f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns - The Kyiv Independent",
+    "snippet": "",
+    "keywords": [
+      "sanctions",
+      "sanctions evasion"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjFCT0tkaTJ5Q0U2T215bWhuUklKZDFxVGlfeXBOckNicnVtRkxEZjVKT3RtaW1pb2J5X3hfVnBjeWJuRWZKQU9jUXdFREUxaVRtOGpfUmVwX3dUZWN3Z1NscTB5MVJ6ZTZOWWw4VEp4VENES2VFTHNWVG5TTzhId1NaYkI3MGtuRkVJdXlqZFhxQ2RmWjJiand6VGx3aEt0aVpZbFhhUG1Fa1lmSWMtc3hVTTYxbWlMVmJSYXB3NlppbkVjZzVfN2ZmV1F3cU1UMF9J?oc=5",
+    "publishedAt": "2026-12-30T13:07:51.000Z",
+    "collectedAt": "2026-12-30T23:22:11.859Z",
+    "translation": {
+      "titleKo": "EU의 전례 없는 암호화폐 금지 이후, 키르기스스탄이 러시아 제재 회피 우려 속에 96개 회사 폐쇄 - The Kyiv Independent",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "71d47ad59b0e5ce405330d75a14af4c00e497136",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs - CBC",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWNSUTd3R1Z3ckFrLXdsNHU4Qy1td1FRbmJKakN6am8wNEROY3dCNHFQUk9haWRhLW9NeUNVRkJVeFp6YzZXLS12TXBHMlgtSm5qb29VeTFSU1JNTVZKUXRVemMzbFluSVVfel9hbTRncU5OcHJGMGFtMWJ5UkN0LXdJN0l6V1lVRWpHaEtrVDE4UnVYOWc?oc=5",
+    "publishedAt": "2026-12-30T21:44:27.000Z",
+    "collectedAt": "2026-12-30T23:22:11.859Z",
+    "translation": {
+      "titleKo": "폭탄을 떨어뜨리기 훨씬 전부터 미국의 제재와 석유 제한이 어떻게 쿠바 경제를 무너뜨렸는가 - CBC",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "798b9a01e3d2a27c6063485fa75980740fb37860",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Kyrgyzstan liquidates nearly 100 companies suspected of evading Russia sanctions - Українська правда",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SDM4U0daXzhHQjhvb3A0bVVkOTRqc09qRjNaS1pvOGREdkNRc0VtZ1NVVUlRQ1AxMXVTNEc0Y01ac3QtNnp2b2x2ZHFRTmtxTlo1b2s3TmQyaVpaOGVUWXVLZUfSAXBBVV95cUxNdThLVUp6RFh4ZW9iZUZOVmdLVWhCVE5QamNPV3ZPZTJpTTRCUFQ0SjZVTzdVS1haRnNWdnBndGU2Z0JtMUxsZk9Qc0UzSTFrSzJ4YXp4LUVjU3lnUEpVeHRZa3FWRGlpQzlYLUxOcXp5?oc=5",
+    "publishedAt": "2026-12-30T10:28:00.000Z",
+    "collectedAt": "2026-12-30T23:22:11.859Z",
+    "translation": {
+      "titleKo": "키르기스스탄, 러시아 제재 회피 혐의를 받는 거의 100개 회사 청산 - Українська правда",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "ab7ae55976ab8ede6fa81a33c7a9dac92bb5bf41",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Will Switzerland adopt EU sanctions against Russian sport? - Howl.Link",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rOXlIQVItQXBuMDNLbGJRaWpBeFBjYUs4eFN3aDhOdnNWLWRadEpnbDdYcXlrN2VZYUlF?oc=5",
+    "publishedAt": "2026-12-30T20:33:43.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "스위스는 러시아 스포츠에 대한 EU 제재를 채택할 것인가? - Howl.Link",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "6e0807c370ccf057ff4993efcdbf3ebee5d3272f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Kyrgyzstan Targets Sanctions Evasion With Company Closures and Tighter Cryptocurrency Controls - UNITED24 Media",
+    "snippet": "",
+    "keywords": [
+      "sanctions",
+      "sanctions evasion"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEY3Qm8xaFFqYXhWb2M2UDVoanRzSURNTEEwam9vMmdTUWlHcWRrbE9YcmUwTTEzTjdtWHZnZ1ZLbXZEdVNCTWJrc1prenZBNG1hRXBTdEVkRkFpdXBWdGszbEc2cFI1TVhSMU45TGJRUVVvc0VOeDRxcXJuRVVmTFUtNVE3NGNGTnE4MHJPeTZ0WEJTb0MySVBDQlZmVUlEQ1cwa3RxemdCcTlTT19ZWDBEMHJ0TFlodk5GdFZENFRWUWdzTDRTU0k0SUc?oc=5",
+    "publishedAt": "2026-12-30T12:37:29.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "키르기스스탄, 회사 폐쇄 및 암호화폐 통제 강화를 통해 제재 회피를 겨냥하다 - UNITED24 Media",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b995b47bba8c6123b57cb7e5e75cb80ba161b95b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Kyrgyzstan reports liquidating 96 companies over their involvement in sanctions evasion - https://theins.press/en",
+    "snippet": "",
+    "keywords": [
+      "sanctions",
+      "sanctions evasion"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HN2ZuejlnS0NuSTltTEc1SmtnX1lLYjkwZ0txN2xHZnBCZERIbjFuQnBLazZXeEpYUTNCZHJFOFJWcHNFcHZodFZhcw?oc=5",
+    "publishedAt": "2026-12-30T14:39:38.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "키르기스스탄, 제재 회피 관여와 관련하여 96개 회사를 청산했다고 보고 - https://theins.press/en",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "d79f5f1f679a070a250ec47a8c409c2a3103e51b",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russian LNG tankers gather off Norway as EU sanctions threaten Moscow’a Arctic gas trade - EUobserver",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2VZSkJrejUwa29BQUg2M3VPQnFXcjFOSHBIeVI1ZnRraWsyRzVaVU9ha1RWM2VMRGxwM3dXX2hzZldtbTB4dXZVZm5rVi03djQ5dGdraGJVZ3RxNkM0X1h4ek9kZC1jaEtfTTdhb3RSV2h6TkE1X205WVo3QXNqSnFabE0ydENBVXJhSDFwcm5IX1JESXYxZngtb21hUGYtMDVaUzA1ZkpWa2Nwa3VyMnJDSnRCYnI3aGc?oc=5",
+    "publishedAt": "2026-12-30T12:00:00.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "EU 제재가 모스크바의 북극 가스 무역을 위협함에 따라 노르웨이 해상에 러시아 LNG 유조선 집결 - EUobserver",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "e9ee0d8e5c72410502b8576b3c1375008cc9952a",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US sanctions, not just communism, broke Cuba | Opinion - Fort Worth Star-Telegram",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFVVZUhpa2lzYUxyVUxib3EzMExwRDlhNXBlbm81Z3BQZ0cxZEVjMHZ3cW5SXzgtZ1JTeUtic0VZeXFZSF8tWkxLNl9IbzdpZWhFRkFXWVJTMEpvTFJkQ0Fzd0xRUVhFdU9VVU96R21MTjFndWtrMFRvR0Myc2ZEbVc3TW4?oc=5",
+    "publishedAt": "2026-12-30T20:30:00.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "공산주의뿐만 아니라 미국의 제재가 쿠바를 무너뜨렸다 | 오피니언 - Fort Worth Star-Telegram",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "82af4178216504b0580f3477b8f9afc911384ad3",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "What is GAESA? The shadowy conglomerate funding Cuba's military faces pressure from U.S. sanctions - WBUR",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Q29HUDdRWjA1NVVQOVQtNDZ3NkxHOEgtaHJSNnpDcXhoMHJPY01sUWhHMzV1V2lVVmpWWkZYbXREdG1YN2Q0bHJiV2JxOGEwOFdIdTN4ODBVTklvVjkxM25Zaw?oc=5",
+    "publishedAt": "2026-12-30T16:51:42.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "GAESA란 무엇인가? 쿠바 군대에 자금을 대는 베일에 싸인 대기업 집단이 미국 제재의 압박에 직면하다 - WBUR",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "7235472b090a249865bc6675214640d612d4ebc1",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Shafaq News..US Treasury sanctions over 319 Iran-linked targets - شفق نيوز",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ19YNXNoVWZjZnJYeVk0ZzA5M1NXMm9VQ0VFMWxHcFFkNjBQZ3RPa085R2tIWnQ4aTY4aUlCdVU1cXV2WE9OVTZCUWlrMXJQNFU4MXFjQk1XOUt5QXRnajBPandOLXRDMkpXN0JOVm11WU9aZXF4eFZDbkFrQmRMcHBzLUk?oc=5",
+    "publishedAt": "2026-12-30T16:42:20.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "샤팍 뉴스..미 재무부, 319개 이상의 이란 연계 대상에 제재 부과 - شفق نيوز",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "1d5b618b10d0c7241be47d8c389bd7b66a523575",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Sanctions failed, so Congress voted for more - Struggle-La Lucha",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1Y1Mm5SMlVCMWVHX3RiQllXRjM0aEUyWk1NeWZHNGRLTWNSS250dkw0QmhyNU5yWDZsb1RlMkh0aWdINDZ1YjlrTnlBMXN1RWRvZDhJa0h6V2dWNXlfa2U4X0hPU21RN3I1YmFDTUNhT0VnU1dTOTdubXgzbmgtUm9oT2VrbkUxNmtIVm9naEVybnc?oc=5",
+    "publishedAt": "2026-12-30T18:21:29.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "제재가 실패하자 의회는 더 많은 제재에 투표했다 - Struggle-La Lucha",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "09299695cb0dcc789e11c6a0889a6639a54bf621",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender - Rudaw",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlNQZnV3RHRTUVhqaTZRdGw2ZmF2eVdvcGJrTHpGdzUtTmF6S0pVN3lFcTJhTXc3ekJNQUpIaU1zWDZtMmdKdmQ1UGo4a01JekotOThMbkx6ZkswTFAxZmNicVBwRzJNTmJvS0ttYy1GWm5fdlAzdDZRYlJPXzlYWkR1a3Z6eEVwa1c3d3NGb2xLcDF5S3lFWGNrdHRNRWVJUmtLZE82YzlxTE5paXlCSjVsanlaVTV3cHMyOEJKSWtsUU1FcWRrTXU2aGs0QjQwanc?oc=5",
+    "publishedAt": "2026-12-30T20:41:04.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "테헤란이 항복을 배제함에 따라 미국이 319개 이상의 이란 연계 대상에 대한 제재를 보고하다 - Rudaw",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "06b4da481d7a5cafdf4f4bea15d5552de93aed3f",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "New video of Kim Jon Un's teen daughter skiing raises questions of international sanctions violations - San Luis Obispo Tribune",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWh1Nm1LRzZ3U3VkNVJnZ1VBSG5nRjNpRjFYVEhDdHVQUWgyVGNGYTM4bHZYaXljQTlIVkVfX1dDRENqSUpWLUYyT21LYzMwTU5qSEozLTJZMVNZVGtfcGdVd0U1aFdKV1p1cWlJcDVIdjdKaWtWRjNfamhxbDBxUw?oc=5",
+    "publishedAt": "2026-12-30T22:04:07.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "김정은의 십대 딸이 스키를 타는 새 영상이 국제 제재 위반 의혹을 제기하다 - San Luis Obispo Tribune",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "d963b11bb56c0a4e8b607fa18f22bb1da4f31b30",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "EU tariffs and sanctions end Russian LNG imports: Last shipment left port - AL Circle",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3FOX1dWRXpSdVhKVGtuVDVUTE16aVN6bEFxQ1NUUVBJSjMyNVBZY3lVMUxhSTVER2JBLUZQYkxEWE5zUFVhc2FGalRRNWVGd1VuTTBXUjU1LXd4dUpBV25NZ1JpT241YXNpd1lJZHRaeFBweU9yVUZkUnJsTW5id3hLUkhZcXFEZldiMDh2VmRMZk95WTlQMlpBaTJKbjROejg3N1FQeExUaUVDQXc?oc=5",
+    "publishedAt": "2026-12-30T11:30:51.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "EU 관세 및 제재로 러시아 LNG 수입 종료: 마지막 선적 물량이 항구를 떠났다 - AL Circle",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "fb8d0f600829a273805c7e97d7224cbdea3533a0",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran’s cement industry didn’t face production decline in sanctions, war: industry minister - Tehran Times",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVhXaFJ6b0Q1UTNuZ1BrR0FuMjdubzFJSTJEb2N6bWx6X1l5ZnRxY2lPdFJwYTFhcXhIMndXT1RZaGxEbzNnbHhDeU5hMWhhUG9jNElfd216LUtyYkhHcTFvcWhCenFEekhNSW9UemdUTW14cXc5UlY0bkF0NG0wLTN2VkxVbEdYQ1FJWjVRQm9BOF9EanU2R3JoajF0c09BLXpBT2xzaklQUQ?oc=5",
+    "publishedAt": "2026-12-30T13:51:45.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "이란의 시멘트 산업은 제재와 전쟁 속에서도 생산 감소에 직면하지 않았다: 산업부 장관 - Tehran Times",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "4e4a02b652a8512c5c3971495ab647ba98aaa201",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russian gas tankers have gathered near Norway ahead of new EU sanctions taking effect - Українські Національні Новини (УНН)",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdV9OTkdmSVV3MnAxWXBBdVBGTWZJMkw0RlJJMHZNTjc1UXNIYkZhaTlZZWxINDQ0ZHBWak5PRUNuTGk0TWYyX2pGaUloNjByY1Z4Q1gzUWhNYXlxQmhCWHVqaHJKM3k0QlpHeVhfMEhCV1F6dXZodmlmUXlVVER4WmNwLWpyRTRMdEtJZjU5RGlXNGdIQUYxZzRxRmVfZkpDTUFDR25NUGVEaV8t0gGrAUFVX3lxTE85Zm5rVEZFMm8yWFBja1FGdldTNkgwRHBOUW0tQ0FoWnVJWlhYUW1NYlhId3ZlakhwYTlkWU1xRlJTMWpycEFoZGhweFBESUhGMHRLalEtdEQyOVpXSHNNeW8yUE0xbjVzRHNOako0dTdUdmFmdzg2eXc2ak5JMi1jYl9NSWQwdTVBd2VVQ054V05mXy14Wjc2dG52dWNsOU5pWFU4XzBqOHRkUQ?oc=5",
+    "publishedAt": "2026-12-30T14:54:22.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "새로운 EU 제재 발효를 앞두고 러시아 가스 유조선들이 노르웨이 근처에 모였다 - Українські Національні Новини (УНН)",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "2ff8b300a549f1a34af1c360f02613643013351c",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Mexico wants to resume oil deliveries to Cuba despite Trump's threat of tariffs and sanctions - Українські Національні Новини (УНН)",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWNLai1tWGFtUU5MbmppSl9CbHplMEc4d0xnc1UyTmt0VEM0aE9uNFJOTGtKRlRiVWJqM2tOM3lrc0NkWlpCRHF2Z3JWaExCdTctczFiSlJlU2l4SGhJdlE1ajBTNmUyUHRMOG1saG9IeEJyQk1tSnlKdk5HMURrQzFlN0FmWnJoXzAtZHk1WXltZVVYclV4NFhkR2t6TGJlMXY0b0pITkMtaU1yYWhhTXlPRFlsUdIBtAFBVV95cUxPeG5WVVRtTFZ4SG1GQ0FrVTl1OG1lSnRJSVpzc0ttVVhONFJxdEozaHVnN2F4MEtlM2pwMkRlM284QmRUSDJwRE5ITi1tcGVMU3JSRzhaeEZnakhPMzMxdkdNSVpURVl5dXpLNzd5b1JkbGlkN0hMbDNPNzMxN3dnUThiTkNRYTJGX1lneFZ2cm5NZXpIY0Y2eldDNjJnWGREM0NoNmpuLUlMNkFZWDY5ZmRzMlk?oc=5",
+    "publishedAt": "2026-12-30T21:23:02.000Z",
+    "collectedAt": "2026-12-30T23:22:11.860Z",
+    "translation": {
+      "titleKo": "멕시코, 관세와 제재에 대한 트럼프의 위협에도 불구하고 쿠바에 대한 석유 인도 재개를 원하다 - Українські Національні Новини (УНН)",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "b99549cf3ba006f242f903a234d4672c1306079a",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs - Forex Factory",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDJibGQ3eGFydEp4MV9mY1NRTUVKYnZjN1JPMG9SaWkxeU5lZU53SmpGNXVGWVcxZElwRWthR0pEd3NDbDlENjc3M0psUFh1N0QySC1qY3hlSGU5aUdrU2h5TDhXRWkwY1Jyak82VUZZdHdJMXBlNzFwLWxESmxvMmIzaGtOcUFUYlE3RVFBRGZBZlV1UXNnbkVwVdIBoAFBVV95cUxQZHJvN3U4X05LX2NaR0RxMlBXNHJkUUhFNS1PWWVjSXdNMVFLUlg1THdGTG5XY25lYnZrLWtKVHpReGVDSXJhdVA5ekVrRU1XN3pPUnlXay1DalZTVTRqZHNVYXNMV0JEeElQQTN1WnZtVVp2RzlGaXRXdUxfS2dqQi1fLUJ2VlVlVnVpNUQ4OWtYVTR6U3ZTN1dreVF2X1Uz?oc=5",
+    "publishedAt": "2026-12-30T22:00:29.000Z",
+    "collectedAt": "2026-12-30T23:22:11.861Z",
+    "translation": {
+      "titleKo": "폭탄을 떨어뜨리기 훨씬 전부터 미국의 제재와 석유 제한이 어떻게 쿠바 경제를 무너뜨렸는가 - Forex Factory",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "f40651525493feb92b5bff381880fab581245d85",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Russia’s central bank suspects payment system A7 of facilitating smuggling, but Putin has sided with the company, FT reports. A7 was created to evade sanctions. - Meduza",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPT1IwUVdZU0xRVjJUVmNZbC0yU3ZSYkxJb09uWVMwU1A3SzBnT0pMVFdTN0hPN0RmMWZPaFo3b2NzUE9Bc3VkWVBvUHBLY0pSUnRZZE55Y3I5NFdqVmNyUWxvQkEybGxSeXY3QlJQbTdGVEx0SGR6b0JGZDh5cVJaNldFVXpzMjhaSWFEOXBZUEpqYlpvRlI3RGVQRU9xYWctakNvUERTamctLWp4SXRnVHRqT0pUcFA4UHh2RnU4a1BnYnBxWDRSc1BMMzFBX2tpTWlWTmJHUTE1bjJWMGdEMWNXcngtVEZYc1gzNU1HeUh0YklCSC15QXR3UUpER19VU1M5SzFFQV9OS0VIYXpsR0tFR3duUDBaOWhib2NR0gGjAkFVX3lxTE9MLVVkMzUyMW10bl9MSjZpNHhQbXF6WDZhR0JJTGlxNW54cWVmWEs2WFFoRmhjejlOU2JXUnhMQXRTc2RjaGFOWk9ZUWxkcWhidVRjLXl6SDZQWUJxZjdVWXFjbzdJV3RuSlRYTHNTU1htY3UtU010a241ZDVOV29Gb0NkZHhodDV2T0RwdE1lLTdzdjZ6c1lRWnk3YjB4djJHVzIwT2dkRE00QVN0YkhzaUcyZFBtUW5yX1pfQ3R3cGhKZXAzVjF5VWU0OE5pQTBPdHhaelZnWGhvM3RNQmRhaVhRNmZ6SmowT0tPU3NQbWFfZUhlWUdaOHBCSjhaS3R5SEphc2ZkenVrelctZEZLU0pBN01IeC1rNUtoZHF3ckdlVQ?oc=5",
+    "publishedAt": "2026-12-30T12:38:00.000Z",
+    "collectedAt": "2026-12-30T23:22:11.862Z",
+    "translation": {
+      "titleKo": "러시아 중앙은행이 결제 시스템 A7이 밀수를 용이하게 한다고 의심하고 있으나 푸틴은 해당 회사의 편을 들었다고 FT가 보도했다. A7은 제재를 회피하기 위해 설립되었다. - Meduza",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "dc681fadff9e3d4213aed684134d62dcbed90ed1",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Zelenskyy calls for more air defence, tougher sanctions after massive Russian attack on Ukraine - The Tribune",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYzdXLUZwWWhhYlFaOVVjNl9wYjlsY1YzX0hRdnd0OG9KR0dCOE5lM0hUNTdQY05mWHpQN1FBcWkzM09JSjJ3dXdVZ0N3VEN6Zmg0TUY4eWhZYU1tTjNoMXYycGl1T1l2Y0FQUjZCMGZRdHhqMmtLc2k2N1ZrTl9LUVhZb3I2Q3ZwQ1ZJVXhpQ2ZQV0FfeW1Sc2Y2QkJnTC02a2t4WGJqWFNwNEdaUHd5OERESU91V2FBQkxfRFFXdk9DeGVqSUgxSmFNODVic3ow0gHUAUFVX3lxTE1Ub3NTQmN2RTBuWHFSNGZ4bGVNdGozaXNjT2NlbW9xVHh4TFk0QTNTR3ZHWmxxWjhPY3czSlI5Zm5nZ1VKZlNuWS1hOFhsYjFEUlJod2V0QXQ0bkVfQXVzeDFLTWF1QnYxNzR6Y2t5UlJfSW9CdlV5ZUxXS2RFVFFUUEhnbldyTjV3X2N5ZHdHbklSVDR4eXRzcDZSak1ZdkROV0VoU0FmZlFyd25LdWppTDVucXJ3Qm1XSEZINDYtNm9JWVZUS2Utd25YX3lRSGs3bC1h?oc=5",
+    "publishedAt": "2026-12-30T17:22:15.000Z",
+    "collectedAt": "2026-12-30T23:22:11.862Z",
+    "translation": {
+      "titleKo": "젤렌스키, 러시아의 대규모 우크라이나 공격 이후 더 많은 방공망과 더 강력한 제재 촉구 - The Tribune",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "a76ef2966dd603da0d0d2b7cf1e957be8c993691",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "HEAD POST: Brazil weighs retaliatory sanctions against EU over poultry import ban - Howl.Link",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Wd2UwdVFtSkZvUGZLb0w5bkpRbXNoODBaZWF4cVE1Ym9WejU1aEpSOFR3RjlzdXlEM1p3?oc=5",
+    "publishedAt": "2026-12-30T14:26:02.000Z",
+    "collectedAt": "2026-12-30T23:22:11.862Z",
+    "translation": {
+      "titleKo": "헤드 포스트: 브라질, 가금류 수입 금지에 대해 EU에 대한 보복 제재 검토 - Howl.Link",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "3e6a57da87933e0709e5e169bc293ce8dc13d399",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran Suspends Iraq Ticket Sales as Najaf Airport Halts All Iran Flights Under U.S. Aviation Sanctions - Avi-Go",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Z2NKMHk4bEVOS09KYVlqdzhVNk1ORjFadTZCTzJha1F0cUcwaVRzOTd1V3dveGwwSlQyZC11ZlBTbWhwVGRRaHUwcjJEdlZYYThZY2RQTW9KUGlNM0tfOWR1OWFqTFdXakYxdnhoOXF5R28?oc=5",
+    "publishedAt": "2026-12-30T09:02:36.000Z",
+    "collectedAt": "2026-12-30T23:22:11.862Z",
+    "translation": {
+      "titleKo": "나자프 공항이 미국의 항공 제재에 따라 모든 이란 운항편을 중단함에 따라 이란이 이라크행 티켓 판매를 중단하다 - Avi-Go",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "d3fc04dca3196074ff41cda708555c37d174dbc0",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - NewsCord",
+    "snippet": "",
+    "keywords": [
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wZktrbkRTSTZpTFZpcl9uTDV4Vkw0QlRaVTJXc19sR3Q2QWJsWjNaMF9Hb2k2dzNsbGw3aXlWRFJLa2haVDh2eUVYLUViS25XWHRPWUE5NzVHVE14bG52YW1CVm1kV0RzVW1OS1ZIanNTdVZHcGk0WGlPZGFuR1k?oc=5",
+    "publishedAt": "2026-12-30T11:54:41.000Z",
+    "collectedAt": "2026-12-30T23:22:11.862Z",
+    "translation": {
+      "titleKo": "이란, 제재가 해제되고 해상 봉쇄가 끝나지 않는 한 미국과의 회담은 없다고 밝히다 - NewsCord",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "2869258dc1bd44ef72045126aa106e998c50b199",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "Manitoba MP's private member's bill strengthens sanctions against human rights violators - CBC",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDduS05fMC0wOF8tUkJHTm1Jd1hUdi1Db2RQa0dJV0xsb09nOTE0ZG0xU05rdDJhWFZJWXQyVThFblg2WFp6WUdFdUVzb1pPUEROX0tEbjFZM0MzY2NGUGowU3h3WGR0RnVDYi1aUThrN0hQWEZwNDhwZWFnelZNbzBTenRYNG5DTk9NNVYtS3R3azl6UkI5LW9vRUFaM0R6X3hqQjI5bmJvVURVeWFLNGdtaGZScUlu?oc=5",
+    "publishedAt": "2026-12-29T19:49:15.000Z",
+    "collectedAt": "2026-12-30T23:22:11.862Z",
+    "translation": {
+      "titleKo": "매니토바주 의원의 의원 발의 법안, 인권 침해자에 대한 제재 강화 - CBC",
+      "snippetKo": ""
+    }
+  },
+  {
+    "id": "5d52f904c7b58e2b97eb09ee19953e30efdbf5e8",
+    "source": "Google News - sanctions",
+    "category": "googlenews",
+    "lang": "en",
+    "title": "US Treasury Sanctions 319 Iran-Linked Targets, Including 33 Ships, Disrupts Its Fleet in Strait of Hormuz - صحيفة سبق الإلكترونية",
+    "snippet": "",
+    "keywords": [
+      "STR",
+      "sanctions"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVc1U2s1eWF3eDJZSTZ5NG9HVTZJaWpIZ05BUmYzMENEcTdEdjFCREpEZ1pFSzdnNDhJMzNXRWYzNjRQYWZUOXZpeDMyNXJpUjZIY2lwUzN1Sno4Mi1wVmQwUDN4UXVIYWFXYWI0ZlR6WXFpbk1tdjFaSW1zYkhkWjFLNW5vUXFYZkptQ2d5bXlJZll4LVVNcEU2MVZsNmI5bTRIM29aQUY?oc=5",
+    "publishedAt": "2026-12-30T21:06:44.000Z",
+    "collectedAt": "2026-12-30T23:22:11.862Z",
+    "translation": {
+      "titleKo": "미 재무부, 33척의 선박을 포함한 319개 이란 연계 대상 제재, 호르무즈 해협에서 이란 선단 교란 - صحيفة سبق الإلكترونية",
+      "snippetKo": ""
+    }
   }
 ]
